@@ -27,7 +27,7 @@
     0.06414423883869416
    ],
    "lev": 1,
-   "funding_pct": -0.0049,
+   "funding_pct": -0.0039,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-11-28T03:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06847,
-   "last_ts": "2026-11-29T17:55:20+00:00",
-   "move_pct": 3.54,
+   "last": 0.06833,
+   "last_ts": "2026-11-29T18:00:33+00:00",
+   "move_pct": 3.73,
    "closed": false,
    "rsi": 40.8,
    "trade_on": "Perps 1x",
@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.03815,
-   "last_ts": "2026-11-29T17:55:20+00:00",
+   "last_ts": "2026-11-29T18:00:33+00:00",
    "move_pct": 3.56,
    "closed": false,
    "rsi": 35.0,
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1011,
-   "last_ts": "2026-11-29T17:55:20+00:00",
-   "move_pct": -1.1,
+   "last": 0.1014,
+   "last_ts": "2026-11-29T18:00:33+00:00",
+   "move_pct": -1.4,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -169,15 +169,61 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.054209,
-   "last_ts": "2026-11-29T17:55:20+00:00",
-   "move_pct": 3.52,
+   "last": 0.054305,
+   "last_ts": "2026-11-29T18:00:33+00:00",
+   "move_pct": 3.7,
    "closed": false,
    "rsi": 55.8,
    "trade_on": "Spot",
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": "charts/NIGHT-SPOT-1795885200.png",
    "setup": "RETEST"
+  },
+  {
+   "id": "HYPE-SPOT-1795971600",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 65.560 (range 60.892\u201365.560) on 1.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 68.053 (2.2R away, 4h swing/swing/volume node)",
+    "Stop 65.037 (below the breakout level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 5.7% over 7d",
+    "OI +3% 24h",
+    "DEX volume -38% 7d",
+    "Sector: Layer 1 +0.3% 7d (leading, #2 of 20)",
+    "Track record: +0.4R on HYPE in the last 45 days (backtest)"
+   ],
+   "coin": "HYPE",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 66.028,
+   "sl0": 65.07374624732053,
+   "sl": 65.07374624732053,
+   "tps": [
+    67.96044051107192,
+    68.9146942637514,
+    69.86894801643088
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-11-29T18:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 65.913,
+   "last_ts": "2026-11-29T18:00:33+00:00",
+   "move_pct": -0.17,
+   "closed": false,
+   "rsi": 71.9,
+   "trade_on": "Spot",
+   "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
+   "chart": "charts/HYPE-SPOT-1795971600.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4470,7 +4516,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8334,6 +8380,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a00cf983aad9b1ba9908a80d2a21409cae473b86294a84671952d930474dbfd8",
- "generated": "2026-11-29T17:55:23+00:00"
+ "digest": "6aefb2e506aa54c519d8abb14c38b710881e25e18ab2ca27ef9c5d7d2df11d97",
+ "generated": "2026-11-29T18:01:07+00:00"
 }
