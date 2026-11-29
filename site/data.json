@@ -28,7 +28,7 @@
     0.30861634681613415
    ],
    "lev": 1,
-   "funding_pct": 0.0016,
+   "funding_pct": 0.0002,
    "status": "open",
    "hits": 0,
    "opened": "2026-11-27T15:00:00+00:00",
@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3502,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 5.96,
+   "last": 0.3508,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 5.8,
    "closed": false,
    "rsi": 38.2,
    "trade_on": "Perps 1x",
@@ -73,7 +73,7 @@
     0.06414423883869416
    ],
    "lev": 1,
-   "funding_pct": -0.0026,
+   "funding_pct": -0.0034,
    "status": "open",
    "hits": 0,
    "opened": "2026-11-28T03:00:00+00:00",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06739,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 5.06,
+   "last": 0.06727,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 5.23,
    "closed": false,
    "rsi": 40.8,
    "trade_on": "Perps 1x",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03911,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 1.14,
+   "last": 0.03909,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 1.19,
    "closed": false,
    "rsi": 35.0,
    "trade_on": "Perps 1x",
@@ -155,24 +155,24 @@
    "side": "SHORT",
    "entry": 0.05521,
    "sl0": 0.057252062070348865,
-   "sl": 0.057252062070348865,
+   "sl": 0.05521,
    "tps": [
     0.05316793792965114,
     0.051125875859302276,
     0.04908381378895341
    ],
    "lev": 1,
-   "funding_pct": -0.0235,
-   "status": "open",
-   "hits": 0,
+   "funding_pct": -0.0231,
+   "status": "tp1",
+   "hits": 1,
    "opened": "2026-11-28T10:00:00+00:00",
    "closed_at": null,
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05324,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 3.57,
+   "last": 0.05304,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 3.93,
    "closed": false,
    "rsi": 30.3,
    "trade_on": "Perps 1x",
@@ -215,9 +215,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0986,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 1.4,
+   "last": 0.0983,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 1.7,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -260,9 +260,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.053024,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 1.26,
+   "last": 0.053035,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 1.28,
    "closed": false,
    "rsi": 55.8,
    "trade_on": "Spot",
@@ -300,9 +300,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.881,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": 4.51,
+   "last": 0.8688,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": 3.06,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -340,9 +340,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04278,
-   "last_ts": "2026-11-29T00:35:19+00:00",
-   "move_pct": -0.07,
+   "last": 0.04275,
+   "last_ts": "2026-11-29T00:40:21+00:00",
+   "move_pct": -0.14,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -8082,26 +8082,9 @@
     ]
    },
    {
-    "id": "bitcoin-ecosystem",
-    "name": "Bitcoin Ecosystem",
-    "chg7d": -0.95,
-    "top": [
-     "BTC",
-     "DOG",
-     "ORDI",
-     "USTBL",
-     "LOBO"
-    ],
-    "tracked": [
-     "BTC",
-     "ORDI",
-     "SATS"
-    ]
-   },
-   {
     "id": "exchange-based-tokens",
     "name": "Exchange Based Tokens",
-    "chg7d": -1.08,
+    "chg7d": -0.89,
     "top": [
      "BNB",
      "HYPE",
@@ -8118,6 +8101,23 @@
      "OKB",
      "CRV",
      "ASTER"
+    ]
+   },
+   {
+    "id": "bitcoin-ecosystem",
+    "name": "Bitcoin Ecosystem",
+    "chg7d": -0.95,
+    "top": [
+     "BTC",
+     "DOG",
+     "ORDI",
+     "USTBL",
+     "LOBO"
+    ],
+    "tracked": [
+     "BTC",
+     "ORDI",
+     "SATS"
     ]
    },
    {
@@ -8492,7 +8492,7 @@
   "updated": {
    "unlocks": 1795900820,
    "onchain": 1795910723,
-   "sectors": 1795911919,
+   "sectors": 1795912821,
    "listings": 1795912227,
    "fundamentals": 1795900821
   }
@@ -8531,6 +8531,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "1bb79acdefccb82bb81c49268f53dc13cf0dd872c2a3671e24684cce4139d351",
- "generated": "2026-11-29T00:35:22+00:00"
+ "digest": "94ceff0a91447a55b0fcc3a98fb5430af1b9afe521e6186499734dc55caab135",
+ "generated": "2026-11-29T00:40:25+00:00"
 }
