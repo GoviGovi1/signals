@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0991,
-   "last_ts": "2026-11-30T08:20:29+00:00",
-   "move_pct": 0.9,
+   "last": 0.09938,
+   "last_ts": "2026-11-30T08:25:18+00:00",
+   "move_pct": 0.62,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007861,
-   "last_ts": "2026-11-30T08:20:29+00:00",
-   "move_pct": 3.89,
+   "last": 0.007843,
+   "last_ts": "2026-11-30T08:25:18+00:00",
+   "move_pct": 4.11,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005548,
-   "last_ts": "2026-11-30T08:20:29+00:00",
-   "move_pct": 3.12,
+   "last": 0.005579,
+   "last_ts": "2026-11-30T08:25:18+00:00",
+   "move_pct": 3.7,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -151,7 +151,7 @@
     0.061055922992963606
    ],
    "lev": 1,
-   "funding_pct": 0.0002,
+   "funding_pct": 0.0013,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-11-30T01:10:20+00:00",
@@ -159,16 +159,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0581,
-   "last_ts": "2026-11-30T08:20:29+00:00",
-   "move_pct": 12.82,
+   "last": 0.05831,
+   "last_ts": "2026-11-30T08:25:18+00:00",
+   "move_pct": 13.22,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/CASHCAT-PERP-HOT-20787.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "RAY-SPOT-1796018400",
    "kind": "TA",
@@ -198,25 +200,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-11-30T07:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 1.3146,
-   "last_ts": "2026-11-30T08:20:29+00:00",
+   "closed_at": "2026-11-30T08:25:18+00:00",
+   "exit_price": 1.3059112106904003,
+   "result_r": -1.0,
+   "result_pct": -1.34,
+   "last": 1.3072,
+   "last_ts": "2026-11-30T08:25:18+00:00",
    "move_pct": -0.69,
-   "closed": false,
+   "closed": true,
    "rsi": 67.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/RAY-SPOT-1796018400.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "NIGHT-SPOT-1795885200",
    "kind": "TA",
@@ -1950,7 +1950,7 @@
    "rsi": 33.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/SHIB-PERP-1795572000.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2762,71 +2762,26 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "CVX-SPOT-1795438800",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 1.1950, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 1.3379 (2.6R away, 4h swing/swing)",
-    "Stop 1.1987 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 11.2% over 7d",
-    "OI +4% 24h",
-    "Fees -48% 7d",
-    "Track record: +7.5R on CVX in the last 45 days (backtest)"
-   ],
-   "coin": "CVX",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 1.242,
-   "sl0": 1.203527684921561,
-   "sl": 1.203527684921561,
-   "tps": [
-    1.3406272216038686,
-    1.4018289472428214,
-    1.4486733008277974
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-23T14:00:00+00:00",
-   "closed_at": "2026-11-23T17:45:28+00:00",
-   "exit_price": 1.203527684921561,
-   "result_r": -1.0,
-   "result_pct": -3.1,
-   "last": 1.196,
-   "last_ts": "2026-11-23T17:45:28+00:00",
-   "move_pct": -2.5,
-   "closed": true,
-   "rsi": 71.6,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 368,
+   "trades": 369,
    "wins": 171,
-   "losses": 197,
-   "win_rate": 46.5,
-   "total_r": 20.83,
-   "avg_r": 0.057,
-   "total_pct": 102.3
+   "losses": 198,
+   "win_rate": 46.3,
+   "total_r": 19.83,
+   "avg_r": 0.054,
+   "total_pct": 100.96
   },
   "SPOT": {
-   "trades": 107,
+   "trades": 108,
    "wins": 42,
-   "losses": 65,
-   "win_rate": 39.3,
-   "total_r": -12.11,
-   "avg_r": -0.113,
-   "total_pct": 32.31
+   "losses": 66,
+   "win_rate": 38.9,
+   "total_r": -13.11,
+   "avg_r": -0.121,
+   "total_pct": 30.97
   },
   "PERP": {
    "trades": 244,
@@ -2866,13 +2821,13 @@
     "total_pct": 16.69
    },
    "TA": {
-    "trades": 251,
+    "trades": 252,
     "wins": 108,
-    "losses": 143,
-    "win_rate": 43.0,
-    "total_r": 15.72,
-    "avg_r": 0.063,
-    "total_pct": 66.5
+    "losses": 144,
+    "win_rate": 42.9,
+    "total_r": 14.72,
+    "avg_r": 0.058,
+    "total_pct": 65.16
    }
   },
   "coins": {
@@ -4074,13 +4029,13 @@
     "total_pct": 3.59
    },
    "RAY": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 0.5,
-    "avg_r": 0.504,
-    "total_pct": 1.67
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": -0.5,
+    "avg_r": -0.248,
+    "total_pct": 0.33
    },
    "RE": {
     "trades": 1,
@@ -4515,7 +4470,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8092,27 +8047,6 @@
     ]
    },
    {
-    "id": "ai-agents",
-    "name": "AI Agents",
-    "chg7d": -3.18,
-    "top": [
-     "VVV",
-     "KITE",
-     "FET",
-     "VIRTUAL",
-     "TRAC"
-    ],
-    "tracked": [
-     "VVV",
-     "AEON",
-     "FET",
-     "VIRTUAL",
-     "PIPPIN",
-     "MAGIC",
-     "KITE"
-    ]
-   },
-   {
     "id": "oracle",
     "name": "Oracle",
     "chg7d": -3.23,
@@ -8166,6 +8100,27 @@
     ],
     "tracked": [
      "W"
+    ]
+   },
+   {
+    "id": "ai-agents",
+    "name": "AI Agents",
+    "chg7d": -4.74,
+    "top": [
+     "VVV",
+     "KITE",
+     "FET",
+     "VIRTUAL",
+     "TRAC"
+    ],
+    "tracked": [
+     "VVV",
+     "AEON",
+     "FET",
+     "VIRTUAL",
+     "PIPPIN",
+     "MAGIC",
+     "KITE"
     ]
    },
    {
@@ -8353,7 +8308,7 @@
   "updated": {
    "unlocks": 1796009726,
    "onchain": 1796025922,
-   "sectors": 1796026223,
+   "sectors": 1796027118,
    "listings": 1796026223,
    "fundamentals": 1796009726
   }
@@ -8392,6 +8347,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "cd9bd5c54735d100e3922c996a1feb5390c32e8d90db27ca86363496a3858ed8",
- "generated": "2026-11-30T08:20:34+00:00"
+ "digest": "3cfa91662b3783e0c4dcb17b3e9d39d5711edeb93628255ed559c876619c19f4",
+ "generated": "2026-11-30T08:25:22+00:00"
 }
