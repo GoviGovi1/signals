@@ -34,60 +34,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007886,
-   "last_ts": "2026-11-30T17:15:22+00:00",
-   "move_pct": 3.58,
+   "last": 0.007893,
+   "last_ts": "2026-11-30T17:20:21+00:00",
+   "move_pct": 3.5,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/CORE-PERP-1795986000.png",
    "setup": "BOS"
-  },
-  {
-   "id": "PYTH-PERP-1796043600",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke down from a 2-day range at 0.0442 (range 0.0442\u20130.04705) on 0.9x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "No support below in the last 50 days",
-    "Stop 0.044619 (above the breakdown level); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 10.6% over 7d",
-    "OI +1% 24h",
-    "Sector: Decentralized Finance DeFi -1.2% 7d (middle, #6 of 20)",
-    "Track record: +6.1R on PYTH in the last 45 days (backtest)"
-   ],
-   "coin": "PYTH",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.04386,
-   "sl0": 0.044618510768958716,
-   "sl": 0.044618510768958716,
-   "tps": [
-    0.04310148923104129,
-    0.04234297846208258,
-    0.041584467693123864
-   ],
-   "lev": 1,
-   "funding_pct": 0.0044,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-11-30T14:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.04457,
-   "last_ts": "2026-11-30T17:15:22+00:00",
-   "move_pct": -1.62,
-   "closed": false,
-   "rsi": 35.7,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/PYTH-PERP-1796043600.png",
-   "setup": "RANGE_BREAK"
   },
   {
    "id": "SOPH-PERP-1796047200",
@@ -115,7 +70,7 @@
     0.0007396295781764557
    ],
    "lev": 1,
-   "funding_pct": -0.0541,
+   "funding_pct": -0.0521,
    "status": "open",
    "hits": 0,
    "opened": "2026-11-30T15:00:00+00:00",
@@ -123,9 +78,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0008176,
-   "last_ts": "2026-11-30T17:15:22+00:00",
-   "move_pct": -1.28,
+   "last": 0.0008174,
+   "last_ts": "2026-11-30T17:20:21+00:00",
+   "move_pct": -1.25,
    "closed": false,
    "rsi": 33.4,
    "trade_on": "Perps 1x",
@@ -169,7 +124,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.13022,
-   "last_ts": "2026-11-30T17:15:22+00:00",
+   "last_ts": "2026-11-30T17:20:21+00:00",
    "move_pct": -1.12,
    "closed": false,
    "rsi": 41.4,
@@ -180,6 +135,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "PYTH-PERP-1796043600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke down from a 2-day range at 0.0442 (range 0.0442\u20130.04705) on 0.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "No support below in the last 50 days",
+    "Stop 0.044619 (above the breakdown level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 10.6% over 7d",
+    "OI +1% 24h",
+    "Sector: Decentralized Finance DeFi -1.2% 7d (middle, #6 of 20)",
+    "Track record: +6.1R on PYTH in the last 45 days (backtest)"
+   ],
+   "coin": "PYTH",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.04386,
+   "sl0": 0.044618510768958716,
+   "sl": 0.044618510768958716,
+   "tps": [
+    0.04310148923104129,
+    0.04234297846208258,
+    0.041584467693123864
+   ],
+   "lev": 1,
+   "funding_pct": 0.0044,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-11-30T14:00:00+00:00",
+   "closed_at": "2026-11-30T17:20:21+00:00",
+   "exit_price": 0.044618510768958716,
+   "result_r": -1.0,
+   "result_pct": -1.73,
+   "last": 0.04457,
+   "last_ts": "2026-11-30T17:20:21+00:00",
+   "move_pct": -1.62,
+   "closed": true,
+   "rsi": 35.7,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/PYTH-PERP-1796043600.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "0G-PERP-1795881600",
    "kind": "TA",
@@ -1920,7 +1920,7 @@
    "rsi": 73.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/DATA-SPOT-1795665600.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2738,61 +2738,17 @@
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "PAXG-DEX-eth-0x45804880-1795442400",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Ethereum (GeckoTerminal), $4.5M volume 24h",
-    "Liquidity $5.7M, pool 397 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 67",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Ethereum",
-   "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-   "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42",
-   "coin": "PAXG",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 3665.6972690781,
-   "sl0": 3599.0538063960894,
-   "sl": 3599.0538063960894,
-   "tps": [
-    3732.3407317601104,
-    3798.984194442121,
-    3865.6276571241315
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-23T15:00:00+00:00",
-   "closed_at": "2026-11-24T07:20:26+00:00",
-   "exit_price": 3599.0538063960894,
-   "result_r": -1.0,
-   "result_pct": -1.82,
-   "last": 3597.5934885380893,
-   "last_ts": "2026-11-24T07:20:26+00:00",
-   "move_pct": -1.72,
-   "closed": true,
-   "rsi": 66.8,
-   "trade_on": "On-chain spot (Ethereum DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 376,
+   "trades": 377,
    "wins": 173,
-   "losses": 203,
-   "win_rate": 46.0,
-   "total_r": 19.58,
-   "avg_r": 0.052,
-   "total_pct": 109.05
+   "losses": 204,
+   "win_rate": 45.9,
+   "total_r": 18.58,
+   "avg_r": 0.049,
+   "total_pct": 107.32
   },
   "SPOT": {
    "trades": 110,
@@ -2804,13 +2760,13 @@
    "total_pct": 21.92
   },
   "PERP": {
-   "trades": 249,
+   "trades": 250,
    "wins": 122,
-   "losses": 127,
-   "win_rate": 49.0,
-   "total_r": 36.27,
-   "avg_r": 0.146,
-   "total_pct": 70.44
+   "losses": 128,
+   "win_rate": 48.8,
+   "total_r": 35.27,
+   "avg_r": 0.141,
+   "total_pct": 68.71
   },
   "DEX": {
    "trades": 17,
@@ -2841,13 +2797,13 @@
     "total_pct": 16.69
    },
    "TA": {
-    "trades": 257,
+    "trades": 258,
     "wins": 109,
-    "losses": 148,
-    "win_rate": 42.4,
-    "total_r": 13.22,
-    "avg_r": 0.051,
-    "total_pct": 66.42
+    "losses": 149,
+    "win_rate": 42.2,
+    "total_r": 12.22,
+    "avg_r": 0.047,
+    "total_pct": 64.69
    }
   },
   "coins": {
@@ -4040,13 +3996,13 @@
     "total_pct": -6.92
    },
    "PYTH": {
-    "trades": 3,
+    "trades": 4,
     "wins": 1,
-    "losses": 2,
-    "win_rate": 33.3,
-    "total_r": 0.25,
-    "avg_r": 0.083,
-    "total_pct": 3.59
+    "losses": 3,
+    "win_rate": 25.0,
+    "total_r": -0.75,
+    "avg_r": -0.188,
+    "total_pct": 1.86
    },
    "RAY": {
     "trades": 2,
@@ -4499,7 +4455,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8405,6 +8361,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b6b52ad6bb94920dfd49ec0ad5619ea79f3d421285b80e4e295894c6bd81d670",
- "generated": "2026-11-30T17:15:25+00:00"
+ "digest": "f46790891c2fba4c96ef8a20cec81f6895e64d74a2a8bc41a12ede9e23acd995",
+ "generated": "2026-11-30T17:20:27+00:00"
 }
