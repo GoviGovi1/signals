@@ -35,60 +35,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09932,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": 0.68,
+   "last": 0.0991,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": 0.9,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/0G-PERP-1795881600.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "NIGHT-SPOT-1795885200",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Retest of the 0.050873 breakout level held (9h after the break)",
-    "Timeframes: 1d up, 4h up, 4h structure mixed",
-    "No resistance overhead in the last 50 days",
-    "Stop 0.050154 (below the breakout level); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Stronger than BTC by 16.0% over 7d",
-    "OI +30% 24h with breakout",
-    "Sector: Zero Knowledge ZK +2.8% 7d (leading, #1 of 20)",
-    "Track record: +2.4R on NIGHT in the last 45 days (backtest)"
-   ],
-   "coin": "NIGHT",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.052366,
-   "sl0": 0.050215763096049575,
-   "sl": 0.052366,
-   "tps": [
-    0.05451623690395044,
-    0.056666473807900866,
-    0.0588167107118513
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp2",
-   "hits": 2,
-   "opened": "2026-11-28T18:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.052437,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": 0.14,
-   "closed": false,
-   "rsi": 55.8,
-   "trade_on": "Spot",
-   "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
-   "chart": "charts/NIGHT-SPOT-1795885200.png",
-   "setup": "RETEST"
   },
   {
    "id": "CORE-PERP-1795986000",
@@ -124,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007855,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": 3.96,
+   "last": 0.007861,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": 3.89,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -164,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005537,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": 2.92,
+   "last": 0.005548,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": 3.12,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -196,7 +151,7 @@
     0.061055922992963606
    ],
    "lev": 1,
-   "funding_pct": -0.0005,
+   "funding_pct": 0.0002,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-11-30T01:10:20+00:00",
@@ -204,9 +159,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05769,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": 12.02,
+   "last": 0.0581,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": 12.82,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -250,9 +205,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.3169,
-   "last_ts": "2026-11-30T08:15:24+00:00",
-   "move_pct": -0.51,
+   "last": 1.3146,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": -0.69,
    "closed": false,
    "rsi": 67.7,
    "trade_on": "Spot",
@@ -262,6 +217,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "NIGHT-SPOT-1795885200",
+   "kind": "TA",
+   "score": 2,
+   "reasons": [
+    "Chart: Retest of the 0.050873 breakout level held (9h after the break)",
+    "Timeframes: 1d up, 4h up, 4h structure mixed",
+    "No resistance overhead in the last 50 days",
+    "Stop 0.050154 (below the breakout level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 16.0% over 7d",
+    "OI +30% 24h with breakout",
+    "Sector: Zero Knowledge ZK +2.8% 7d (leading, #1 of 20)",
+    "Track record: +2.4R on NIGHT in the last 45 days (backtest)"
+   ],
+   "coin": "NIGHT",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.052366,
+   "sl0": 0.050215763096049575,
+   "sl": 0.052366,
+   "tps": [
+    0.05451623690395044,
+    0.056666473807900866,
+    0.0588167107118513
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped_be",
+   "hits": 2,
+   "opened": "2026-11-28T18:00:00+00:00",
+   "closed_at": "2026-11-30T08:20:29+00:00",
+   "exit_price": 0.052366,
+   "result_r": 0.75,
+   "result_pct": 3.08,
+   "last": 0.052077,
+   "last_ts": "2026-11-30T08:20:29+00:00",
+   "move_pct": 0.14,
+   "closed": true,
+   "rsi": 55.8,
+   "trade_on": "Spot",
+   "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
+   "chart": "charts/NIGHT-SPOT-1795885200.png",
+   "setup": "RETEST"
+  },
   {
    "id": "JELLYJELLY-PERP-1795842000",
    "kind": "TA",
@@ -1995,7 +1995,7 @@
    "rsi": 37.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/ORDI-PERP-1795604400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2807,72 +2807,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "GMT-SPOT-1795442400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.00528 (range 0.004981\u20130.00528) on 6.6x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next resistance 0.005558 (2.1R away, 4h swing/swing/volume node)",
-    "Stop 0.0052418 (below the breakout level); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 0.4% over 7d",
-    "OI +5% 24h",
-    "funding -0.050%/8h: other side crowded",
-    "Sector: Gaming -5.0% 7d (middle, #15 of 20)",
-    "Track record: +2.5R on GMT in the last 45 days (backtest)"
-   ],
-   "coin": "GMT",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.005343,
-   "sl0": 0.005240857687035943,
-   "sl": 0.005240857687035943,
-   "tps": [
-    0.005547453464461274,
-    0.005776578493615274,
-    0.005943756295398071
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-23T15:00:00+00:00",
-   "closed_at": "2026-11-23T16:50:22+00:00",
-   "exit_price": 0.005240857687035943,
-   "result_r": -1.0,
-   "result_pct": -1.91,
-   "last": 0.005256,
-   "last_ts": "2026-11-23T16:50:22+00:00",
-   "move_pct": -1.68,
-   "closed": true,
-   "rsi": 72.0,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 367,
-   "wins": 170,
+   "trades": 368,
+   "wins": 171,
    "losses": 197,
-   "win_rate": 46.3,
-   "total_r": 20.08,
-   "avg_r": 0.055,
-   "total_pct": 99.22
+   "win_rate": 46.5,
+   "total_r": 20.83,
+   "avg_r": 0.057,
+   "total_pct": 102.3
   },
   "SPOT": {
-   "trades": 106,
-   "wins": 41,
+   "trades": 107,
+   "wins": 42,
    "losses": 65,
-   "win_rate": 38.7,
-   "total_r": -12.86,
-   "avg_r": -0.121,
-   "total_pct": 29.23
+   "win_rate": 39.3,
+   "total_r": -12.11,
+   "avg_r": -0.113,
+   "total_pct": 32.31
   },
   "PERP": {
    "trades": 244,
@@ -2912,13 +2866,13 @@
     "total_pct": 16.69
    },
    "TA": {
-    "trades": 250,
-    "wins": 107,
+    "trades": 251,
+    "wins": 108,
     "losses": 143,
-    "win_rate": 42.8,
-    "total_r": 14.97,
-    "avg_r": 0.06,
-    "total_pct": 63.42
+    "win_rate": 43.0,
+    "total_r": 15.72,
+    "avg_r": 0.063,
+    "total_pct": 66.5
    }
   },
   "coins": {
@@ -3913,13 +3867,13 @@
     "total_pct": -19.05
    },
    "NIGHT": {
-    "trades": 4,
-    "wins": 1,
+    "trades": 5,
+    "wins": 2,
     "losses": 3,
-    "win_rate": 25.0,
-    "total_r": -1.99,
-    "avg_r": -0.497,
-    "total_pct": -5.69
+    "win_rate": 40.0,
+    "total_r": -1.24,
+    "avg_r": -0.248,
+    "total_pct": -2.61
    },
    "NOT": {
     "trades": 1,
@@ -4561,7 +4515,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8438,6 +8392,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "62e4c4f0346c0045c46f37c0bc1723a84200eca5d0333fcb1d2b8cf3447c9efc",
- "generated": "2026-11-30T08:15:26+00:00"
+ "digest": "cd9bd5c54735d100e3922c996a1feb5390c32e8d90db27ca86363496a3858ed8",
+ "generated": "2026-11-30T08:20:34+00:00"
 }
