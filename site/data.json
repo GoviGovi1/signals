@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10007,
-   "last_ts": "2026-11-30T11:00:28+00:00",
-   "move_pct": -0.07,
+   "last": 0.09983,
+   "last_ts": "2026-11-30T11:06:23+00:00",
+   "move_pct": 0.17,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -79,55 +79,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007856,
-   "last_ts": "2026-11-30T11:00:28+00:00",
-   "move_pct": 3.95,
+   "last": 0.007808,
+   "last_ts": "2026-11-30T11:06:23+00:00",
+   "move_pct": 4.54,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/CORE-PERP-1795986000.png",
    "setup": "BOS"
-  },
-  {
-   "id": "SPACE-SPOT-HOT-20787",
-   "kind": "HOT",
-   "score": 357.28,
-   "reasons": [
-    "24h hot mover +22% with volume spike (2.7x the prior 3 days)",
-    "24h volume $1.0M on the OKX spot book, listed 311 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0049987 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "SPACE",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.00538,
-   "sl0": 0.004998732666121492,
-   "sl": 0.004998732666121492,
-   "tps": [
-    0.005761267333878509,
-    0.006142534667757017,
-    0.0065238020016355255
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-11-30T00:00:30+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.00517,
-   "last_ts": "2026-11-30T11:00:28+00:00",
-   "move_pct": -3.9,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/SPACE-SPOT-HOT-20787.png",
-   "setup": "HOT24"
   },
   {
    "id": "CNPY-PERP-1796025600",
@@ -163,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.073,
-   "last_ts": "2026-11-30T11:00:28+00:00",
-   "move_pct": 3.96,
+   "last": 0.07216,
+   "last_ts": "2026-11-30T11:06:23+00:00",
+   "move_pct": 5.07,
    "closed": false,
    "rsi": 35.5,
    "trade_on": "Perps 1x",
@@ -209,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06083,
-   "last_ts": "2026-11-30T11:00:28+00:00",
-   "move_pct": 0.0,
+   "last": 0.06075,
+   "last_ts": "2026-11-30T11:06:23+00:00",
+   "move_pct": -0.13,
    "closed": false,
    "rsi": 66.0,
    "trade_on": "Spot",
@@ -221,6 +181,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "SPACE-SPOT-HOT-20787",
+   "kind": "HOT",
+   "score": 357.28,
+   "reasons": [
+    "24h hot mover +22% with volume spike (2.7x the prior 3 days)",
+    "24h volume $1.0M on the OKX spot book, listed 311 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.0049987 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "SPACE",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.00538,
+   "sl0": 0.004998732666121492,
+   "sl": 0.004998732666121492,
+   "tps": [
+    0.005761267333878509,
+    0.006142534667757017,
+    0.0065238020016355255
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-11-30T00:00:30+00:00",
+   "closed_at": "2026-11-30T11:06:23+00:00",
+   "exit_price": 0.004998732666121492,
+   "result_r": -1.0,
+   "result_pct": -7.09,
+   "last": 0.004971,
+   "last_ts": "2026-11-30T11:06:23+00:00",
+   "move_pct": -3.9,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/SPACE-SPOT-HOT-20787.png",
+   "setup": "HOT24"
+  },
   {
    "id": "CASHCAT-PERP-HOT-20787",
    "kind": "HOT",
@@ -1950,7 +1950,7 @@
    "rsi": 41.4,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/KAT-PERP-1795521600.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2767,71 +2767,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "0G-PERP-1795438800",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.1118 (range 0.1063\u20130.1118) on 5.6x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next resistance 0.1197 (2.2R away, 4h swing/swing)",
-    "Stop 0.1089 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 7.5% over 7d",
-    "OI +2% 24h",
-    "Sector: Artificial Intelligence -4.0% 7d (middle, #6 of 20)",
-    "Track record: +2.7R on 0G in the last 45 days (backtest)"
-   ],
-   "coin": "0G",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.1123,
-   "sl0": 0.10889716950056758,
-   "sl": 0.10889716950056758,
-   "tps": [
-    0.11949358475028378,
-    0.12665807004440138,
-    0.1313935847502838
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-23T14:00:00+00:00",
-   "closed_at": "2026-11-23T19:25:19+00:00",
-   "exit_price": 0.10889716950056758,
-   "result_r": -1.0,
-   "result_pct": -3.03,
-   "last": 0.1087,
-   "last_ts": "2026-11-23T19:25:19+00:00",
-   "move_pct": -2.94,
-   "closed": true,
-   "rsi": 67.3,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 370,
+   "trades": 371,
    "wins": 172,
-   "losses": 198,
-   "win_rate": 46.5,
-   "total_r": 22.08,
-   "avg_r": 0.06,
-   "total_pct": 114.88
+   "losses": 199,
+   "win_rate": 46.4,
+   "total_r": 21.08,
+   "avg_r": 0.057,
+   "total_pct": 107.79
   },
   "SPOT": {
-   "trades": 108,
+   "trades": 109,
    "wins": 42,
-   "losses": 66,
-   "win_rate": 38.9,
-   "total_r": -13.11,
-   "avg_r": -0.121,
-   "total_pct": 30.97
+   "losses": 67,
+   "win_rate": 38.5,
+   "total_r": -14.11,
+   "avg_r": -0.129,
+   "total_pct": 23.88
   },
   "PERP": {
    "trades": 245,
@@ -2853,13 +2808,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 101,
+    "trades": 102,
     "wins": 55,
-    "losses": 46,
-    "win_rate": 54.5,
-    "total_r": 8.94,
-    "avg_r": 0.088,
-    "total_pct": 33.03
+    "losses": 47,
+    "win_rate": 53.9,
+    "total_r": 7.94,
+    "avg_r": 0.078,
+    "total_pct": 25.94
    },
    "ONCHAIN": {
     "trades": 17,
@@ -4232,13 +4187,13 @@
     "total_pct": 29.74
    },
    "SPACE": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": 1.25,
-    "avg_r": 0.625,
-    "total_pct": 11.17
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": 0.25,
+    "avg_r": 0.083,
+    "total_pct": 4.08
    },
    "SPCXB": {
     "trades": 1,
@@ -4520,7 +4475,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7739,44 +7694,46 @@
   "onchain": [
    {
     "chain": "Base",
-    "symbol": "KNTQ",
-    "name": "Kinetiq Governance Token",
-    "token": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-    "price": 0.233129516647262,
-    "liq": 594247,
-    "vol24h": 5727404,
-    "age_d": 25.1,
-    "chg24h": 17.614,
-    "chg7d": 41.5,
-    "mcap": 87669820.3490489,
-    "safety": "ok",
-    "safety_notes": [],
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.38255691078204,
+    "liq": 712487,
+    "vol24h": 4988022,
+    "age_d": 39.3,
+    "chg24h": 3.91,
+    "chg7d": -8.7,
+    "mcap": 297720405.001584,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 51.6,
-    "url": "https://www.geckoterminal.com/base/pools/0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661"
+    "trend_up": false,
+    "rsi": 55.1,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    },
    {
     "chain": "Base",
     "symbol": "XDP",
     "name": "Doppler Finance",
     "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-    "price": 0.0126423881927984,
-    "liq": 667214,
-    "vol24h": 2839493,
+    "price": 0.0125693204506959,
+    "liq": 664370,
+    "vol24h": 2839088,
     "age_d": 62.9,
-    "chg24h": 1.291,
-    "chg7d": -11.7,
-    "mcap": 12644964.0,
+    "chg24h": 0.891,
+    "chg7d": -10.5,
+    "mcap": 12570634.94,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 43.3,
+    "rsi": 46.9,
     "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d"
    }
   ],
-  "onchain_checked": 84,
+  "onchain_checked": 85,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8357,7 +8314,7 @@
   ],
   "updated": {
    "unlocks": 1796031624,
-   "onchain": 1796033126,
+   "onchain": 1796036720,
    "sectors": 1796036126,
    "listings": 1796033724,
    "fundamentals": 1796031625
@@ -8397,6 +8354,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "5b7ec22f1285b7d8122b75e6f92143bc49747dbc50e5c9daea14ee4de655e481",
- "generated": "2026-11-30T11:00:59+00:00"
+ "digest": "d72522490411766aadf79408faefaa1bf7b7dcc4ba7ffa7ba34122fabf6fcc83",
+ "generated": "2026-11-30T11:06:28+00:00"
 }
