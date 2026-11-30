@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09937,
-   "last_ts": "2026-11-30T08:50:21+00:00",
-   "move_pct": 0.63,
+   "last": 0.09904,
+   "last_ts": "2026-11-30T08:55:21+00:00",
+   "move_pct": 0.96,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007802,
-   "last_ts": "2026-11-30T08:50:21+00:00",
-   "move_pct": 4.61,
+   "last": 0.007799,
+   "last_ts": "2026-11-30T08:55:21+00:00",
+   "move_pct": 4.65,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -119,16 +119,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005357,
-   "last_ts": "2026-11-30T08:50:21+00:00",
-   "move_pct": -0.43,
+   "last": 0.005295,
+   "last_ts": "2026-11-30T08:55:21+00:00",
+   "move_pct": -1.58,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/SPACE-SPOT-HOT-20787.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "CASHCAT-PERP-HOT-20787",
    "kind": "HOT",
@@ -152,25 +154,23 @@
    ],
    "lev": 1,
    "funding_pct": 0.005,
-   "status": "tp2",
-   "hits": 2,
+   "status": "tp3",
+   "hits": 3,
    "opened": "2026-11-30T01:10:20+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06058,
-   "last_ts": "2026-11-30T08:50:21+00:00",
+   "closed_at": "2026-11-30T08:55:21+00:00",
+   "exit_price": 0.061055922992963606,
+   "result_r": 2.25,
+   "result_pct": 13.92,
+   "last": 0.06113,
+   "last_ts": "2026-11-30T08:55:21+00:00",
    "move_pct": 17.63,
-   "closed": false,
+   "closed": true,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/CASHCAT-PERP-HOT-20787.png",
    "setup": "HOT24"
-  }
- ],
- "closed": [
+  },
   {
    "id": "RAY-SPOT-1796018400",
    "kind": "TA",
@@ -1905,7 +1905,7 @@
    "rsi": 38.3,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/RAY-PERP-1795510800.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2722,57 +2722,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "LIGHT-PERP-HOT-20780",
-   "kind": "HOT",
-   "score": 280.91,
-   "reasons": [
-    "24h hot mover +23% with volume spike (2.0x the prior 3 days)",
-    "24h volume $1.6M on the OKX perp book, listed 342 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.22272 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "LIGHT",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.237,
-   "sl0": 0.22272049576721678,
-   "sl": 0.22272049576721678,
-   "tps": [
-    0.25127950423278317,
-    0.2655590084655664,
-    0.2798385126983496
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-23T17:00:28+00:00",
-   "closed_at": "2026-11-23T18:50:23+00:00",
-   "exit_price": 0.22272049576721678,
-   "result_r": -1.0,
-   "result_pct": -6.03,
-   "last": 0.223,
-   "last_ts": "2026-11-23T18:50:23+00:00",
-   "move_pct": -5.7,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 369,
-   "wins": 171,
+   "trades": 370,
+   "wins": 172,
    "losses": 198,
-   "win_rate": 46.3,
-   "total_r": 19.83,
-   "avg_r": 0.054,
-   "total_pct": 100.96
+   "win_rate": 46.5,
+   "total_r": 22.08,
+   "avg_r": 0.06,
+   "total_pct": 114.88
   },
   "SPOT": {
    "trades": 108,
@@ -2784,13 +2744,13 @@
    "total_pct": 30.97
   },
   "PERP": {
-   "trades": 244,
-   "wins": 120,
+   "trades": 245,
+   "wins": 121,
    "losses": 124,
-   "win_rate": 49.2,
-   "total_r": 34.52,
-   "avg_r": 0.141,
-   "total_pct": 53.3
+   "win_rate": 49.4,
+   "total_r": 36.77,
+   "avg_r": 0.15,
+   "total_pct": 67.22
   },
   "DEX": {
    "trades": 17,
@@ -2803,13 +2763,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 100,
-    "wins": 54,
+    "trades": 101,
+    "wins": 55,
     "losses": 46,
-    "win_rate": 54.0,
-    "total_r": 6.69,
-    "avg_r": 0.067,
-    "total_pct": 19.11
+    "win_rate": 54.5,
+    "total_r": 8.94,
+    "avg_r": 0.088,
+    "total_pct": 33.03
    },
    "ONCHAIN": {
     "trades": 17,
@@ -3237,13 +3197,13 @@
     "total_pct": 0.9
    },
    "CASHCAT": {
-    "trades": 1,
-    "wins": 1,
+    "trades": 2,
+    "wins": 2,
     "losses": 0,
     "win_rate": 100.0,
-    "total_r": 0.25,
-    "avg_r": 0.25,
-    "total_pct": 1.78
+    "total_r": 2.5,
+    "avg_r": 1.25,
+    "total_pct": 15.7
    },
    "CFG": {
     "trades": 1,
@@ -4470,7 +4430,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7816,28 +7776,6 @@
     ]
    },
    {
-    "id": "decentralized-exchange",
-    "name": "Decentralized Exchange",
-    "chg7d": -0.31,
-    "top": [
-     "HYPE",
-     "UNI",
-     "ASTER",
-     "PUMP",
-     "JUP"
-    ],
-    "tracked": [
-     "HYPE",
-     "O",
-     "MMT",
-     "PUMP",
-     "UNI",
-     "LIT",
-     "CRV",
-     "ASTER"
-    ]
-   },
-   {
     "id": "decentralized-finance-defi",
     "name": "Decentralized Finance DeFi",
     "chg7d": -0.5,
@@ -8001,6 +7939,28 @@
      "MEGA",
      "SOON",
      "POL"
+    ]
+   },
+   {
+    "id": "decentralized-exchange",
+    "name": "Decentralized Exchange",
+    "chg7d": -1.91,
+    "top": [
+     "HYPE",
+     "UNI",
+     "ASTER",
+     "PUMP",
+     "JUP"
+    ],
+    "tracked": [
+     "HYPE",
+     "O",
+     "MMT",
+     "PUMP",
+     "UNI",
+     "LIT",
+     "CRV",
+     "ASTER"
     ]
    },
    {
@@ -8308,7 +8268,7 @@
   "updated": {
    "unlocks": 1796009726,
    "onchain": 1796025922,
-   "sectors": 1796028025,
+   "sectors": 1796028921,
    "listings": 1796026223,
    "fundamentals": 1796009726
   }
@@ -8347,6 +8307,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "75acc01cb0e6473e114bf0188f68b68232688d97a8fd082930b253fd42415acc",
- "generated": "2026-11-30T08:50:25+00:00"
+ "digest": "4a2c6419005cc85827f7e5f41bc08bbed1dcad57be5b33acdabc32a1e0b6f530",
+ "generated": "2026-11-30T08:55:24+00:00"
 }
