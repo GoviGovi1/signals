@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10023,
-   "last_ts": "2026-11-30T12:50:29+00:00",
-   "move_pct": -0.23,
+   "last": 0.1009,
+   "last_ts": "2026-11-30T12:55:24+00:00",
+   "move_pct": -0.9,
    "closed": false,
    "rsi": 32.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007984,
-   "last_ts": "2026-11-30T12:50:29+00:00",
-   "move_pct": 2.38,
+   "last": 0.008037,
+   "last_ts": "2026-11-30T12:55:24+00:00",
+   "move_pct": 1.74,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -123,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06962,
-   "last_ts": "2026-11-30T12:50:29+00:00",
-   "move_pct": 8.41,
+   "last": 0.06963,
+   "last_ts": "2026-11-30T12:55:24+00:00",
+   "move_pct": 8.39,
    "closed": false,
    "rsi": 35.5,
    "trade_on": "Perps 1x",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06161,
-   "last_ts": "2026-11-30T12:50:29+00:00",
-   "move_pct": 1.28,
+   "last": 0.06167,
+   "last_ts": "2026-11-30T12:55:24+00:00",
+   "move_pct": 1.38,
    "closed": false,
    "rsi": 66.0,
    "trade_on": "Spot",
@@ -7735,6 +7735,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "meme-token",
+    "name": "Meme Token",
+    "chg7d": 0.07,
+    "top": [
+     "DOGE",
+     "SHIB",
+     "M",
+     "PEPE",
+     "\u5e01\u5b89\u4eba\u751f"
+    ],
+    "tracked": [
+     "DOGE",
+     "PEPE",
+     "TRUMP",
+     "WIF",
+     "PEOPLE",
+     "CASHCAT",
+     "FARTCOIN",
+     "PNUT"
+    ]
+   },
+   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.0,
@@ -7813,28 +7835,6 @@
      "ONDO",
      "ENA",
      "LIT"
-    ]
-   },
-   {
-    "id": "meme-token",
-    "name": "Meme Token",
-    "chg7d": -0.61,
-    "top": [
-     "DOGE",
-     "SHIB",
-     "M",
-     "PEPE",
-     "\u5e01\u5b89\u4eba\u751f"
-    ],
-    "tracked": [
-     "DOGE",
-     "PEPE",
-     "TRUMP",
-     "WIF",
-     "CASHCAT",
-     "FARTCOIN",
-     "PNUT",
-     "PENGU"
     ]
    },
    {
@@ -8313,7 +8313,7 @@
   "updated": {
    "unlocks": 1796031624,
    "onchain": 1796040326,
-   "sectors": 1796042424,
+   "sectors": 1796043324,
    "listings": 1796041227,
    "fundamentals": 1796031625
   }
@@ -8352,6 +8352,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e49082b2c444794479971ec46cddd455cb24491c401f3400430c00ef7bac313c",
- "generated": "2026-11-30T12:50:32+00:00"
+ "digest": "25701156c3a852b9d9aaa07aa27799ae4c2ac39cec81ce23368c1c376bb26dd5",
+ "generated": "2026-11-30T12:55:27+00:00"
 }
