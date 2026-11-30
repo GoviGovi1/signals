@@ -13,6 +13,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "WOJAK"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -24,7 +31,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "STEADY"
+   "symbol": "FORTNITE2"
   },
   {
    "chain": "Solana",
@@ -32,7 +39,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "FORTNITE2"
+   "symbol": "STEADY"
   },
   {
    "chain": "Solana",
@@ -56,14 +63,6 @@
     "no DEX candles"
    ],
    "symbol": "MIHAO"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "KARENBENCH"
   },
   {
    "chain": "Solana",
@@ -116,6 +115,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "ARTCOIN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "KARENBENCH"
   },
   {
    "chain": "Solana",
@@ -194,13 +201,6 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "NOCK"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
    "symbol": "DRB"
   },
   {
@@ -208,7 +208,14 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "SURPLUS"
+   "symbol": "NOCK"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "KNTQ"
   },
   {
    "chain": "Base",
@@ -223,13 +230,6 @@
     "no DEX candles"
    ],
    "symbol": "VELVET"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "XDP"
   },
   {
    "chain": "Base",
@@ -261,6 +261,13 @@
    "symbol": "FLOWER"
   },
   {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ANTC"
+  },
+  {
    "chain": "BSC",
    "fails": [
     "no DEX candles"
@@ -288,101 +295,66 @@
     "no DEX candles"
    ],
    "symbol": "FIGHT"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "AKE"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1795997128,
+ "updated": 1796000719,
  "watchlist": [
   {
-   "age_d": 24.7,
-   "atr": 0.008958301221876307,
-   "bar_ts": 1795993200000,
-   "chain": "Base",
-   "chg24h": 24.277,
-   "chg7d": 51.3,
-   "close": 0.25624985533355193,
-   "ema20": 0.22252805475860776,
-   "ema50": 0.20779568580491875,
-   "fails": [],
-   "gecko_id": "kinetiq",
-   "liq": 625519,
-   "mcap": 95624193.9138431,
-   "name": "Kinetiq Governance Token",
-   "net": "base",
-   "pool": "0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
-   "price": 0.254644907257703,
-   "rsi": 76.1,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "KNTQ",
-   "token": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
-   "vol24h": 6302899
-  },
-  {
-   "age_d": 467.6,
-   "atr": 0.01361086103512,
-   "bar_ts": 1795993200000,
+   "age_d": 460.6,
+   "atr": 0.09362578652425434,
+   "bar_ts": 1795996800000,
    "chain": "BSC",
-   "chg24h": 1.343,
-   "chg7d": 28.2,
-   "close": 0.34738002441625,
-   "ema20": 0.34698842815926556,
-   "ema50": 0.3420284031119521,
+   "chg24h": 0.499,
+   "chg7d": 0.5,
+   "close": 6.42552414395981,
+   "ema20": 6.421181924041663,
+   "ema50": 6.418191456414009,
    "fails": [],
-   "gecko_id": "aria-ai",
-   "liq": 2237392,
-   "mcap": 63428424.8169,
-   "name": "ARIA.AI",
+   "gecko_id": "ark-3",
+   "liq": 58706755,
+   "mcap": 0.0,
+   "name": "ARK",
    "net": "bsc",
-   "pool": "0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "price": 0.348152113124053,
-   "rsi": 51.0,
+   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "price": 6.45663081511657,
+   "rsi": 51.2,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "ARIA",
-   "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
+   "symbol": "ARK",
+   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "vol24h": 3502663
+   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "vol24h": 5919862
   },
   {
-   "age_d": 391.1,
-   "atr": 0.0002109109902695918,
-   "bar_ts": 1795993200000,
-   "chain": "Solana",
-   "chg24h": 60.628,
-   "chg7d": 69.4,
-   "close": 0.0015440128383348297,
-   "ema20": 0.0014436584153440968,
-   "ema50": 0.0012367951570685365,
+   "age_d": 62.5,
+   "atr": 0.0002776115413702398,
+   "bar_ts": 1795996800000,
+   "chain": "Base",
+   "chg24h": 4.04,
+   "chg7d": -10.6,
+   "close": 0.012858010837309898,
+   "ema20": 0.012664216855062926,
+   "ema50": 0.012639070997385421,
    "fails": [],
-   "gecko_id": "wojak-4",
-   "liq": 255139,
-   "mcap": 1521179.86594735,
-   "name": "Wojak",
-   "net": "solana",
-   "pool": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
-   "price": 0.0015247900343634923,
-   "rsi": 55.4,
+   "gecko_id": "doppler-finance",
+   "liq": 673796,
+   "mcap": 12849242.35,
+   "name": "Doppler Finance",
+   "net": "base",
+   "pool": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+   "price": 0.0128483679010095,
+   "rsi": 59.0,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "WOJAK",
-   "token": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "symbol": "XDP",
+   "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/solana/pools/FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
-   "vol24h": 2165650
+   "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+   "vol24h": 2828713
   }
  ]
 }
