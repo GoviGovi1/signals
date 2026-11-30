@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007825,
-   "last_ts": "2026-11-30T21:00:31+00:00",
-   "move_pct": 4.33,
+   "last": 0.00786,
+   "last_ts": "2026-11-30T21:06:24+00:00",
+   "move_pct": 3.9,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.13157,
-   "last_ts": "2026-11-30T21:00:31+00:00",
+   "last_ts": "2026-11-30T21:06:24+00:00",
    "move_pct": -2.17,
    "closed": false,
    "rsi": 41.4,
@@ -7655,45 +7655,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Arbitrum",
-    "symbol": "USDG",
-    "name": "Global Dollar",
-    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-    "price": 1.00050973536474,
-    "liq": 692726,
-    "vol24h": 6571064,
-    "age_d": 35.7,
-    "chg24h": 0.072,
+    "chain": "Ethereum",
+    "symbol": "CRVUSD",
+    "name": "Curve.Fi USD Stablecoin",
+    "token": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+    "price": 0.99592250875654,
+    "liq": 7659595,
+    "vol24h": 5454497,
+    "age_d": 1292.2,
+    "chg24h": -0.185,
     "chg7d": 0.1,
-    "mcap": 2619077287.15324,
-    "safety": "ok",
-    "safety_notes": [],
+    "mcap": 137386268.794083,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 51.0,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0x81659867a8ce20bb57be82fd9184f2ff1f887605"
+    "rsi": 46.9,
+    "url": "https://www.geckoterminal.com/eth/pools/0x4dece678ceceb27446b35c672dc7d61f30bad69e"
    },
    {
-    "chain": "Ethereum",
-    "symbol": "PAXG",
-    "name": "Paxos Gold",
-    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-    "price": 3623.29805512658,
-    "liq": 5695322,
-    "vol24h": 4176569,
-    "age_d": 404.3,
-    "chg24h": -0.733,
-    "chg7d": -0.5,
-    "mcap": 1620687738.69725,
+    "chain": "BSC",
+    "symbol": "ARIA",
+    "name": "ARIA.AI",
+    "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
+    "price": 0.31220482731619,
+    "liq": 2182575,
+    "vol24h": 3654642,
+    "age_d": 468.5,
+    "chg24h": -10.572,
+    "chg7d": 1.6,
+    "mcap": 57133483.3959,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 45.4,
-    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
+    "rsi": 34.5,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17"
    }
   ],
-  "onchain_checked": 83,
+  "onchain_checked": 84,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8274,7 +8276,7 @@
   ],
   "updated": {
    "unlocks": 1796053226,
-   "onchain": 1796069123,
+   "onchain": 1796072720,
    "sectors": 1796072120,
    "listings": 1796071525,
    "fundamentals": 1796053226
@@ -8314,6 +8316,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "61c1af622bbcc819abc02460d760fae9e9bdfa6359c0bddd2d9263b3a2e61a4e",
- "generated": "2026-11-30T21:00:58+00:00"
+ "digest": "b76bc5b37c11212dd5304e1273c0f910cd84974ec415726aa61655ca64bdf7eb",
+ "generated": "2026-11-30T21:06:27+00:00"
 }
