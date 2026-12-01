@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007957,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": 2.71,
+   "last": 0.007975,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 2.49,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0423,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": 1.63,
+   "last": 0.04234,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 1.73,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -125,7 +125,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.4064,
-   "last_ts": "2026-12-01T12:50:24+00:00",
+   "last_ts": "2026-12-01T12:55:23+00:00",
    "move_pct": 2.91,
    "closed": false,
    "rsi": 65.5,
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05734,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": 1.13,
+   "last": 0.05741,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 1.25,
    "closed": false,
    "rsi": 65.2,
    "trade_on": "Spot",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.29489330082616294,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": 8.83,
+   "last": 0.295249150271082,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 8.96,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "On-chain spot (Base DEX)",
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.3,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": 1.28,
+   "last": 2.308,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 1.63,
    "closed": false,
    "rsi": 63.2,
    "trade_on": "Spot",
@@ -302,9 +302,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 139.26583274814598,
-   "last_ts": "2026-12-01T12:50:24+00:00",
-   "move_pct": -0.05,
+   "last": 139.452212837165,
+   "last_ts": "2026-12-01T12:55:23+00:00",
+   "move_pct": 0.09,
    "closed": false,
    "rsi": 63.9,
    "trade_on": "On-chain spot (Base DEX)",
@@ -7927,6 +7927,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": 5.15,
+    "top": [
+     "PENGU",
+     "TRUMP",
+     "BONK",
+     "WIF",
+     "USELESS"
+    ],
+    "tracked": [
+     "TRUMP",
+     "USELESS",
+     "PENGU",
+     "ACT",
+     "WIF",
+     "PNUT",
+     "FARTCOIN",
+     "BONK"
+    ]
+   },
+   {
     "id": "meme-token",
     "name": "Meme Token",
     "chg7d": 1.68,
@@ -8010,28 +8032,6 @@
      "LPT",
      "AR",
      "ATH"
-    ]
-   },
-   {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": 1.2,
-    "top": [
-     "PENGU",
-     "TRUMP",
-     "BONK",
-     "WIF",
-     "USELESS"
-    ],
-    "tracked": [
-     "TRUMP",
-     "USELESS",
-     "PENGU",
-     "ACT",
-     "WIF",
-     "PNUT",
-     "FARTCOIN",
-     "BONK"
     ]
    },
    {
@@ -8505,7 +8505,7 @@
   "updated": {
    "unlocks": 1796118626,
    "onchain": 1796126721,
-   "sectors": 1796128823,
+   "sectors": 1796129723,
    "listings": 1796127924,
    "fundamentals": 1796118627
   }
@@ -8544,6 +8544,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a07eda2bec19022863263950a9894c704cdd5679928340431c600165656f9d8f",
- "generated": "2026-12-01T12:50:31+00:00"
+ "digest": "041b3f1a23d7796b5993cf084ce1bb51aef8c2881dc842f50bb29bac9207028f",
+ "generated": "2026-12-01T12:55:31+00:00"
 }
