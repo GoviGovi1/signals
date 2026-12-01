@@ -7,14 +7,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "TRUMP"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -23,13 +23,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "INFINITE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -88,31 +81,15 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "PUMPCHAN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "XORA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "WINSTON"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "SICLA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "PUMPCHAN"
   },
   {
    "chain": "Solana",
@@ -124,6 +101,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ZEC"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "DCTY"
@@ -131,9 +115,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "ZEC"
+   "symbol": "XORA"
   },
   {
    "chain": "Solana",
@@ -150,11 +135,26 @@
    "symbol": "POIS"
   },
   {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "PORK"
+  },
+  {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
    "symbol": "AERO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SPCXC"
   },
   {
    "chain": "Base",
@@ -196,7 +196,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "OWB"
+   "symbol": "LMTS"
   },
   {
    "chain": "Base",
@@ -210,21 +210,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "LMTS"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "AMZNC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "SOGNI"
+   "symbol": "OWB"
   },
   {
    "chain": "Base",
@@ -238,7 +224,7 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "SURPLUS"
+   "symbol": "SOGNI"
   },
   {
    "chain": "Base",
@@ -259,7 +245,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "AERO"
+   "symbol": "GOOGLC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "SURPLUS"
   },
   {
    "chain": "BSC",
@@ -287,67 +280,76 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "FIGHT"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "AKE"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796162723,
+ "updated": 1796166323,
  "watchlist": [
   {
    "age_d": 40.8,
-   "atr": 2.2851434686974677,
-   "bar_ts": 1796158800000,
+   "atr": 4.274315289959206,
+   "bar_ts": 1796162400000,
    "chain": "Base",
-   "chg24h": -0.073,
-   "chg7d": 8.1,
-   "close": 136.56878967437999,
-   "ema20": 137.5599154651982,
-   "ema50": 136.2929214555821,
+   "chg24h": 0.917,
+   "chg7d": 3.5,
+   "close": 260.820812150463,
+   "ema20": 259.18721607500163,
+   "ema50": 258.20537497821886,
    "fails": [],
-   "gecko_id": "spacex-coinbase-tokenized-stock",
-   "liq": 1077467,
-   "mcap": 4216068.83020514,
-   "name": "Space Exploration Technologies Corp.",
+   "gecko_id": "amazon-coinbase-tokenized-stock",
+   "liq": 1346312,
+   "mcap": 2303444.18310692,
+   "name": "Amazon.com Inc.",
    "net": "base",
-   "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
-   "price": 136.502465225832,
-   "rsi": 46.3,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "SPCXC",
-   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
+   "pool": "0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+   "price": 261.203530237337,
+   "rsi": 54.7,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "AMZNC",
+   "token": "0xb200000000000000000000d9192b6b456483c2e8",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe",
-   "vol24h": 9625893
+   "url": "https://www.geckoterminal.com/base/pools/0x532e0f46d1e528507fc9454d5847c231f23bddf6",
+   "vol24h": 12495856
   },
   {
-   "age_d": 36.8,
-   "atr": 0.003541582994350915,
-   "bar_ts": 1796158800000,
-   "chain": "Arbitrum",
-   "chg24h": -0.116,
-   "chg7d": 0.1,
-   "close": 1.00023562556093,
-   "ema20": 1.000247707282806,
-   "ema50": 1.0002602399376326,
+   "age_d": 682.7,
+   "atr": 0.04243723450674929,
+   "bar_ts": 1796162400000,
+   "chain": "Solana",
+   "chg24h": 10.306,
+   "chg7d": -1.3,
+   "close": 0.8276548742118783,
+   "ema20": 0.8389275006716865,
+   "ema50": 0.7979952035465395,
    "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 747265,
-   "mcap": 2601961265.321,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x81659867a8ce20bb57be82fd9184f2ff1f887605",
-   "price": 1.00054103804222,
-   "rsi": 49.9,
+   "gecko_id": "official-trump",
+   "liq": 3691501,
+   "mcap": 243314331.172967,
+   "name": "OFFICIAL TRUMP",
+   "net": "solana",
+   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "price": 0.8279714076600619,
+   "rsi": 50.5,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-   "trend_up": false,
+   "symbol": "TRUMP",
+   "token": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x81659867a8ce20bb57be82fd9184f2ff1f887605",
-   "vol24h": 8556220
+   "url": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "vol24h": 9630430
   }
  ]
 }
