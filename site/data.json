@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007886,
-   "last_ts": "2026-12-01T01:55:25+00:00",
-   "move_pct": 3.58,
+   "last": 0.007875,
+   "last_ts": "2026-12-01T02:00:34+00:00",
+   "move_pct": 3.72,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1316,
-   "last_ts": "2026-12-01T01:55:25+00:00",
-   "move_pct": -2.19,
+   "last": 0.13145,
+   "last_ts": "2026-12-01T02:00:34+00:00",
+   "move_pct": -2.07,
    "closed": false,
    "rsi": 41.4,
    "trade_on": "Perps 1x",
@@ -124,55 +124,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04162,
-   "last_ts": "2026-12-01T01:55:25+00:00",
-   "move_pct": 0.0,
+   "last": 0.0415,
+   "last_ts": "2026-12-01T02:00:34+00:00",
+   "move_pct": -0.29,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/MINA-SPOT-1796079600.png",
    "setup": "BOS"
-  },
-  {
-   "id": "RIVER-PERP-HOT-20788",
-   "kind": "HOT",
-   "score": 2879.88,
-   "reasons": [
-    "24h hot mover +61% with volume spike (20x+ the prior 3 days)",
-    "24h volume $85.3M on the OKX perp book, listed 326 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.71421 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "RIVER",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.8116,
-   "sl0": 0.714208,
-   "sl": 0.8116,
-   "tps": [
-    0.908992,
-    1.006384,
-    1.1037759999999999
-   ],
-   "lev": 1,
-   "funding_pct": -0.178,
-   "status": "tp2",
-   "hits": 2,
-   "opened": "2026-12-01T00:00:29+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 1.0557,
-   "last_ts": "2026-12-01T01:55:25+00:00",
-   "move_pct": 30.08,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/RIVER-PERP-HOT-20788.png",
-   "setup": "HOT24"
   },
   {
    "id": "LIGHT-PERP-HOT-20788",
@@ -204,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.281,
-   "last_ts": "2026-12-01T01:55:25+00:00",
-   "move_pct": 6.12,
+   "last": 0.2783,
+   "last_ts": "2026-12-01T02:00:34+00:00",
+   "move_pct": 5.1,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -216,6 +176,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "RIVER-PERP-HOT-20788",
+   "kind": "HOT",
+   "score": 2879.88,
+   "reasons": [
+    "24h hot mover +61% with volume spike (20x+ the prior 3 days)",
+    "24h volume $85.3M on the OKX perp book, listed 326 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.71421 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "RIVER",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.8116,
+   "sl0": 0.714208,
+   "sl": 0.8116,
+   "tps": [
+    0.908992,
+    1.006384,
+    1.1037759999999999
+   ],
+   "lev": 1,
+   "funding_pct": -0.178,
+   "status": "tp3",
+   "hits": 3,
+   "opened": "2026-12-01T00:00:29+00:00",
+   "closed_at": "2026-12-01T02:00:34+00:00",
+   "exit_price": 1.1037759999999999,
+   "result_r": 2.25,
+   "result_pct": 27.0,
+   "last": 1.0921,
+   "last_ts": "2026-12-01T02:00:34+00:00",
+   "move_pct": 30.08,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/RIVER-PERP-HOT-20788.png",
+   "setup": "HOT24"
+  },
   {
    "id": "SOPH-PERP-1796047200",
    "kind": "TA",
@@ -1956,7 +1956,7 @@
    "rsi": 26.1,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/BEAT-PERP-1795712400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2773,62 +2773,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ZBT-PERP-1795500000",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.05151, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.055678 (2.9R away, 4h swing/swing)",
-    "Stop 0.050071 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 6.4% over 7d",
-    "OI +10% 24h with breakout",
-    "Sector: Zero Knowledge ZK -3.0% 7d (leading, #2 of 20)",
-    "Track record: +4.1R on ZBT in the last 45 days (backtest)"
-   ],
-   "coin": "ZBT",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.05152,
-   "sl0": 0.050070649211636405,
-   "sl": 0.050070649211636405,
-   "tps": [
-    0.05558276649178311,
-    0.05811693315844979,
-    0.05894443315844979
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-24T07:00:00+00:00",
-   "closed_at": "2026-11-24T09:10:20+00:00",
-   "exit_price": 0.050070649211636405,
-   "result_r": -1.0,
-   "result_pct": -2.81,
-   "last": 0.05005,
-   "last_ts": "2026-11-24T09:10:20+00:00",
-   "move_pct": -2.5,
-   "closed": true,
-   "rsi": 70.1,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 378,
-   "wins": 173,
+   "trades": 379,
+   "wins": 174,
    "losses": 205,
-   "win_rate": 45.8,
-   "total_r": 17.58,
-   "avg_r": 0.047,
-   "total_pct": 104.53
+   "win_rate": 45.9,
+   "total_r": 19.83,
+   "avg_r": 0.052,
+   "total_pct": 131.53
   },
   "SPOT": {
    "trades": 110,
@@ -2840,13 +2795,13 @@
    "total_pct": 21.92
   },
   "PERP": {
-   "trades": 251,
-   "wins": 122,
+   "trades": 252,
+   "wins": 123,
    "losses": 129,
-   "win_rate": 48.6,
-   "total_r": 34.27,
-   "avg_r": 0.137,
-   "total_pct": 65.92
+   "win_rate": 48.8,
+   "total_r": 36.52,
+   "avg_r": 0.145,
+   "total_pct": 92.92
   },
   "DEX": {
    "trades": 17,
@@ -2859,13 +2814,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 102,
-    "wins": 55,
+    "trades": 103,
+    "wins": 56,
     "losses": 47,
-    "win_rate": 53.9,
-    "total_r": 7.94,
-    "avg_r": 0.078,
-    "total_pct": 25.94
+    "win_rate": 54.4,
+    "total_r": 10.19,
+    "avg_r": 0.099,
+    "total_pct": 52.94
    },
    "ONCHAIN": {
     "trades": 17,
@@ -4111,6 +4066,15 @@
     "avg_r": -0.204,
     "total_pct": -2.26
    },
+   "RIVER": {
+    "trades": 1,
+    "wins": 1,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_r": 2.25,
+    "avg_r": 2.25,
+    "total_pct": 27.0
+   },
    "RLS": {
     "trades": 1,
     "wins": 1,
@@ -4535,7 +4499,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8427,6 +8391,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "2e14b19a15489a7c5e030ddadbc17d99a5961a39681840b608abc71898f635c0",
- "generated": "2026-12-01T01:55:28+00:00"
+ "digest": "5b815c38414328f621cae6f1feddc81e1ab7f2a8e8e6201db35979acc653920d",
+ "generated": "2026-12-01T02:01:05+00:00"
 }
