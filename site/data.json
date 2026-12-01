@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007911,
-   "last_ts": "2026-12-01T02:06:22+00:00",
-   "move_pct": 3.28,
+   "last": 0.007893,
+   "last_ts": "2026-12-01T02:10:22+00:00",
+   "move_pct": 3.5,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13186,
-   "last_ts": "2026-12-01T02:06:22+00:00",
-   "move_pct": -2.39,
+   "last": 0.13211,
+   "last_ts": "2026-12-01T02:10:22+00:00",
+   "move_pct": -2.59,
    "closed": false,
    "rsi": 41.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04176,
-   "last_ts": "2026-12-01T02:06:22+00:00",
-   "move_pct": 0.34,
+   "last": 0.0418,
+   "last_ts": "2026-12-01T02:10:22+00:00",
+   "move_pct": 0.43,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -164,14 +164,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2825,
-   "last_ts": "2026-12-01T02:06:22+00:00",
-   "move_pct": 6.68,
+   "last": 0.2836,
+   "last_ts": "2026-12-01T02:10:22+00:00",
+   "move_pct": 7.1,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/LIGHT-PERP-HOT-20788.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "CASHCAT-PERP-HOT-20788",
+   "kind": "HOT",
+   "score": 1252.13,
+   "reasons": [
+    "24h hot mover +26% with volume spike (9.2x the prior 3 days)",
+    "24h volume $115.0M on the OKX perp book, listed 89 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.056966 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "CASHCAT",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.06433,
+   "sl0": 0.05696636255526624,
+   "sl": 0.05696636255526624,
+   "tps": [
+    0.07169363744473375,
+    0.07905727488946751,
+    0.08642091233420127
+   ],
+   "lev": 1,
+   "funding_pct": -0.0149,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-01T02:10:22+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.06425,
+   "last_ts": "2026-12-01T02:10:22+00:00",
+   "move_pct": -0.12,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/CASHCAT-PERP-HOT-20788.png",
    "setup": "HOT24"
   }
  ],
@@ -4499,7 +4539,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7941,6 +7981,23 @@
     ]
    },
    {
+    "id": "storage",
+    "name": "Storage",
+    "chg7d": -1.86,
+    "top": [
+     "FIL",
+     "BTT",
+     "AR",
+     "AIOZ",
+     "ICNT"
+    ],
+    "tracked": [
+     "FIL",
+     "AR",
+     "WAL"
+    ]
+   },
+   {
     "id": "zero-knowledge-zk",
     "name": "Zero Knowledge ZK",
     "chg7d": -2.23,
@@ -7982,23 +8039,6 @@
      "MMT",
      "ASTER",
      "CRV"
-    ]
-   },
-   {
-    "id": "storage",
-    "name": "Storage",
-    "chg7d": -2.75,
-    "top": [
-     "FIL",
-     "BTT",
-     "AR",
-     "AIOZ",
-     "ICNT"
-    ],
-    "tracked": [
-     "FIL",
-     "AR",
-     "WAL"
     ]
    },
    {
@@ -8350,7 +8390,7 @@
   "updated": {
    "unlocks": 1796075121,
    "onchain": 1796090719,
-   "sectors": 1796090125,
+   "sectors": 1796091022,
    "listings": 1796090124,
    "fundamentals": 1796075123
   }
@@ -8389,6 +8429,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "7b6440130aabbfcb5b7cbd2384c9a027e90765c0a0170243b97cf4acf0d9386f",
- "generated": "2026-12-01T02:06:25+00:00"
+ "digest": "c609160cecc12720eacf7e51e87dd007f064bebcd0ba3defa8f929dd4737106a",
+ "generated": "2026-12-01T02:10:28+00:00"
 }
