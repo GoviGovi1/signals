@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04112,
-   "last_ts": "2026-12-01T22:40:23+00:00",
-   "move_pct": -1.2,
+   "last": 0.04095,
+   "last_ts": "2026-12-01T22:45:29+00:00",
+   "move_pct": -1.61,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -80,60 +80,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3949,
-   "last_ts": "2026-12-01T22:40:23+00:00",
-   "move_pct": 0.0,
+   "last": 0.3932,
+   "last_ts": "2026-12-01T22:45:29+00:00",
+   "move_pct": -0.43,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/AERO-SPOT-1796090400.png",
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "AR-SPOT-1796108400",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Retest of the 2.2530 breakout level held (5h after the break)",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next resistance 2.3524 (2.7R away, 4h swing/swing)",
-    "Stop 2.2375 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.4% over 7d",
-    "OI +10% 24h with breakout",
-    "Sector: Artificial Intelligence -0.5% 7d (middle, #10 of 20)",
-    "Track record: +0.0R on AR in the last 45 days (backtest)"
-   ],
-   "coin": "AR",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 2.271,
-   "sl0": 2.2395199656824256,
-   "sl": 2.2395199656824256,
-   "tps": [
-    2.350591631587403,
-    2.418433429058332,
-    2.4499134633759065
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-01T08:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 2.262,
-   "last_ts": "2026-12-01T22:40:23+00:00",
-   "move_pct": -0.4,
-   "closed": false,
-   "rsi": 63.2,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/AR-SPOT-1796108400.png",
-   "setup": "RETEST"
   },
   {
    "id": "SPCXC-DEX-base-0xb2000000-1796122800",
@@ -169,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 136.00957610670298,
-   "last_ts": "2026-12-01T22:40:23+00:00",
-   "move_pct": -2.38,
+   "last": 136.113130678018,
+   "last_ts": "2026-12-01T22:45:29+00:00",
+   "move_pct": -2.31,
    "closed": false,
    "rsi": 63.9,
    "trade_on": "On-chain spot (Base DEX)",
@@ -213,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 143.3,
-   "last_ts": "2026-12-01T22:40:23+00:00",
-   "move_pct": -0.83,
+   "last": 142.7,
+   "last_ts": "2026-12-01T22:45:29+00:00",
+   "move_pct": -1.25,
    "closed": false,
    "rsi": 60.3,
    "trade_on": "Perps 1x",
@@ -225,6 +180,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "AR-SPOT-1796108400",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Retest of the 2.2530 breakout level held (5h after the break)",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 2.3524 (2.7R away, 4h swing/swing)",
+    "Stop 2.2375 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.4% over 7d",
+    "OI +10% 24h with breakout",
+    "Sector: Artificial Intelligence -0.5% 7d (middle, #10 of 20)",
+    "Track record: +0.0R on AR in the last 45 days (backtest)"
+   ],
+   "coin": "AR",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 2.271,
+   "sl0": 2.2395199656824256,
+   "sl": 2.2395199656824256,
+   "tps": [
+    2.350591631587403,
+    2.418433429058332,
+    2.4499134633759065
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-01T08:00:00+00:00",
+   "closed_at": "2026-12-01T22:45:29+00:00",
+   "exit_price": 2.2395199656824256,
+   "result_r": -1.0,
+   "result_pct": -1.39,
+   "last": 2.243,
+   "last_ts": "2026-12-01T22:45:29+00:00",
+   "move_pct": -0.4,
+   "closed": true,
+   "rsi": 63.2,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/AR-SPOT-1796108400.png",
+   "setup": "RETEST"
+  },
   {
    "id": "1INCH-SPOT-1796090400",
    "kind": "TA",
@@ -1962,7 +1962,7 @@
    "rsi": 72.5,
    "trade_on": "On-chain spot (BSC DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/SPCXB-DEX-bsc-0xbe9d1568-1795744800.png",
+   "chart": null,
    "setup": null
   },
   {
@@ -2789,72 +2789,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "FET-PERP-1795485600",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 0.6x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "No support below in the last 50 days",
-    "Stop 0.11235 (structure); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 11.6% over 7d",
-    "OI +19% 24h with breakout",
-    "funding -0.054%/8h: shorts crowded",
-    "Sector: AI Agents -3.7% 7d (leading, #3 of 20)",
-    "Track record: +0.1R on FET in the last 45 days (backtest)"
-   ],
-   "coin": "FET",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.1066,
-   "sl0": 0.11234868541744453,
-   "sl": 0.1066,
-   "tps": [
-    0.10085131458255547,
-    0.09510262916511095,
-    0.08935394374766642
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-11-24T03:00:00+00:00",
-   "closed_at": "2026-11-25T17:20:35+00:00",
-   "exit_price": 0.1066,
-   "result_r": 0.25,
-   "result_pct": 1.35,
-   "last": 0.1062,
-   "last_ts": "2026-11-25T17:20:35+00:00",
-   "move_pct": 0.84,
-   "closed": true,
-   "rsi": 40.9,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 385,
+   "trades": 386,
    "wins": 177,
-   "losses": 208,
-   "win_rate": 46.0,
-   "total_r": 19.66,
-   "avg_r": 0.051,
-   "total_pct": 128.34
+   "losses": 209,
+   "win_rate": 45.9,
+   "total_r": 18.66,
+   "avg_r": 0.048,
+   "total_pct": 126.95
   },
   "SPOT": {
-   "trades": 111,
+   "trades": 112,
    "wins": 42,
-   "losses": 69,
-   "win_rate": 37.8,
-   "total_r": -16.11,
-   "avg_r": -0.145,
-   "total_pct": 20.52
+   "losses": 70,
+   "win_rate": 37.5,
+   "total_r": -17.11,
+   "avg_r": -0.153,
+   "total_pct": 19.13
   },
   "PERP": {
    "trades": 256,
@@ -2894,13 +2848,13 @@
     "total_pct": 19.18
    },
    "TA": {
-    "trades": 262,
+    "trades": 263,
     "wins": 110,
-    "losses": 152,
-    "win_rate": 42.0,
-    "total_r": 11.47,
-    "avg_r": 0.044,
-    "total_pct": 65.72
+    "losses": 153,
+    "win_rate": 41.8,
+    "total_r": 10.47,
+    "avg_r": 0.04,
+    "total_pct": 64.33
    }
   },
   "coins": {
@@ -3047,6 +3001,15 @@
     "total_r": -2.0,
     "avg_r": -1.0,
     "total_pct": -17.43
+   },
+   "AR": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -1.39
    },
    "ARB": {
     "trades": 1,
@@ -4579,7 +4542,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8437,7 +8400,7 @@
    "unlocks": 1796162123,
    "onchain": 1796162723,
    "sectors": 1796164823,
-   "listings": 1796161523,
+   "listings": 1796165129,
    "fundamentals": 1796162123
   }
  },
@@ -8475,6 +8438,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9a09e0b0878a3fb3be2550fbfd5a251b981f120fc42b199fb20e976fe05098be",
- "generated": "2026-12-01T22:40:29+00:00"
+ "digest": "d02e3b74997b1a3843df04928a1642ecb1fc9449b37df1408252cee383d47260",
+ "generated": "2026-12-01T22:45:35+00:00"
 }
