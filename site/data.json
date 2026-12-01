@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007907,
-   "last_ts": "2026-12-01T00:50:24+00:00",
-   "move_pct": 3.33,
+   "last": 0.007928,
+   "last_ts": "2026-12-01T00:55:25+00:00",
+   "move_pct": 3.07,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13197,
-   "last_ts": "2026-12-01T00:50:24+00:00",
-   "move_pct": -2.48,
+   "last": 0.13235,
+   "last_ts": "2026-12-01T00:55:25+00:00",
+   "move_pct": -2.77,
    "closed": false,
    "rsi": 41.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04154,
-   "last_ts": "2026-12-01T00:50:24+00:00",
-   "move_pct": -0.19,
+   "last": 0.0416,
+   "last_ts": "2026-12-01T00:55:25+00:00",
+   "move_pct": -0.05,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -156,7 +156,7 @@
     1.1037759999999999
    ],
    "lev": 1,
-   "funding_pct": -0.1452,
+   "funding_pct": -0.146,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-01T00:00:29+00:00",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8152,
-   "last_ts": "2026-12-01T00:50:24+00:00",
-   "move_pct": 0.44,
+   "last": 0.8438,
+   "last_ts": "2026-12-01T00:55:25+00:00",
+   "move_pct": 3.97,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -204,9 +204,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.266,
-   "last_ts": "2026-12-01T00:50:24+00:00",
-   "move_pct": 0.45,
+   "last": 0.2697,
+   "last_ts": "2026-12-01T00:55:25+00:00",
+   "move_pct": 1.85,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -7827,6 +7827,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "gaming",
+    "name": "Gaming",
+    "chg7d": 0.26,
+    "top": [
+     "BEAM",
+     "FLOKI",
+     "GOMINING",
+     "GEOD",
+     "AXS"
+    ],
+    "tracked": [
+     "ONE",
+     "SAND",
+     "BIGTIME",
+     "BEAT",
+     "GALA",
+     "AXS",
+     "APE",
+     "FLOKI"
+    ]
+   },
+   {
     "id": "decentralized-perpetuals",
     "name": "Decentralized Perpetuals",
     "chg7d": 0.23,
@@ -7949,28 +7971,6 @@
      "ZORA",
      "SOON",
      "POL"
-    ]
-   },
-   {
-    "id": "gaming",
-    "name": "Gaming",
-    "chg7d": -2.06,
-    "top": [
-     "BEAM",
-     "FLOKI",
-     "GOMINING",
-     "GEOD",
-     "AXS"
-    ],
-    "tracked": [
-     "ONE",
-     "SAND",
-     "BIGTIME",
-     "BEAT",
-     "GALA",
-     "AXS",
-     "APE",
-     "FLOKI"
     ]
    },
    {
@@ -8405,8 +8405,8 @@
   "updated": {
    "unlocks": 1796075121,
    "onchain": 1796083529,
-   "sectors": 1796085638,
-   "listings": 1796082921,
+   "sectors": 1796086524,
+   "listings": 1796086524,
    "fundamentals": 1796075123
   }
  },
@@ -8444,6 +8444,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "753bc683f0f2e6780e2231272c6bdcf7acef2e6667020d8917a4559acee56890",
- "generated": "2026-12-01T00:50:27+00:00"
+ "digest": "d97ec4c981b65a9d80e262465ca083a5119e5cfa470f5d5861d85ca8a397df34",
+ "generated": "2026-12-01T00:55:29+00:00"
 }
