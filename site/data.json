@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.008017,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": 1.98,
+   "last": 0.008041,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": 1.69,
    "closed": false,
    "rsi": 27.3,
    "trade_on": "Perps 1x",
@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0421,
-   "last_ts": "2026-12-01T09:40:23+00:00",
+   "last_ts": "2026-12-01T09:45:24+00:00",
    "move_pct": 1.15,
    "closed": false,
    "rsi": 63.5,
@@ -88,46 +88,6 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/MINA-SPOT-1796079600.png",
    "setup": "BOS"
-  },
-  {
-   "id": "CASHCAT-PERP-HOT-20788",
-   "kind": "HOT",
-   "score": 1252.13,
-   "reasons": [
-    "24h hot mover +26% with volume spike (9.2x the prior 3 days)",
-    "24h volume $115.0M on the OKX perp book, listed 89 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.056966 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "CASHCAT",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.06433,
-   "sl0": 0.05696636255526624,
-   "sl": 0.05696636255526624,
-   "tps": [
-    0.07169363744473375,
-    0.07905727488946751,
-    0.08642091233420127
-   ],
-   "lev": 1,
-   "funding_pct": -0.0074,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-01T02:10:22+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.05758,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": -10.49,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/CASHCAT-PERP-HOT-20788.png",
-   "setup": "HOT24"
   },
   {
    "id": "AERO-SPOT-1796090400",
@@ -164,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.4028,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": 2.0,
+   "last": 0.4044,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": 2.41,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -209,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05764,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": 1.66,
+   "last": 0.05768,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": 1.73,
    "closed": false,
    "rsi": 65.2,
    "trade_on": "Spot",
@@ -253,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.28708308288845796,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": 5.94,
+   "last": 0.284894814740845,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": 5.14,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "On-chain spot (Base DEX)",
@@ -298,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.3,
-   "last_ts": "2026-12-01T09:40:23+00:00",
-   "move_pct": 1.28,
+   "last": 2.292,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": 0.92,
    "closed": false,
    "rsi": 63.2,
    "trade_on": "Spot",
@@ -310,6 +270,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "CASHCAT-PERP-HOT-20788",
+   "kind": "HOT",
+   "score": 1252.13,
+   "reasons": [
+    "24h hot mover +26% with volume spike (9.2x the prior 3 days)",
+    "24h volume $115.0M on the OKX perp book, listed 89 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.056966 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "CASHCAT",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.06433,
+   "sl0": 0.05696636255526624,
+   "sl": 0.05696636255526624,
+   "tps": [
+    0.07169363744473375,
+    0.07905727488946751,
+    0.08642091233420127
+   ],
+   "lev": 1,
+   "funding_pct": -0.0074,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-01T02:10:22+00:00",
+   "closed_at": "2026-12-01T09:45:24+00:00",
+   "exit_price": 0.05696636255526624,
+   "result_r": -1.0,
+   "result_pct": -11.45,
+   "last": 0.05596,
+   "last_ts": "2026-12-01T09:45:24+00:00",
+   "move_pct": -10.49,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/CASHCAT-PERP-HOT-20788.png",
+   "setup": "HOT24"
+  },
   {
    "id": "LIGHT-PERP-HOT-20788",
    "kind": "HOT",
@@ -2045,7 +2045,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/SSV-SPOT-HOT-20784.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2872,57 +2872,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "BIGTIME-SPOT-HOT-20782",
-   "kind": "HOT",
-   "score": 743.09,
-   "reasons": [
-    "24h hot mover +21% with volume spike (7.2x the prior 3 days)",
-    "24h volume $1.1M on the OKX spot book, listed 1141 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0043597 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "BIGTIME",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.00465,
-   "sl0": 0.004359735109922389,
-   "sl": 0.00465,
-   "tps": [
-    0.00494026489007761,
-    0.005230529780155221,
-    0.005520794670232832
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp3",
-   "hits": 3,
-   "opened": "2026-11-25T03:10:26+00:00",
-   "closed_at": "2026-11-25T04:10:32+00:00",
-   "exit_price": 0.005520794670232832,
-   "result_r": 2.25,
-   "result_pct": 14.05,
-   "last": 0.005625,
-   "last_ts": "2026-11-25T04:10:32+00:00",
-   "move_pct": -0.69,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 381,
+   "trades": 382,
    "wins": 175,
-   "losses": 206,
-   "win_rate": 45.9,
-   "total_r": 19.08,
-   "avg_r": 0.05,
-   "total_pct": 129.17
+   "losses": 207,
+   "win_rate": 45.8,
+   "total_r": 18.08,
+   "avg_r": 0.047,
+   "total_pct": 117.72
   },
   "SPOT": {
    "trades": 110,
@@ -2934,13 +2894,13 @@
    "total_pct": 21.92
   },
   "PERP": {
-   "trades": 254,
+   "trades": 255,
    "wins": 124,
-   "losses": 130,
-   "win_rate": 48.8,
-   "total_r": 35.77,
-   "avg_r": 0.141,
-   "total_pct": 90.56
+   "losses": 131,
+   "win_rate": 48.6,
+   "total_r": 34.77,
+   "avg_r": 0.136,
+   "total_pct": 79.11
   },
   "DEX": {
    "trades": 17,
@@ -2953,13 +2913,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 104,
+    "trades": 105,
     "wins": 57,
-    "losses": 47,
-    "win_rate": 54.8,
-    "total_r": 10.44,
-    "avg_r": 0.1,
-    "total_pct": 54.89
+    "losses": 48,
+    "win_rate": 54.3,
+    "total_r": 9.44,
+    "avg_r": 0.09,
+    "total_pct": 43.44
    },
    "ONCHAIN": {
     "trades": 17,
@@ -3387,13 +3347,13 @@
     "total_pct": 0.9
    },
    "CASHCAT": {
-    "trades": 2,
+    "trades": 3,
     "wins": 2,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 2.5,
-    "avg_r": 1.25,
-    "total_pct": 15.7
+    "losses": 1,
+    "win_rate": 66.7,
+    "total_r": 1.5,
+    "avg_r": 0.5,
+    "total_pct": 4.25
    },
    "CFG": {
     "trades": 1,
@@ -4647,7 +4607,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 7
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8538,6 +8498,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e3f2324fbcb97886a59335e3f8deed35873854856e2d107bca9f83b68acc3996",
- "generated": "2026-12-01T09:40:29+00:00"
+ "digest": "9c620a2ef7af209021058b81a77ec58961b732e6f040cc5006cb7b06d9efd642",
+ "generated": "2026-12-01T09:45:30+00:00"
 }
