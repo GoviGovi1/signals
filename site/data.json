@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0409,
-   "last_ts": "2026-12-02T19:50:25+00:00",
+   "last_ts": "2026-12-02T19:55:23+00:00",
    "move_pct": -1.73,
    "closed": false,
    "rsi": 63.5,
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3948,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": -0.03,
+   "last": 0.3945,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": -0.1,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 145.7,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": 0.83,
+   "last": 145.6,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": 0.76,
    "closed": false,
    "rsi": 60.3,
    "trade_on": "Perps 1x",
@@ -161,7 +161,7 @@
     0.024428491659695364
    ],
    "lev": 2,
-   "funding_pct": -0.0014,
+   "funding_pct": -0.0015,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-01T23:00:00+00:00",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02579,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": 5.46,
+   "last": 0.02576,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": 5.57,
    "closed": false,
    "rsi": 30.5,
    "trade_on": "Perps 2x",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.665e-06,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": -0.85,
+   "last": 3.666e-06,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": -0.88,
    "closed": false,
    "rsi": 36.8,
    "trade_on": "Perps 1x",
@@ -259,9 +259,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1426,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": 0.14,
+   "last": 0.1427,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": 0.07,
    "closed": false,
    "rsi": 38.5,
    "trade_on": "Perps 1x",
@@ -304,9 +304,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3677,
-   "last_ts": "2026-12-02T19:50:25+00:00",
-   "move_pct": 0.62,
+   "last": 0.3679,
+   "last_ts": "2026-12-02T19:55:23+00:00",
+   "move_pct": 0.57,
    "closed": false,
    "rsi": 44.1,
    "trade_on": "Perps 1x",
@@ -8010,28 +8010,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "meme-token",
-    "name": "Meme Token",
-    "chg7d": 8.39,
-    "top": [
-     "DOGE",
-     "SHIB",
-     "M",
-     "PEPE",
-     "\u5e01\u5b89\u4eba\u751f"
-    ],
-    "tracked": [
-     "DOGE",
-     "TRUMP",
-     "PEPE",
-     "CASHCAT",
-     "USELESS",
-     "SHIB",
-     "PENGU",
-     "WIF"
-    ]
-   },
-   {
     "id": "solana-meme-coins",
     "name": "Solana Meme Coins",
     "chg7d": 6.8,
@@ -8132,6 +8110,28 @@
      "O",
      "ASTER",
      "CRV"
+    ]
+   },
+   {
+    "id": "meme-token",
+    "name": "Meme Token",
+    "chg7d": 4.14,
+    "top": [
+     "DOGE",
+     "SHIB",
+     "M",
+     "PEPE",
+     "\u5e01\u5b89\u4eba\u751f"
+    ],
+    "tracked": [
+     "DOGE",
+     "TRUMP",
+     "PEPE",
+     "CASHCAT",
+     "USELESS",
+     "SHIB",
+     "PENGU",
+     "WIF"
     ]
    },
    {
@@ -8589,7 +8589,7 @@
   "updated": {
    "unlocks": 1796227234,
    "onchain": 1796238329,
-   "sectors": 1796240425,
+   "sectors": 1796241323,
    "listings": 1796240425,
    "fundamentals": 1796227236
   }
@@ -8628,6 +8628,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f941bf1a563c09d506c811a137c123333d88962ccec297911a06953a33b53009",
- "generated": "2026-12-02T19:50:28+00:00"
+ "digest": "ca64d895d292ffa8483439cdbcb2e19c716884031746098b2d93085faa007372",
+ "generated": "2026-12-02T19:55:27+00:00"
 }
