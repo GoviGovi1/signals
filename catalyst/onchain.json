@@ -1,14 +1,7 @@
 {
- "checked": 86,
+ "checked": 87,
  "errors": [],
  "rejected": [
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CLAUDIA"
-  },
   {
    "chain": "Solana",
    "fails": [
@@ -19,17 +12,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "STONK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "WARREN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "STONK"
   },
   {
    "chain": "Solana",
@@ -93,7 +86,7 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
    "symbol": "JOB"
   },
@@ -115,9 +108,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "ZEC"
+   "symbol": "JELLYKIT"
   },
   {
    "chain": "Solana",
@@ -130,9 +124,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "TROLL"
+   "symbol": "PUMPCHAN"
   },
   {
    "chain": "Solana",
@@ -140,6 +135,20 @@
     "no DEX candles"
    ],
    "symbol": "ANSEM"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ZEC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SPCXC"
   },
   {
    "chain": "Base",
@@ -165,44 +174,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "DRB"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "GOOGLC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "POD"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "XDP"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SNDKC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "KTA"
   },
   {
    "chain": "Base",
@@ -216,7 +190,64 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "VVV"
+   "symbol": "XDP"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "GOOGLC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SNDKC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "DRB"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "KTA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "MUC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "FLOWER"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ANTC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "BNKR"
   },
   {
    "chain": "Base",
@@ -237,29 +268,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "MUC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "FLOWER"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "BNKR"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ANTC"
+   "symbol": "VVV"
   },
   {
    "chain": "BSC",
@@ -281,65 +290,58 @@
     "no DEX candles"
    ],
    "symbol": "RIVER"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "BTW"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796213119,
+ "updated": 1796216721,
  "watchlist": [
   {
-   "age_d": 41.4,
-   "atr": 1.9578056290123682,
-   "bar_ts": 1796209200000,
-   "chain": "Base",
-   "chg24h": -1.965,
-   "chg7d": 10.4,
-   "close": 135.705903753572,
-   "ema20": 135.8348699778312,
-   "ema50": 135.88147353866313,
+   "age_d": 56.5,
+   "atr": 0.0017268778206454606,
+   "bar_ts": 1796212800000,
+   "chain": "Solana",
+   "chg24h": 140.434,
+   "chg7d": 117.0,
+   "close": 0.016391850752269156,
+   "ema20": 0.01404050880724663,
+   "ema50": 0.011406777060300986,
    "fails": [],
-   "gecko_id": "spacex-coinbase-tokenized-stock",
-   "liq": 1074313,
-   "mcap": 4163374.79719368,
-   "name": "Space Exploration Technologies Corp.",
-   "net": "base",
-   "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
-   "price": 135.705903753572,
-   "rsi": 48.5,
+   "gecko_id": "claudia-2",
+   "liq": 635808,
+   "mcap": 15953604.0937851,
+   "name": "Claudia",
+   "net": "solana",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "price": 0.017057659964479374,
+   "rsi": 68.2,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "SPCXC",
-   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
-   "trend_up": false,
+   "symbol": "CLAUDIA",
+   "token": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe",
-   "vol24h": 10140742
+   "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "vol24h": 11106200
   },
   {
-   "age_d": 434.4,
-   "atr": 0.005621600314703296,
-   "bar_ts": 1796209200000,
+   "age_d": 434.5,
+   "atr": 0.005499359021850611,
+   "bar_ts": 1796212800000,
    "chain": "BSC",
-   "chg24h": -8.017,
-   "chg7d": 12.8,
-   "close": 0.17841525809581898,
-   "ema20": 0.18717741503094748,
-   "ema50": 0.18486370056964674,
+   "chg24h": -10.674,
+   "chg7d": 15.2,
+   "close": 0.18143924427636499,
+   "ema20": 0.1866309225765645,
+   "ema50": 0.18472884961995217,
    "fails": [],
    "gecko_id": "chainopera-ai",
-   "liq": 1497550,
-   "mcap": 33633665.8936337,
+   "liq": 1506579,
+   "mcap": 34066783.4522076,
    "name": "ChainOpera AI",
    "net": "bsc",
    "pool": "0x778121b464151fe5d931587c457e48fcaaa0dc7a",
-   "price": 0.178902384910425,
-   "rsi": 39.5,
+   "price": 0.181206200538236,
+   "rsi": 43.6,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "COAI",
@@ -347,7 +349,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x778121b464151fe5d931587c457e48fcaaa0dc7a",
-   "vol24h": 8379765
+   "vol24h": 8173942
   }
  ]
 }
