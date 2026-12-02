@@ -1,14 +1,7 @@
 {
- "checked": 87,
+ "checked": 86,
  "errors": [],
  "rejected": [
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "TRUMP"
-  },
   {
    "chain": "Solana",
    "fails": [
@@ -93,6 +86,15 @@
   {
    "chain": "Solana",
    "fails": [
+    "mint authority on",
+    "freeze authority on",
+    "balances can be changed"
+   ],
+   "symbol": "BRK.BX"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -123,23 +125,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "ANSEM"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "POIS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "BRK.BX"
+   "symbol": "PUMPCHAN"
   },
   {
    "chain": "Base",
@@ -188,6 +177,20 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "POD"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "KNTQ"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "VVV"
   },
   {
@@ -202,7 +205,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "POD"
+   "symbol": "GOOGLC"
   },
   {
    "chain": "Base",
@@ -228,9 +231,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "SOGNI"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -245,21 +248,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ANTC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "GOOGLC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
    "symbol": "AMZNC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "SOGNI"
   },
   {
    "chain": "Base",
@@ -280,38 +276,45 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "RIVER"
+   "symbol": "FIGHT"
   },
   {
    "chain": "BSC",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "FIGHT"
+   "symbol": "RIVER"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "BTW"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796205924,
+ "updated": 1796209523,
  "watchlist": [
   {
-   "age_d": 56.3,
-   "atr": 0.001815994478129316,
-   "bar_ts": 1796202000000,
+   "age_d": 56.4,
+   "atr": 0.0017556007947508118,
+   "bar_ts": 1796205600000,
    "chain": "Solana",
-   "chg24h": 110.747,
-   "chg7d": 95.3,
-   "close": 0.015154083976182764,
-   "ema20": 0.013408584550944389,
-   "ema50": 0.010844187554217571,
+   "chg24h": 105.792,
+   "chg7d": 96.4,
+   "close": 0.015172381479260987,
+   "ema20": 0.013576565210512067,
+   "ema50": 0.011013883702012924,
    "fails": [],
    "gecko_id": "claudia-2",
-   "liq": 606631,
-   "mcap": 14500350.6143097,
+   "liq": 601160,
+   "mcap": 14204330.5174952,
    "name": "Claudia",
    "net": "solana",
    "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "price": 0.015405729219394254,
-   "rsi": 63.6,
+   "price": 0.015011785803958741,
+   "rsi": 63.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "CLAUDIA",
@@ -319,35 +322,37 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "vol24h": 10916571
+   "vol24h": 10972934
   },
   {
-   "age_d": 27.1,
-   "atr": 0.00856096236305746,
-   "bar_ts": 1796202000000,
-   "chain": "Base",
-   "chg24h": -15.023,
-   "chg7d": 51.5,
-   "close": 0.23689558554176895,
-   "ema20": 0.25579416905310326,
-   "ema50": 0.2539819877961846,
+   "age_d": 683.2,
+   "atr": 0.028708804195396863,
+   "bar_ts": 1796205600000,
+   "chain": "Solana",
+   "chg24h": -0.317,
+   "chg7d": -4.2,
+   "close": 0.7881660592043106,
+   "ema20": 0.8214048630505402,
+   "ema50": 0.8048075950621546,
    "fails": [],
-   "gecko_id": "kinetiq",
-   "liq": 596954,
-   "mcap": 89614510.6353866,
-   "name": "Kinetiq Governance Token",
-   "net": "base",
-   "pool": "0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
-   "price": 0.238325248282187,
-   "rsi": 32.7,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "KNTQ",
-   "token": "0xb80194e3868511b8f43e1d5d6e255cd9e7c3e7dd",
+   "gecko_id": "official-trump",
+   "liq": 3573668,
+   "mcap": 231828533.763335,
+   "name": "OFFICIAL TRUMP",
+   "net": "solana",
+   "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "price": 0.7888865259908078,
+   "rsi": 41.9,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "TRUMP",
+   "token": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x2acfe5952ea0e78c73ea7ca5d709c3c1c13ab661",
-   "vol24h": 9301374
+   "url": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+   "vol24h": 9343469
   }
  ]
 }
