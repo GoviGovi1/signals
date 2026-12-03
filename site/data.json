@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "DYDX-PERP-1796252400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 3.2x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 0.066597 (2.4R away, 4h swing/swing/volume node)",
-    "Stop 0.072628 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 4.3% over 7d",
-    "OI +3% 24h",
-    "Sector: Decentralized Exchange +0.0% 7d (middle, #6 of 20)",
-    "Track record: +0.5R on DYDX in the last 45 days (backtest)"
-   ],
-   "coin": "DYDX",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.07083,
-   "sl0": 0.07262821376842879,
-   "sl": 0.07083,
-   "tps": [
-    0.06673139510239962,
-    0.06464486603263216,
-    0.06284665226420337
-   ],
-   "lev": 1,
-   "funding_pct": 0.01,
-   "status": "tp1",
-   "hits": 1,
-   "opened": "2026-12-03T00:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.07071,
-   "last_ts": "2026-12-03T14:35:21+00:00",
-   "move_pct": 0.17,
-   "closed": false,
-   "rsi": 37.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/DYDX-PERP-1796252400.png",
-   "setup": "BREAKOUT20"
-  },
-  {
    "id": "DATA-PERP-1796274000",
    "kind": "TA",
    "score": 0,
@@ -79,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06921,
-   "last_ts": "2026-12-03T14:35:21+00:00",
-   "move_pct": 2.45,
+   "last": 0.0691,
+   "last_ts": "2026-12-03T14:40:26+00:00",
+   "move_pct": 2.61,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -118,7 +73,7 @@
     0.14809859315176233
    ],
    "lev": 1,
-   "funding_pct": 0.0091,
+   "funding_pct": 0.0099,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-03T06:00:00+00:00",
@@ -126,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1649,
-   "last_ts": "2026-12-03T14:35:21+00:00",
-   "move_pct": 1.61,
+   "last": 0.1651,
+   "last_ts": "2026-12-03T14:40:26+00:00",
+   "move_pct": 1.49,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
@@ -171,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02889,
-   "last_ts": "2026-12-03T14:35:21+00:00",
-   "move_pct": -1.19,
+   "last": 0.02884,
+   "last_ts": "2026-12-03T14:40:26+00:00",
+   "move_pct": -1.02,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -183,6 +138,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "DYDX-PERP-1796252400",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 3.2x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.066597 (2.4R away, 4h swing/swing/volume node)",
+    "Stop 0.072628 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 4.3% over 7d",
+    "OI +3% 24h",
+    "Sector: Decentralized Exchange +0.0% 7d (middle, #6 of 20)",
+    "Track record: +0.5R on DYDX in the last 45 days (backtest)"
+   ],
+   "coin": "DYDX",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.07083,
+   "sl0": 0.07262821376842879,
+   "sl": 0.07083,
+   "tps": [
+    0.06673139510239962,
+    0.06464486603263216,
+    0.06284665226420337
+   ],
+   "lev": 1,
+   "funding_pct": 0.01,
+   "status": "stopped_be",
+   "hits": 1,
+   "opened": "2026-12-03T00:00:00+00:00",
+   "closed_at": "2026-12-03T14:40:26+00:00",
+   "exit_price": 0.07083,
+   "result_r": 0.57,
+   "result_pct": 1.45,
+   "last": 0.07086,
+   "last_ts": "2026-12-03T14:40:26+00:00",
+   "move_pct": 0.17,
+   "closed": true,
+   "rsi": 37.8,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/DYDX-PERP-1796252400.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "PEOPLE-PERP-1796274000",
    "kind": "TA",
@@ -1920,7 +1920,7 @@
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/CASHCAT-PERP-HOT-20787.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2755,57 +2755,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "CFG-SPOT-HOT-20785",
-   "kind": "HOT",
-   "score": 462.52,
-   "reasons": [
-    "24h hot mover +21% with volume spike (3.7x the prior 3 days)",
-    "24h volume $1.3M on the OKX spot book, listed 1963 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.057646 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "CFG",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.06183,
-   "sl0": 0.05764588589498381,
-   "sl": 0.06183,
-   "tps": [
-    0.0660141141050162,
-    0.0701982282100324,
-    0.07438234231504859
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 2,
-   "opened": "2026-11-28T01:20:22+00:00",
-   "closed_at": "2026-11-28T06:45:29+00:00",
-   "exit_price": 0.06183,
-   "result_r": 0.75,
-   "result_pct": 5.08,
-   "last": 0.06178,
-   "last_ts": "2026-11-28T06:45:29+00:00",
-   "move_pct": 1.7,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "only spot is listed",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 409,
-   "wins": 186,
+   "trades": 410,
+   "wins": 187,
    "losses": 223,
-   "win_rate": 45.5,
-   "total_r": 27.8,
-   "avg_r": 0.068,
-   "total_pct": 103.17
+   "win_rate": 45.6,
+   "total_r": 28.37,
+   "avg_r": 0.069,
+   "total_pct": 104.62
   },
   "SPOT": {
    "trades": 118,
@@ -2817,13 +2777,13 @@
    "total_pct": -27.59
   },
   "PERP": {
-   "trades": 271,
-   "wins": 134,
+   "trades": 272,
+   "wins": 135,
    "losses": 137,
-   "win_rate": 49.4,
-   "total_r": 54.16,
-   "avg_r": 0.2,
-   "total_pct": 118.38
+   "win_rate": 49.6,
+   "total_r": 54.73,
+   "avg_r": 0.201,
+   "total_pct": 119.83
   },
   "DEX": {
    "trades": 20,
@@ -2854,13 +2814,13 @@
     "total_pct": 12.38
    },
    "TA": {
-    "trades": 278,
-    "wins": 118,
+    "trades": 279,
+    "wins": 119,
     "losses": 160,
-    "win_rate": 42.4,
-    "total_r": 26.36,
-    "avg_r": 0.095,
-    "total_pct": 98.43
+    "win_rate": 42.7,
+    "total_r": 26.93,
+    "avg_r": 0.097,
+    "total_pct": 99.88
    }
   },
   "coins": {
@@ -3432,13 +3392,13 @@
     "total_pct": 27.0
    },
    "DYDX": {
-    "trades": 1,
-    "wins": 0,
+    "trades": 2,
+    "wins": 1,
     "losses": 1,
-    "win_rate": 0.0,
-    "total_r": -1.0,
-    "avg_r": -1.0,
-    "total_pct": -2.77
+    "win_rate": 50.0,
+    "total_r": -0.43,
+    "avg_r": -0.215,
+    "total_pct": -1.32
    },
    "EDGE": {
     "trades": 1,
@@ -4602,7 +4562,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7985,28 +7945,6 @@
     ]
    },
    {
-    "id": "exchange-based-tokens",
-    "name": "Exchange Based Tokens",
-    "chg7d": -4.75,
-    "top": [
-     "BNB",
-     "HYPE",
-     "LEO",
-     "WBT",
-     "UNI"
-    ],
-    "tracked": [
-     "BNB",
-     "HYPE",
-     "PUMP",
-     "UNI",
-     "MMT",
-     "OKB",
-     "CRV",
-     "ASTER"
-    ]
-   },
-   {
     "id": "meme-token",
     "name": "Meme Token",
     "chg7d": -4.87,
@@ -8026,6 +7964,28 @@
      "USELESS",
      "PNUT",
      "SHIB"
+    ]
+   },
+   {
+    "id": "exchange-based-tokens",
+    "name": "Exchange Based Tokens",
+    "chg7d": -6.18,
+    "top": [
+     "BNB",
+     "HYPE",
+     "LEO",
+     "WBT",
+     "UNI"
+    ],
+    "tracked": [
+     "BNB",
+     "HYPE",
+     "PUMP",
+     "UNI",
+     "MMT",
+     "OKB",
+     "CRV",
+     "ASTER"
     ]
    },
    {
@@ -8440,7 +8400,7 @@
   "updated": {
    "unlocks": 1796292924,
    "onchain": 1796306731,
-   "sectors": 1796307924,
+   "sectors": 1796308826,
    "listings": 1796307924,
    "fundamentals": 1796292925
   }
@@ -8479,6 +8439,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3e08b78318ba3d193d57d9cd58c5ebd8a506aae7174baa00395912ebde50df33",
- "generated": "2026-12-03T14:35:24+00:00"
+ "digest": "1028e335e3e1726c139e1313a3b0db1b96e6d9e12b0f97db74792f3c6726c91c",
+ "generated": "2026-12-03T14:40:30+00:00"
 }
