@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06961,
-   "last_ts": "2026-12-03T14:25:24+00:00",
-   "move_pct": 1.72,
+   "last": 0.07029,
+   "last_ts": "2026-12-03T14:30:30+00:00",
+   "move_pct": 0.76,
    "closed": false,
    "rsi": 37.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06782,
-   "last_ts": "2026-12-03T14:25:24+00:00",
-   "move_pct": 4.41,
+   "last": 0.06863,
+   "last_ts": "2026-12-03T14:30:30+00:00",
+   "move_pct": 3.27,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -118,7 +118,7 @@
     0.14809859315176233
    ],
    "lev": 1,
-   "funding_pct": 0.0083,
+   "funding_pct": 0.0088,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-03T06:00:00+00:00",
@@ -126,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1615,
-   "last_ts": "2026-12-03T14:25:24+00:00",
-   "move_pct": 3.64,
+   "last": 0.164,
+   "last_ts": "2026-12-03T14:30:30+00:00",
+   "move_pct": 2.15,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
@@ -171,16 +171,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02831,
-   "last_ts": "2026-12-03T14:25:24+00:00",
-   "move_pct": 0.84,
+   "last": 0.02868,
+   "last_ts": "2026-12-03T14:30:30+00:00",
+   "move_pct": -0.46,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/MOODENG-PERP-1796274000.png",
    "setup": "BREAKOUT20"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "PEOPLE-PERP-1796274000",
    "kind": "TA",
@@ -208,25 +210,23 @@
    ],
    "lev": 1,
    "funding_pct": -0.0031,
-   "status": "tp1",
+   "status": "stopped_be",
    "hits": 1,
    "opened": "2026-12-03T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.004788,
-   "last_ts": "2026-12-03T14:25:24+00:00",
+   "closed_at": "2026-12-03T14:30:30+00:00",
+   "exit_price": 0.004839,
+   "result_r": 0.692,
+   "result_pct": 1.56,
+   "last": 0.004847,
+   "last_ts": "2026-12-03T14:30:30+00:00",
    "move_pct": 1.05,
-   "closed": false,
+   "closed": true,
    "rsi": 29.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/PEOPLE-PERP-1796274000.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "SNX-PERP-1796173200",
    "kind": "TA",
@@ -1966,7 +1966,7 @@
    "rsi": 67.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/RAY-SPOT-1796018400.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2795,62 +2795,17 @@
    "market_reason": "only spot is listed",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "BILL-PERP-1795795200",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.004046, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.0043317 (2.1R away, 4h swing/swing)",
-    "Stop 0.0039931 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 6.3% over 7d",
-    "OI +4% 24h",
-    "funding +0.082%/8h: longs crowded",
-    "Track record: +9.4R on BILL in the last 45 days (backtest)"
-   ],
-   "coin": "BILL",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.004104,
-   "sl0": 0.00399305524640573,
-   "sl": 0.00399305524640573,
-   "tps": [
-    0.004322583409040516,
-    0.004380916742373849,
-    0.00455391674237385
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-27T17:00:00+00:00",
-   "closed_at": "2026-11-28T05:45:20+00:00",
-   "exit_price": 0.00399305524640573,
-   "result_r": -1.0,
-   "result_pct": -2.7,
-   "last": 0.004006,
-   "last_ts": "2026-11-28T05:45:20+00:00",
-   "move_pct": -0.68,
-   "closed": true,
-   "rsi": 63.1,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 408,
-   "wins": 185,
+   "trades": 409,
+   "wins": 186,
    "losses": 223,
-   "win_rate": 45.3,
-   "total_r": 27.11,
-   "avg_r": 0.066,
-   "total_pct": 101.61
+   "win_rate": 45.5,
+   "total_r": 27.8,
+   "avg_r": 0.068,
+   "total_pct": 103.17
   },
   "SPOT": {
    "trades": 118,
@@ -2862,13 +2817,13 @@
    "total_pct": -27.59
   },
   "PERP": {
-   "trades": 270,
-   "wins": 133,
+   "trades": 271,
+   "wins": 134,
    "losses": 137,
-   "win_rate": 49.3,
-   "total_r": 53.47,
-   "avg_r": 0.198,
-   "total_pct": 116.82
+   "win_rate": 49.4,
+   "total_r": 54.16,
+   "avg_r": 0.2,
+   "total_pct": 118.38
   },
   "DEX": {
    "trades": 20,
@@ -2899,13 +2854,13 @@
     "total_pct": 12.38
    },
    "TA": {
-    "trades": 277,
-    "wins": 117,
+    "trades": 278,
+    "wins": 118,
     "losses": 160,
-    "win_rate": 42.2,
-    "total_r": 25.66,
-    "avg_r": 0.093,
-    "total_pct": 96.87
+    "win_rate": 42.4,
+    "total_r": 26.36,
+    "avg_r": 0.095,
+    "total_pct": 98.43
    }
   },
   "coins": {
@@ -4089,13 +4044,13 @@
     "total_pct": -1.93
    },
    "PEOPLE": {
-    "trades": 1,
-    "wins": 1,
+    "trades": 2,
+    "wins": 2,
     "losses": 0,
     "win_rate": 100.0,
-    "total_r": 3.73,
-    "avg_r": 3.725,
-    "total_pct": 7.61
+    "total_r": 4.42,
+    "avg_r": 2.208,
+    "total_pct": 9.17
    },
    "PIEVERSE": {
     "trades": 3,
@@ -4647,7 +4602,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8524,6 +8479,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6b2db02b0cb78038059ff56539ee56c0c1e7456116c49d41564b52b90d82b68b",
- "generated": "2026-12-03T14:25:28+00:00"
+ "digest": "8a60906b551bc5e649f014b172755f06790e78c801d5398d769f3fb419978026",
+ "generated": "2026-12-03T14:30:35+00:00"
 }
