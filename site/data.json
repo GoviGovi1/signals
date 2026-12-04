@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06302,
-   "last_ts": "2026-12-04T08:25:21+00:00",
-   "move_pct": 11.18,
+   "last": 0.06269,
+   "last_ts": "2026-12-04T08:30:31+00:00",
+   "move_pct": 11.64,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02662,
-   "last_ts": "2026-12-04T08:25:21+00:00",
-   "move_pct": 6.76,
+   "last": 0.02653,
+   "last_ts": "2026-12-04T08:30:31+00:00",
+   "move_pct": 7.08,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -117,7 +117,7 @@
     0.06385227626190183
    ],
    "lev": 1,
-   "funding_pct": -0.0044,
+   "funding_pct": -0.0038,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T00:00:00+00:00",
@@ -125,56 +125,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06721,
-   "last_ts": "2026-12-04T08:25:21+00:00",
-   "move_pct": 1.49,
+   "last": 0.06702,
+   "last_ts": "2026-12-04T08:30:31+00:00",
+   "move_pct": 1.77,
    "closed": false,
    "rsi": 30.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/POL-PERP-1796338800.png",
    "setup": "RETEST"
-  },
-  {
-   "id": "ZEC-SPOT-HOT-20791",
-   "kind": "HOT",
-   "score": 578.92,
-   "reasons": [
-    "24h hot mover +22% with volume spike (3.1x the prior 3 days)",
-    "24h volume $161.8M on the OKX spot book, listed 375 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 871.44 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
-    "News (bullish, Decrypt, 3h ago): Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
-   ],
-   "coin": "ZEC",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 945.3,
-   "sl0": 871.4402978093985,
-   "sl": 871.4402978093985,
-   "tps": [
-    1019.1597021906014,
-    1093.0194043812028,
-    1166.8791065718042
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-04T00:00:31+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 877.91,
-   "last_ts": "2026-12-04T08:25:21+00:00",
-   "move_pct": -7.13,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ZEC-SPOT-HOT-20791.png",
-   "setup": "HOT24"
   },
   {
    "id": "ALGO-SPOT-HOT-20791",
@@ -206,9 +165,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09891,
-   "last_ts": "2026-12-04T08:25:21+00:00",
-   "move_pct": 3.04,
+   "last": 0.0984,
+   "last_ts": "2026-12-04T08:30:31+00:00",
+   "move_pct": 2.51,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -218,6 +177,47 @@
   }
  ],
  "closed": [
+  {
+   "id": "ZEC-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 578.92,
+   "reasons": [
+    "24h hot mover +22% with volume spike (3.1x the prior 3 days)",
+    "24h volume $161.8M on the OKX spot book, listed 375 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 871.44 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
+    "News (bullish, Decrypt, 3h ago): Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+   ],
+   "coin": "ZEC",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 945.3,
+   "sl0": 871.4402978093985,
+   "sl": 871.4402978093985,
+   "tps": [
+    1019.1597021906014,
+    1093.0194043812028,
+    1166.8791065718042
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-04T00:00:31+00:00",
+   "closed_at": "2026-12-04T08:30:31+00:00",
+   "exit_price": 871.4402978093985,
+   "result_r": -1.0,
+   "result_pct": -7.81,
+   "last": 871.33,
+   "last_ts": "2026-12-04T08:30:31+00:00",
+   "move_pct": -7.13,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ZEC-SPOT-HOT-20791.png",
+   "setup": "HOT24"
+  },
   {
    "id": "STRK-SPOT-HOT-20791",
    "kind": "HOT",
@@ -1962,7 +1962,7 @@
    "rsi": 33.2,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/EIGEN-PERP-1796043600.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2788,71 +2788,26 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "NIGHT-SPOT-1795856400",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Broke out of a 4-day range at 0.051387 (range 0.045507\u20130.051387) on 6.6x volume",
-    "Timeframes: 1d up, 4h up, 4h structure mixed",
-    "No resistance overhead in the last 50 days",
-    "Stop 0.050983 (2 ATR); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Stronger than BTC by 28.8% over 7d",
-    "OI +13% 24h with breakout",
-    "Sector: Layer 1 +7.0% 7d (leading, #3 of 20)",
-    "Track record: +2.4R on NIGHT in the last 45 days (backtest)"
-   ],
-   "coin": "NIGHT",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.052838,
-   "sl0": 0.05102721081260743,
-   "sl": 0.052838,
-   "tps": [
-    0.054648789187392584,
-    0.056459578374785165,
-    0.05827036756217774
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-11-28T10:00:00+00:00",
-   "closed_at": "2026-11-28T14:50:20+00:00",
-   "exit_price": 0.052838,
-   "result_r": 0.25,
-   "result_pct": 0.86,
-   "last": 0.053408,
-   "last_ts": "2026-11-28T14:50:20+00:00",
-   "move_pct": 1.63,
-   "closed": true,
-   "rsi": 73.0,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 412,
+   "trades": 413,
    "wins": 188,
-   "losses": 224,
-   "win_rate": 45.6,
-   "total_r": 28.12,
-   "avg_r": 0.068,
-   "total_pct": 95.53
+   "losses": 225,
+   "win_rate": 45.5,
+   "total_r": 27.12,
+   "avg_r": 0.066,
+   "total_pct": 87.72
   },
   "SPOT": {
-   "trades": 119,
+   "trades": 120,
    "wins": 42,
-   "losses": 77,
-   "win_rate": 35.3,
-   "total_r": -24.11,
-   "avg_r": -0.203,
-   "total_pct": -39.59
+   "losses": 78,
+   "win_rate": 35.0,
+   "total_r": -25.11,
+   "avg_r": -0.209,
+   "total_pct": -47.4
   },
   "PERP": {
    "trades": 273,
@@ -2874,13 +2829,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 112,
+    "trades": 113,
     "wins": 58,
-    "losses": 54,
-    "win_rate": 51.8,
-    "total_r": 3.69,
-    "avg_r": 0.033,
-    "total_pct": -19.64
+    "losses": 55,
+    "win_rate": 51.3,
+    "total_r": 2.69,
+    "avg_r": 0.024,
+    "total_pct": -27.45
    },
    "ONCHAIN": {
     "trades": 20,
@@ -4603,6 +4558,15 @@
     "avg_r": -0.505,
     "total_pct": -9.5
    },
+   "ZEC": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -7.81
+   },
    "ZEN": {
     "trades": 1,
     "wins": 0,
@@ -4640,7 +4604,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8511,7 +8475,7 @@
   "updated": {
    "unlocks": 1796358319,
    "onchain": 1796371523,
-   "sectors": 1796372126,
+   "sectors": 1796373031,
    "listings": 1796371523,
    "fundamentals": 1796358320
   }
@@ -8550,6 +8514,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "ab9969a0effba26336cadeefacf01a2b669511cf245499bb354c37a4b03651dc",
- "generated": "2026-12-04T08:25:24+00:00"
+ "digest": "0a5ef043e53393800ddb2962305cb367c263bc255e7710086377e29d087b7793",
+ "generated": "2026-12-04T08:30:35+00:00"
 }
