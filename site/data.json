@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.063,
-   "last_ts": "2026-12-04T09:55:21+00:00",
-   "move_pct": 11.21,
+   "last": 0.06298,
+   "last_ts": "2026-12-04T10:00:36+00:00",
+   "move_pct": 11.23,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02668,
-   "last_ts": "2026-12-04T09:55:21+00:00",
-   "move_pct": 6.55,
+   "last": 0.02669,
+   "last_ts": "2026-12-04T10:00:36+00:00",
+   "move_pct": 6.51,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -110,24 +110,24 @@
    "side": "SHORT",
    "entry": 0.06823,
    "sl0": 0.06968924124603272,
-   "sl": 0.06968924124603272,
+   "sl": 0.06823,
    "tps": [
     0.06677075875396728,
     0.06531151750793456,
     0.06385227626190183
    ],
    "lev": 1,
-   "funding_pct": -0.0026,
-   "status": "open",
-   "hits": 0,
+   "funding_pct": -0.0021,
+   "status": "tp1",
+   "hits": 1,
    "opened": "2026-12-04T00:00:00+00:00",
    "closed_at": null,
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06692,
-   "last_ts": "2026-12-04T09:55:21+00:00",
-   "move_pct": 1.92,
+   "last": 0.06678,
+   "last_ts": "2026-12-04T10:00:36+00:00",
+   "move_pct": 2.13,
    "closed": false,
    "rsi": 30.9,
    "trade_on": "Perps 1x",
@@ -165,15 +165,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10305,
-   "last_ts": "2026-12-04T09:55:21+00:00",
-   "move_pct": 7.35,
+   "last": 0.10212,
+   "last_ts": "2026-12-04T10:00:36+00:00",
+   "move_pct": 6.39,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/ALGO-SPOT-HOT-20791.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "FLOCK-PERP-1796374800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed below the last swing low 0.0258, after a lower high",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "No support below in the last 50 days",
+    "Stop 0.026719 (2 ATR); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 2.5% over 7d",
+    "OI +2% 24h",
+    "Track record: +2.2R on FLOCK in the last 45 days (backtest)"
+   ],
+   "coin": "FLOCK",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.02553,
+   "sl0": 0.026719256600199318,
+   "sl": 0.026719256600199318,
+   "tps": [
+    0.024340743399800684,
+    0.023151486799601367,
+    0.02196223019940205
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T10:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.02555,
+   "last_ts": "2026-12-04T10:00:36+00:00",
+   "move_pct": -0.08,
+   "closed": false,
+   "rsi": 34.9,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/FLOCK-PERP-1796374800.png",
+   "setup": "BOS"
   }
  ],
  "closed": [
@@ -4604,7 +4648,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8014,21 +8058,6 @@
     ]
    },
    {
-    "id": "interoperability",
-    "name": "Interoperability",
-    "chg7d": -6.87,
-    "top": [
-     "TRAC",
-     "W",
-     "CKB",
-     "AXL",
-     "PHA"
-    ],
-    "tracked": [
-     "W"
-    ]
-   },
-   {
     "id": "decentralized-finance-defi",
     "name": "Decentralized Finance DeFi",
     "chg7d": -7.35,
@@ -8087,6 +8116,21 @@
      "ASTER",
      "CRV",
      "MMT"
+    ]
+   },
+   {
+    "id": "interoperability",
+    "name": "Interoperability",
+    "chg7d": -8.3,
+    "top": [
+     "TRAC",
+     "W",
+     "CKB",
+     "AXL",
+     "PHA"
+    ],
+    "tracked": [
+     "W"
     ]
    },
    {
@@ -8473,7 +8517,7 @@
   "updated": {
    "unlocks": 1796358319,
    "onchain": 1796375121,
-   "sectors": 1796377524,
+   "sectors": 1796378436,
    "listings": 1796375426,
    "fundamentals": 1796358320
   }
@@ -8512,6 +8556,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e5072b48340e050ce6e455c0d71aecb471f44d1415c5884afedb5e0b71d7af78",
- "generated": "2026-12-04T09:55:25+00:00"
+ "digest": "ad875984513d174f20352c336b52b2fd9a383030ec406278b3a17987eaf9a90f",
+ "generated": "2026-12-04T10:01:27+00:00"
 }
