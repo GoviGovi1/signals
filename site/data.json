@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06251,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": 11.9,
+   "last": 0.06238,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": 12.08,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,55 +79,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02633,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": 7.78,
+   "last": 0.02622,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": 8.16,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/MOODENG-PERP-1796274000.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "ALGO-SPOT-HOT-20791",
-   "kind": "HOT",
-   "score": 873.18,
-   "reasons": [
-    "24h hot mover +20% with volume spike (20x+ the prior 3 days)",
-    "24h volume $17.1M on the OKX spot book, listed 2135 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.08733 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ALGO",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.09599,
-   "sl0": 0.08733047935979345,
-   "sl": 0.09599,
-   "tps": [
-    0.10464952064020656,
-    0.11330904128041314,
-    0.1219685619206197
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp1",
-   "hits": 1,
-   "opened": "2026-12-04T00:40:26+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.0966,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": 0.64,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ALGO-SPOT-HOT-20791.png",
-   "setup": "HOT24"
   },
   {
    "id": "FLOCK-PERP-1796374800",
@@ -163,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02518,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": 1.37,
+   "last": 0.02499,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": 2.12,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -208,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.08604,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": 2.12,
+   "last": 0.08571,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": 2.49,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -245,7 +205,7 @@
     0.05625915096735801
    ],
    "lev": 1,
-   "funding_pct": -0.0042,
+   "funding_pct": -0.0046,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T16:00:00+00:00",
@@ -253,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06676,
-   "last_ts": "2026-12-04T16:30:55+00:00",
-   "move_pct": -0.89,
+   "last": 0.06657,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": -0.6,
    "closed": false,
    "rsi": 32.5,
    "trade_on": "Perps 1x",
@@ -265,6 +225,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "ALGO-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 873.18,
+   "reasons": [
+    "24h hot mover +20% with volume spike (20x+ the prior 3 days)",
+    "24h volume $17.1M on the OKX spot book, listed 2135 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.08733 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ALGO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.09599,
+   "sl0": 0.08733047935979345,
+   "sl": 0.09599,
+   "tps": [
+    0.10464952064020656,
+    0.11330904128041314,
+    0.1219685619206197
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped_be",
+   "hits": 1,
+   "opened": "2026-12-04T00:40:26+00:00",
+   "closed_at": "2026-12-04T16:35:28+00:00",
+   "exit_price": 0.09599,
+   "result_r": 0.25,
+   "result_pct": 2.26,
+   "last": 0.09616,
+   "last_ts": "2026-12-04T16:35:28+00:00",
+   "move_pct": 0.64,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ALGO-SPOT-HOT-20791.png",
+   "setup": "HOT24"
+  },
   {
    "id": "POL-PERP-1796338800",
    "kind": "TA",
@@ -2006,7 +2006,7 @@
    "rsi": 36.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; 1x keeps liquidation 3x+ further away than the stop",
-   "chart": "charts/TRUMP-PERP-1796050800.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2842,66 +2842,26 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "PARTI-SPOT-HOT-20786",
-   "kind": "HOT",
-   "score": 792.46,
-   "reasons": [
-    "24h hot mover +22% with volume spike (20x+ the prior 3 days)",
-    "24h volume $947k on the OKX spot book, listed 614 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.039738 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "PARTI",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.04281,
-   "sl0": 0.03973793191029489,
-   "sl": 0.03973793191029489,
-   "tps": [
-    0.04588206808970511,
-    0.04895413617941021,
-    0.05202620426911532
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-29T00:00:31+00:00",
-   "closed_at": "2026-11-29T03:40:28+00:00",
-   "exit_price": 0.03973793191029489,
-   "result_r": -1.0,
-   "result_pct": -7.18,
-   "last": 0.04106,
-   "last_ts": "2026-11-29T03:40:28+00:00",
-   "move_pct": -1.42,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 414,
-   "wins": 189,
+   "trades": 415,
+   "wins": 190,
    "losses": 225,
-   "win_rate": 45.7,
-   "total_r": 27.37,
-   "avg_r": 0.066,
-   "total_pct": 88.25
+   "win_rate": 45.8,
+   "total_r": 27.62,
+   "avg_r": 0.067,
+   "total_pct": 90.51
   },
   "SPOT": {
-   "trades": 120,
-   "wins": 42,
+   "trades": 121,
+   "wins": 43,
    "losses": 78,
-   "win_rate": 35.0,
-   "total_r": -25.11,
-   "avg_r": -0.209,
-   "total_pct": -47.4
+   "win_rate": 35.5,
+   "total_r": -24.86,
+   "avg_r": -0.205,
+   "total_pct": -45.14
   },
   "PERP": {
    "trades": 274,
@@ -2923,13 +2883,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 113,
-    "wins": 58,
+    "trades": 114,
+    "wins": 59,
     "losses": 55,
-    "win_rate": 51.3,
-    "total_r": 2.69,
-    "avg_r": 0.024,
-    "total_pct": -27.45
+    "win_rate": 51.8,
+    "total_r": 2.94,
+    "avg_r": 0.026,
+    "total_pct": -25.19
    },
    "ONCHAIN": {
     "trades": 20,
@@ -3076,6 +3036,15 @@
     "total_r": 0.25,
     "avg_r": 0.083,
     "total_pct": 3.0
+   },
+   "ALGO": {
+    "trades": 1,
+    "wins": 1,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_r": 0.25,
+    "avg_r": 0.25,
+    "total_pct": 2.26
    },
    "ANIME": {
     "trades": 2,
@@ -4707,7 +4676,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8590,7 +8559,7 @@
    "unlocks": 1796401829,
    "onchain": 1796400321,
    "sectors": 1796401855,
-   "listings": 1796398521,
+   "listings": 1796402128,
    "fundamentals": 1796401830
   }
  },
@@ -8628,6 +8597,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3747a6c49d922dc8a1e32d7781e04bb16543bf97e302055b28655d841b538e67",
- "generated": "2026-12-04T16:30:58+00:00"
+ "digest": "7dc0e528e029af7fef87cbac9ddad28775631818bbff9d27513fd567084a0e60",
+ "generated": "2026-12-04T16:35:32+00:00"
 }
