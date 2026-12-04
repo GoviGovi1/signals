@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0631,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": 11.06,
+   "last": 0.06302,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": 11.18,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02661,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": 6.8,
+   "last": 0.02662,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": 6.76,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -117,7 +117,7 @@
     0.06385227626190183
    ],
    "lev": 1,
-   "funding_pct": -0.005,
+   "funding_pct": -0.0044,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T00:00:00+00:00",
@@ -125,56 +125,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06729,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": 1.38,
+   "last": 0.06721,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": 1.49,
    "closed": false,
    "rsi": 30.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/POL-PERP-1796338800.png",
    "setup": "RETEST"
-  },
-  {
-   "id": "STRK-SPOT-HOT-20791",
-   "kind": "HOT",
-   "score": 1808.71,
-   "reasons": [
-    "24h hot mover +39% with volume spike (20x+ the prior 3 days)",
-    "24h volume $51.5M on the OKX spot book, listed 1017 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.030527 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
-    "News (neutral, Cointelegraph, 2h ago): STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
-   ],
-   "coin": "STRK",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.03469,
-   "sl0": 0.030527199999999997,
-   "sl": 0.030527199999999997,
-   "tps": [
-    0.0388528,
-    0.0430156,
-    0.047178399999999995
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-04T00:00:31+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.03066,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": -11.62,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/STRK-SPOT-HOT-20791.png",
-   "setup": "HOT24"
   },
   {
    "id": "ZEC-SPOT-HOT-20791",
@@ -207,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 875.99,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": -7.33,
+   "last": 877.91,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": -7.13,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -247,9 +206,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09909,
-   "last_ts": "2026-12-04T08:20:26+00:00",
-   "move_pct": 3.23,
+   "last": 0.09891,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": 3.04,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -259,6 +218,47 @@
   }
  ],
  "closed": [
+  {
+   "id": "STRK-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 1808.71,
+   "reasons": [
+    "24h hot mover +39% with volume spike (20x+ the prior 3 days)",
+    "24h volume $51.5M on the OKX spot book, listed 1017 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.030527 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
+    "News (neutral, Cointelegraph, 2h ago): STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+   ],
+   "coin": "STRK",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.03469,
+   "sl0": 0.030527199999999997,
+   "sl": 0.030527199999999997,
+   "tps": [
+    0.0388528,
+    0.0430156,
+    0.047178399999999995
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-04T00:00:31+00:00",
+   "closed_at": "2026-12-04T08:25:21+00:00",
+   "exit_price": 0.030527199999999997,
+   "result_r": -1.0,
+   "result_pct": -12.0,
+   "last": 0.0305,
+   "last_ts": "2026-12-04T08:25:21+00:00",
+   "move_pct": -11.62,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/STRK-SPOT-HOT-20791.png",
+   "setup": "HOT24"
+  },
   {
    "id": "CRV-PERP-1796274000",
    "kind": "TA",
@@ -2008,7 +2008,7 @@
    "rsi": 66.0,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/AVNT-SPOT-1796032800.png",
+   "chart": null,
    "setup": "RETEST"
   },
   {
@@ -2833,71 +2833,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "RENDER-SPOT-1795744800",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 1.3410, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 1.4022 (2.5R away, 4h swing/swing/volume node)",
-    "Stop 1.3246 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 0.3% over 7d",
-    "OI +6% 24h with breakout",
-    "Sector: DePIN -1.9% 7d (middle, #6 of 20)",
-    "Track record: +0.5R on RENDER in the last 45 days (backtest)"
-   ],
-   "coin": "RENDER",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 1.349,
-   "sl0": 1.3265804029846844,
-   "sl": 1.349,
-   "tps": [
-    1.4021329785075871,
-    1.444289762244631,
-    1.4740672430662098
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-11-27T03:00:00+00:00",
-   "closed_at": "2026-11-28T08:06:19+00:00",
-   "exit_price": 1.349,
-   "result_r": 0.593,
-   "result_pct": 0.98,
-   "last": 1.347,
-   "last_ts": "2026-11-28T08:06:19+00:00",
-   "move_pct": 0.22,
-   "closed": true,
-   "rsi": 67.9,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 411,
+   "trades": 412,
    "wins": 188,
-   "losses": 223,
-   "win_rate": 45.7,
-   "total_r": 29.12,
-   "avg_r": 0.071,
-   "total_pct": 107.53
+   "losses": 224,
+   "win_rate": 45.6,
+   "total_r": 28.12,
+   "avg_r": 0.068,
+   "total_pct": 95.53
   },
   "SPOT": {
-   "trades": 118,
+   "trades": 119,
    "wins": 42,
-   "losses": 76,
-   "win_rate": 35.6,
-   "total_r": -23.11,
-   "avg_r": -0.196,
-   "total_pct": -27.59
+   "losses": 77,
+   "win_rate": 35.3,
+   "total_r": -24.11,
+   "avg_r": -0.203,
+   "total_pct": -39.59
   },
   "PERP": {
    "trades": 273,
@@ -2919,13 +2874,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 111,
+    "trades": 112,
     "wins": 58,
-    "losses": 53,
-    "win_rate": 52.3,
-    "total_r": 4.69,
-    "avg_r": 0.042,
-    "total_pct": -7.64
+    "losses": 54,
+    "win_rate": 51.8,
+    "total_r": 3.69,
+    "avg_r": 0.033,
+    "total_pct": -19.64
    },
    "ONCHAIN": {
     "trades": 20,
@@ -4424,13 +4379,13 @@
     "total_pct": -5.97
    },
    "STRK": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": -0.25,
-    "avg_r": -0.125,
-    "total_pct": -0.25
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": -1.25,
+    "avg_r": -0.417,
+    "total_pct": -12.25
    },
    "T": {
     "trades": 1,
@@ -4685,7 +4640,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8595,6 +8550,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "eb83e96d189bc5903e064bc784c1c67b5576370797683c297f03073817d1fba9",
- "generated": "2026-12-04T08:20:29+00:00"
+ "digest": "ab9969a0effba26336cadeefacf01a2b669511cf245499bb354c37a4b03651dc",
+ "generated": "2026-12-04T08:25:24+00:00"
 }
