@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06317,
-   "last_ts": "2026-12-04T14:55:26+00:00",
-   "move_pct": 10.97,
+   "last": 0.06296,
+   "last_ts": "2026-12-04T15:00:41+00:00",
+   "move_pct": 11.26,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02668,
-   "last_ts": "2026-12-04T14:55:26+00:00",
-   "move_pct": 6.55,
+   "last": 0.02657,
+   "last_ts": "2026-12-04T15:00:41+00:00",
+   "move_pct": 6.94,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10142,
-   "last_ts": "2026-12-04T14:55:26+00:00",
-   "move_pct": 5.66,
+   "last": 0.10184,
+   "last_ts": "2026-12-04T15:00:41+00:00",
+   "move_pct": 6.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -155,7 +155,7 @@
     0.02196223019940205
    ],
    "lev": 1,
-   "funding_pct": 0.022,
+   "funding_pct": 0.0222,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T10:00:00+00:00",
@@ -163,15 +163,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02587,
-   "last_ts": "2026-12-04T14:55:26+00:00",
-   "move_pct": -1.33,
+   "last": 0.02571,
+   "last_ts": "2026-12-04T15:00:41+00:00",
+   "move_pct": -0.71,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/FLOCK-PERP-1796374800.png",
    "setup": "BOS"
+  },
+  {
+   "id": "0G-PERP-1796392800",
+   "kind": "TA",
+   "score": 2,
+   "reasons": [
+    "Chart: Broke down from a 7-day range at 0.08939 (range 0.08939\u20130.1098) on 1.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "No support below in the last 50 days",
+    "Stop 0.090677 (above the breakdown level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 2.9% over 7d",
+    "OI +7% 24h with breakout",
+    "Sector: Artificial Intelligence -12.1% 7d (lagging, #19 of 20)",
+    "Track record: +2.7R on 0G in the last 45 days (backtest)"
+   ],
+   "coin": "0G",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.0879,
+   "sl0": 0.09067669934657936,
+   "sl": 0.09067669934657936,
+   "tps": [
+    0.08512330065342065,
+    0.0823466013068413,
+    0.07956990196026194
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T15:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.08814,
+   "last_ts": "2026-12-04T15:00:41+00:00",
+   "move_pct": -0.27,
+   "closed": false,
+   "rsi": 29.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/0G-PERP-1796392800.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4617,7 +4662,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8057,6 +8102,21 @@
     ]
    },
    {
+    "id": "interoperability",
+    "name": "Interoperability",
+    "chg7d": -7.77,
+    "top": [
+     "TRAC",
+     "W",
+     "CKB",
+     "AXL",
+     "PHA"
+    ],
+    "tracked": [
+     "W"
+    ]
+   },
+   {
     "id": "gaming",
     "name": "Gaming",
     "chg7d": -7.85,
@@ -8098,21 +8158,6 @@
      "CRV",
      "MMT",
      "O"
-    ]
-   },
-   {
-    "id": "interoperability",
-    "name": "Interoperability",
-    "chg7d": -8.3,
-    "top": [
-     "TRAC",
-     "W",
-     "CKB",
-     "AXL",
-     "PHA"
-    ],
-    "tracked": [
-     "W"
     ]
    },
    {
@@ -8499,7 +8544,7 @@
   "updated": {
    "unlocks": 1796380229,
    "onchain": 1796393122,
-   "sectors": 1796395523,
+   "sectors": 1796396441,
    "listings": 1796394631,
    "fundamentals": 1796380230
   }
@@ -8538,6 +8583,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "169f904098c0fab2cc4c94429f7ac624d7a498323122c615642719660382fcc3",
- "generated": "2026-12-04T14:55:28+00:00"
+ "digest": "e5156ba74a266ec4abc1a346b21a95e2c39f9eafca15dacca071550da4fa2ef7",
+ "generated": "2026-12-04T15:01:22+00:00"
 }
