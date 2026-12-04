@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0694,
-   "last_ts": "2026-12-04T00:35:21+00:00",
-   "move_pct": 2.18,
+   "last": 0.06892,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": 2.86,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02796,
-   "last_ts": "2026-12-04T00:35:21+00:00",
-   "move_pct": 2.07,
+   "last": 0.02787,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": 2.38,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -117,7 +117,7 @@
     0.06385227626190183
    ],
    "lev": 1,
-   "funding_pct": -0.0203,
+   "funding_pct": -0.0212,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T00:00:00+00:00",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06872,
-   "last_ts": "2026-12-04T00:35:21+00:00",
-   "move_pct": -0.72,
+   "last": 0.06865,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": -0.62,
    "closed": false,
    "rsi": 30.9,
    "trade_on": "Perps 1x",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03518,
-   "last_ts": "2026-12-04T00:35:21+00:00",
-   "move_pct": 1.41,
+   "last": 0.03466,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": -0.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -207,14 +207,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 958.02,
-   "last_ts": "2026-12-04T00:35:21+00:00",
-   "move_pct": 1.35,
+   "last": 952.25,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": 0.74,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/ZEC-SPOT-HOT-20791.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "ALGO-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 873.18,
+   "reasons": [
+    "24h hot mover +20% with volume spike (20x+ the prior 3 days)",
+    "24h volume $17.1M on the OKX spot book, listed 2135 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.08733 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ALGO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.09599,
+   "sl0": 0.08733047935979345,
+   "sl": 0.08733047935979345,
+   "tps": [
+    0.10464952064020656,
+    0.11330904128041314,
+    0.1219685619206197
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T00:40:26+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.09599,
+   "last_ts": "2026-12-04T00:40:26+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ALGO-SPOT-HOT-20791.png",
    "setup": "HOT24"
   }
  ],
@@ -4645,7 +4685,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8034,6 +8074,28 @@
     ]
    },
    {
+    "id": "exchange-based-tokens",
+    "name": "Exchange Based Tokens",
+    "chg7d": -4.17,
+    "top": [
+     "BNB",
+     "HYPE",
+     "LEO",
+     "WBT",
+     "UNI"
+    ],
+    "tracked": [
+     "BNB",
+     "HYPE",
+     "PUMP",
+     "UNI",
+     "MMT",
+     "OKB",
+     "CRV",
+     "ASTER"
+    ]
+   },
+   {
     "id": "storage",
     "name": "Storage",
     "chg7d": -4.25,
@@ -8092,28 +8154,6 @@
      "AR",
      "IOTA",
      "LPT"
-    ]
-   },
-   {
-    "id": "exchange-based-tokens",
-    "name": "Exchange Based Tokens",
-    "chg7d": -5.33,
-    "top": [
-     "BNB",
-     "HYPE",
-     "LEO",
-     "WBT",
-     "UNI"
-    ],
-    "tracked": [
-     "BNB",
-     "HYPE",
-     "PUMP",
-     "UNI",
-     "MMT",
-     "OKB",
-     "CRV",
-     "ASTER"
     ]
    },
    {
@@ -8458,7 +8498,7 @@
   "updated": {
    "unlocks": 1796336423,
    "onchain": 1796342726,
-   "sectors": 1796343926,
+   "sectors": 1796344826,
    "listings": 1796341527,
    "fundamentals": 1796336424
   }
@@ -8497,6 +8537,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9978ca090f1828b04b05985805d38c3a8536898e9ecdf96fc21e6f34788a2d01",
- "generated": "2026-12-04T00:35:24+00:00"
+ "digest": "e055a43224985a130e3304113d2696099bc6945c935e4ef8aba2171691b24e68",
+ "generated": "2026-12-04T00:40:31+00:00"
 }
