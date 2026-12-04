@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06276,
-   "last_ts": "2026-12-04T15:55:19+00:00",
-   "move_pct": 11.54,
+   "last": 0.06243,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": 12.01,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02636,
-   "last_ts": "2026-12-04T15:55:19+00:00",
-   "move_pct": 7.67,
+   "last": 0.02623,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": 8.13,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09844,
-   "last_ts": "2026-12-04T15:55:19+00:00",
-   "move_pct": 2.55,
+   "last": 0.09818,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": 2.28,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -163,9 +163,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02537,
-   "last_ts": "2026-12-04T15:55:19+00:00",
-   "move_pct": 0.63,
+   "last": 0.02523,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": 1.18,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -208,14 +208,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0868,
-   "last_ts": "2026-12-04T15:55:19+00:00",
-   "move_pct": 1.25,
+   "last": 0.08625,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": 1.88,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/0G-PERP-1796392800.png",
+   "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "POL-PERP-1796396400",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke down from a 10-day range at 0.06643 (range 0.06643\u20130.07891) on 1.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "No support below in the last 50 days",
+    "Stop 0.069474 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 0.4% over 7d",
+    "OI +1% 24h",
+    "Sector: Zero Knowledge ZK -8.5% 7d (middle, #11 of 20)",
+    "Track record: +2.8R on POL in the last 45 days (backtest)"
+   ],
+   "coin": "POL",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.06617,
+   "sl0": 0.069473616344214,
+   "sl": 0.069473616344214,
+   "tps": [
+    0.062866383655786,
+    0.05956276731157201,
+    0.05625915096735801
+   ],
+   "lev": 1,
+   "funding_pct": -0.0074,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T16:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.06618,
+   "last_ts": "2026-12-04T16:00:38+00:00",
+   "move_pct": -0.02,
+   "closed": false,
+   "rsi": 32.5,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/POL-PERP-1796396400.png",
    "setup": "RANGE_BREAK"
   }
  ],
@@ -4662,7 +4707,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8028,9 +8073,24 @@
     ]
    },
    {
+    "id": "privacy-coins",
+    "name": "Privacy Coins",
+    "chg7d": -6.56,
+    "top": [
+     "ZEC",
+     "XMR",
+     "DCR",
+     "MWC",
+     "ZANO"
+    ],
+    "tracked": [
+     "ZEC"
+    ]
+   },
+   {
     "id": "solana-meme-coins",
     "name": "Solana Meme Coins",
-    "chg7d": -6.54,
+    "chg7d": -7.05,
     "top": [
      "PENGU",
      "TRUMP",
@@ -8047,21 +8107,6 @@
      "PNUT",
      "BONK",
      "BOME"
-    ]
-   },
-   {
-    "id": "privacy-coins",
-    "name": "Privacy Coins",
-    "chg7d": -6.56,
-    "top": [
-     "ZEC",
-     "XMR",
-     "DCR",
-     "MWC",
-     "ZANO"
-    ],
-    "tracked": [
-     "ZEC"
     ]
    },
    {
@@ -8546,7 +8591,7 @@
   "updated": {
    "unlocks": 1796380229,
    "onchain": 1796396720,
-   "sectors": 1796399123,
+   "sectors": 1796400037,
    "listings": 1796398521,
    "fundamentals": 1796380230
   }
@@ -8585,6 +8630,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9d7b042f9180299d08bd485b6c6eec81d13b7ba44d75bb1f7f517e83776205a9",
- "generated": "2026-12-04T15:55:23+00:00"
+ "digest": "858f2d11ac49c9360ebcf3e06a6f12e9c1dab64bb41c04b251821bfa4de0b421",
+ "generated": "2026-12-04T16:01:43+00:00"
 }
