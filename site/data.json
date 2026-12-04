@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02558,
-   "last_ts": "2026-12-04T20:55:19+00:00",
-   "move_pct": 10.4,
+   "last": 0.02567,
+   "last_ts": "2026-12-04T21:00:33+00:00",
+   "move_pct": 10.09,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -71,7 +71,7 @@
     0.02196223019940205
    ],
    "lev": 1,
-   "funding_pct": 0.0184,
+   "funding_pct": 0.0259,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-04T10:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0246,
-   "last_ts": "2026-12-04T20:55:19+00:00",
-   "move_pct": 3.64,
+   "last": 0.0247,
+   "last_ts": "2026-12-04T21:00:33+00:00",
+   "move_pct": 3.25,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0845,
-   "last_ts": "2026-12-04T20:55:19+00:00",
-   "move_pct": 3.87,
+   "last": 0.08498,
+   "last_ts": "2026-12-04T21:00:33+00:00",
+   "move_pct": 3.32,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -161,7 +161,7 @@
     0.05625915096735801
    ],
    "lev": 1,
-   "funding_pct": -0.0055,
+   "funding_pct": -0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T16:00:00+00:00",
@@ -169,15 +169,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06589,
-   "last_ts": "2026-12-04T20:55:19+00:00",
-   "move_pct": 0.42,
+   "last": 0.06626,
+   "last_ts": "2026-12-04T21:00:33+00:00",
+   "move_pct": -0.14,
    "closed": false,
    "rsi": 32.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/POL-PERP-1796396400.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "CFX-PERP-1796414400",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Retest of the 0.02978 breakoutdown level held (2h after the break)",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.02832 (2.0R away, 4h swing)",
+    "Stop 0.030136 (above the breakdown level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 3.7% over 7d",
+    "OI +4% 24h",
+    "Track record: +2.2R on CFX in the last 45 days (backtest)"
+   ],
+   "coin": "CFX",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.02954,
+   "sl0": 0.03013625549967421,
+   "sl": 0.03013625549967421,
+   "tps": [
+    0.028409063874918553,
+    0.027812808375244344,
+    0.027216552875570135
+   ],
+   "lev": 1,
+   "funding_pct": 0.0071,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T21:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.02951,
+   "last_ts": "2026-12-04T21:00:33+00:00",
+   "move_pct": 0.1,
+   "closed": false,
+   "rsi": 30.5,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/CFX-PERP-1796414400.png",
+   "setup": "RETEST"
   }
  ],
  "closed": [
@@ -4636,7 +4680,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8023,28 +8067,6 @@
     ]
    },
    {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": -7.05,
-    "top": [
-     "PENGU",
-     "TRUMP",
-     "BONK",
-     "WIF",
-     "USELESS"
-    ],
-    "tracked": [
-     "TRUMP",
-     "PENGU",
-     "USELESS",
-     "WIF",
-     "FARTCOIN",
-     "PNUT",
-     "BONK",
-     "BOME"
-    ]
-   },
-   {
     "id": "lending-borrowing",
     "name": "Lending Borrowing",
     "chg7d": -7.32,
@@ -8227,6 +8249,28 @@
      "ZK",
      "MAGIC",
      "ZEN"
+    ]
+   },
+   {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": -10.65,
+    "top": [
+     "PENGU",
+     "TRUMP",
+     "BONK",
+     "WIF",
+     "USELESS"
+    ],
+    "tracked": [
+     "TRUMP",
+     "PENGU",
+     "USELESS",
+     "WIF",
+     "FARTCOIN",
+     "PNUT",
+     "BONK",
+     "BOME"
     ]
    },
    {
@@ -8518,7 +8562,7 @@
   "updated": {
    "unlocks": 1796401829,
    "onchain": 1796414718,
-   "sectors": 1796417122,
+   "sectors": 1796418033,
    "listings": 1796417719,
    "fundamentals": 1796401830
   }
@@ -8557,6 +8601,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "29ca75447ece4dbf86a47a2e47f39817d801cc94fabd99e7aeebc0aa119ba326",
- "generated": "2026-12-04T20:55:23+00:00"
+ "digest": "2ed4ebeaeda1dabf4ca87e9648a5f43fb2619ddc601c963dd5af2129af17b105",
+ "generated": "2026-12-04T21:01:21+00:00"
 }
