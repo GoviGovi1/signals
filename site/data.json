@@ -27,7 +27,7 @@
     0.024461951542161315
    ],
    "lev": 1,
-   "funding_pct": -0.0009,
+   "funding_pct": -0.0041,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-03T06:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02507,
-   "last_ts": "2026-12-04T21:55:18+00:00",
-   "move_pct": 12.19,
+   "last": 0.02505,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 12.26,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
@@ -71,7 +71,7 @@
     0.02196223019940205
    ],
    "lev": 1,
-   "funding_pct": 0.0293,
+   "funding_pct": 0.0315,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-04T10:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02415,
-   "last_ts": "2026-12-04T21:55:18+00:00",
-   "move_pct": 5.41,
+   "last": 0.02417,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 5.33,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -116,7 +116,7 @@
     0.07956990196026194
    ],
    "lev": 1,
-   "funding_pct": -0.0057,
+   "funding_pct": -0.0055,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-04T15:00:00+00:00",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.08296,
-   "last_ts": "2026-12-04T21:55:18+00:00",
-   "move_pct": 5.62,
+   "last": 0.083,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 5.57,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -161,7 +161,7 @@
     0.05625915096735801
    ],
    "lev": 1,
-   "funding_pct": -0.0032,
+   "funding_pct": -0.0029,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T16:00:00+00:00",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06536,
-   "last_ts": "2026-12-04T21:55:18+00:00",
-   "move_pct": 1.22,
+   "last": 0.06539,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 1.18,
    "closed": false,
    "rsi": 32.5,
    "trade_on": "Perps 1x",
@@ -205,7 +205,7 @@
     0.027216552875570135
    ],
    "lev": 1,
-   "funding_pct": 0.0037,
+   "funding_pct": 0.0042,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-04T21:00:00+00:00",
@@ -213,14 +213,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02884,
-   "last_ts": "2026-12-04T21:55:18+00:00",
-   "move_pct": 2.37,
+   "last": 0.02889,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 2.2,
    "closed": false,
    "rsi": 30.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/CFX-PERP-1796414400.png",
+   "setup": "RETEST"
+  },
+  {
+   "id": "ARKM-PERP-1796418000",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Retest of the 0.06441 breakoutdown level held (3h after the break)",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "No support below in the last 50 days",
+    "Stop 0.065237 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 7.8% over 7d",
+    "OI +2% 24h",
+    "Sector: Decentralized Perpetuals -8.6% 7d (leading, #5 of 20)",
+    "Track record: +2.3R on ARKM in the last 45 days (backtest)"
+   ],
+   "coin": "ARKM",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.06326,
+   "sl0": 0.06523684065635106,
+   "sl": 0.06523684065635106,
+   "tps": [
+    0.06128315934364893,
+    0.05930631868729787,
+    0.057329478030946804
+   ],
+   "lev": 1,
+   "funding_pct": -0.017,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T22:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.06318,
+   "last_ts": "2026-12-04T22:00:41+00:00",
+   "move_pct": 0.13,
+   "closed": false,
+   "rsi": 30.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/ARKM-PERP-1796418000.png",
    "setup": "RETEST"
   }
  ],
@@ -4680,7 +4725,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8030,28 +8075,6 @@
     ]
    },
    {
-    "id": "meme-token",
-    "name": "Meme Token",
-    "chg7d": -6.95,
-    "top": [
-     "DOGE",
-     "SHIB",
-     "M",
-     "PEPE",
-     "\u5e01\u5b89\u4eba\u751f"
-    ],
-    "tracked": [
-     "DOGE",
-     "PEPE",
-     "TRUMP",
-     "MEME",
-     "SHIB",
-     "PENGU",
-     "USELESS",
-     "CASHCAT"
-    ]
-   },
-   {
     "id": "lending-borrowing",
     "name": "Lending Borrowing",
     "chg7d": -7.32,
@@ -8342,6 +8365,28 @@
     ]
    },
    {
+    "id": "meme-token",
+    "name": "Meme Token",
+    "chg7d": -11.54,
+    "top": [
+     "DOGE",
+     "SHIB",
+     "M",
+     "PEPE",
+     "\u5e01\u5b89\u4eba\u751f"
+    ],
+    "tracked": [
+     "DOGE",
+     "PEPE",
+     "TRUMP",
+     "MEME",
+     "SHIB",
+     "PENGU",
+     "USELESS",
+     "CASHCAT"
+    ]
+   },
+   {
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "chg7d": -12.57,
@@ -8564,8 +8609,8 @@
   "updated": {
    "unlocks": 1796401829,
    "onchain": 1796418317,
-   "sectors": 1796420722,
-   "listings": 1796417719,
+   "sectors": 1796421640,
+   "listings": 1796421639,
    "fundamentals": 1796401830
   }
  },
@@ -8603,6 +8648,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6769e03c29cb56fcfa63d4a205430d7038bad0ae4c3eb18fd5f75d7b1d80ed73",
- "generated": "2026-12-04T21:55:23+00:00"
+ "digest": "19add7b910e3cc6a82f8d6a8d1e8c4bab00d3275b0edf6dc30175db258c02975",
+ "generated": "2026-12-04T22:01:42+00:00"
 }
