@@ -1,5 +1,5 @@
 {
- "checked": 77,
+ "checked": 79,
  "errors": [],
  "rejected": [
   {
@@ -101,9 +101,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "SI"
+   "symbol": "QEPE"
   },
   {
    "chain": "Solana",
@@ -115,25 +116,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "TERMINUS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "QEPE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "STRK"
+   "symbol": "SI"
   },
   {
    "chain": "Solana",
@@ -142,6 +127,21 @@
     "pool younger than 7 days"
    ],
    "symbol": "OPCAT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "JORDGLOB"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "STRK"
   },
   {
    "chain": "Solana",
@@ -225,13 +225,6 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "SOGNI"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
    "symbol": "BNKR"
   },
   {
@@ -240,6 +233,13 @@
     "no DEX candles"
    ],
    "symbol": "KTA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "SOGNI"
   },
   {
    "chain": "Base",
@@ -279,40 +279,40 @@
   {
    "chain": "BSC",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "QANX"
+   "symbol": "BLESS"
   },
   {
    "chain": "BSC",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "BTW"
+   "symbol": "QANX"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796353527,
+ "updated": 1796357127,
  "watchlist": [
   {
-   "age_d": 471.7,
-   "atr": 0.010984519457561735,
-   "bar_ts": 1796349600000,
+   "age_d": 471.8,
+   "atr": 0.010825876451169133,
+   "bar_ts": 1796353200000,
    "chain": "BSC",
-   "chg24h": 1.99,
-   "chg7d": -32.4,
-   "close": 0.222935078942898,
-   "ema20": 0.2181582909906268,
-   "ema50": 0.2260346086551036,
+   "chg24h": -2.677,
+   "chg7d": -33.5,
+   "close": 0.219820751468157,
+   "ema20": 0.21831662055895823,
+   "ema50": 0.22579140074952742,
    "fails": [],
    "gecko_id": "aria-ai",
-   "liq": 2043081,
-   "mcap": 40875800.9292,
+   "liq": 2028850,
+   "mcap": 39816230.9475,
    "name": "ARIA.AI",
    "net": "bsc",
    "pool": "0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "price": 0.223262180794967,
-   "rsi": 53.4,
+   "price": 0.217769681611692,
+   "rsi": 51.0,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "ARIA",
@@ -320,27 +320,27 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "vol24h": 18006374
+   "vol24h": 18090261
   },
   {
    "age_d": 437.9,
-   "atr": 0.08246865556874651,
-   "bar_ts": 1796349600000,
+   "atr": 0.0815323246706093,
+   "bar_ts": 1796353200000,
    "chain": "BSC",
-   "chg24h": -27.249,
-   "chg7d": 47.6,
-   "close": 0.8167903570872369,
-   "ema20": 0.8744439760314773,
-   "ema50": 0.8698458961344735,
+   "chg24h": -26.883,
+   "chg7d": 51.2,
+   "close": 0.8440599427671489,
+   "ema20": 0.8715502585875483,
+   "ema50": 0.8688348025465585,
    "fails": [],
    "gecko_id": "river",
-   "liq": 577729,
-   "mcap": 34193640.1260067,
+   "liq": 581713,
+   "mcap": 34748880.7438935,
    "name": "River",
    "net": "bsc",
    "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "price": 0.826857783958657,
-   "rsi": 41.7,
+   "price": 0.836151612882034,
+   "rsi": 45.6,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "RIVER",
@@ -348,7 +348,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "vol24h": 8911510
+   "vol24h": 7787631
   }
  ]
 }
