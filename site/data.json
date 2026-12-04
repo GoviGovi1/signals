@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06887,
-   "last_ts": "2026-12-03T23:55:25+00:00",
-   "move_pct": 2.93,
+   "last": 0.06882,
+   "last_ts": "2026-12-04T00:00:31+00:00",
+   "move_pct": 3.0,
    "closed": false,
    "rsi": 27.0,
    "trade_on": "Perps 1x",
@@ -79,15 +79,143 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02789,
-   "last_ts": "2026-12-03T23:55:25+00:00",
-   "move_pct": 2.31,
+   "last": 0.02783,
+   "last_ts": "2026-12-04T00:00:31+00:00",
+   "move_pct": 2.52,
    "closed": false,
    "rsi": 34.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/MOODENG-PERP-1796274000.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "POL-PERP-1796338800",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Retest of the 0.06891 breakoutdown level held (5h after the break)",
+    "News (neutral, Decrypt, 10h ago): Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "No support below in the last 50 days",
+    "Stop 0.069689 (above the breakdown level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 0.9% over 7d",
+    "OI +11% 24h with breakout",
+    "Sector: Zero Knowledge ZK -4.6% 7d (middle, #8 of 20)",
+    "Track record: +2.8R on POL in the last 45 days (backtest)"
+   ],
+   "coin": "POL",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.06823,
+   "sl0": 0.06968924124603272,
+   "sl": 0.06968924124603272,
+   "tps": [
+    0.06677075875396728,
+    0.06531151750793456,
+    0.06385227626190183
+   ],
+   "lev": 1,
+   "funding_pct": -0.0235,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T00:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.06818,
+   "last_ts": "2026-12-04T00:00:31+00:00",
+   "move_pct": 0.07,
+   "closed": false,
+   "rsi": 30.9,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/POL-PERP-1796338800.png",
+   "setup": "RETEST"
+  },
+  {
+   "id": "STRK-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 1808.71,
+   "reasons": [
+    "24h hot mover +39% with volume spike (20x+ the prior 3 days)",
+    "24h volume $51.5M on the OKX spot book, listed 1017 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.030527 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
+    "News (neutral, Cointelegraph, 2h ago): STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier"
+   ],
+   "coin": "STRK",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.03469,
+   "sl0": 0.030527199999999997,
+   "sl": 0.030527199999999997,
+   "tps": [
+    0.0388528,
+    0.0430156,
+    0.047178399999999995
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T00:00:31+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.03473,
+   "last_ts": "2026-12-04T00:00:31+00:00",
+   "move_pct": 0.12,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/STRK-SPOT-HOT-20791.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "ZEC-SPOT-HOT-20791",
+   "kind": "HOT",
+   "score": 578.92,
+   "reasons": [
+    "24h hot mover +22% with volume spike (3.1x the prior 3 days)",
+    "24h volume $161.8M on the OKX spot book, listed 375 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 871.44 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R",
+    "News (bullish, Decrypt, 3h ago): Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade"
+   ],
+   "coin": "ZEC",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 945.3,
+   "sl0": 871.4402978093985,
+   "sl": 871.4402978093985,
+   "tps": [
+    1019.1597021906014,
+    1093.0194043812028,
+    1166.8791065718042
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-04T00:00:31+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 947.0,
+   "last_ts": "2026-12-04T00:00:31+00:00",
+   "move_pct": 0.18,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ZEC-SPOT-HOT-20791.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -4517,7 +4645,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 2
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7127,20 +7255,6 @@
   "unlocks": [
    {
     "big": false,
-    "coin": "RESOLV",
-    "insider_pct": 0,
-    "pct": 0.34,
-    "tokens": 1941766,
-    "tracked": true,
-    "ts": 1796342400,
-    "usd": 23654,
-    "who": [
-     "Ecosystem & Community",
-     "Treasury"
-    ]
-   },
-   {
-    "big": false,
     "coin": "GMT",
     "insider_pct": 35,
     "pct": 1.06,
@@ -8385,6 +8499,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6edada29ef22576a4948b9be931539ccd919798b2717a3f275855c248b7a3304",
- "generated": "2026-12-03T23:55:27+00:00"
+ "digest": "5daf7fc98c6b3c50164e637f30b87ae2be662986ae67f898dfd50600060e662e",
+ "generated": "2026-12-04T00:01:07+00:00"
 }
