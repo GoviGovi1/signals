@@ -37,14 +37,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "JELLYKIT"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "Q/ACC"
   },
   {
@@ -54,6 +46,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "WARREN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "JELLYKIT"
   },
   {
    "chain": "Solana",
@@ -123,6 +123,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "STRK"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "USELESS"
@@ -139,15 +146,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "STRK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "JIMMY"
+   "symbol": "MIHAO"
   },
   {
    "chain": "Base",
@@ -291,57 +290,55 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796339121,
+ "updated": 1796342726,
  "watchlist": [
   {
-   "age_d": 385.7,
-   "atr": 0.10351372124646419,
-   "bar_ts": 1796335200000,
+   "age_d": 471.6,
+   "atr": 0.011840788828674164,
+   "bar_ts": 1796338800000,
    "chain": "BSC",
-   "chg24h": -11.653,
-   "chg7d": -32.5,
-   "close": 2.57572632084641,
-   "ema20": 2.6940005020168023,
-   "ema50": 2.8630230328012094,
+   "chg24h": -3.282,
+   "chg7d": -34.0,
+   "close": 0.221161095770783,
+   "ema20": 0.21592820522396958,
+   "ema50": 0.22622504677207475,
    "fails": [],
-   "gecko_id": "pieverse",
-   "liq": 2777639,
-   "mcap": 703901154.166525,
-   "name": "Pieverse Token",
+   "gecko_id": "aria-ai",
+   "liq": 2028795,
+   "mcap": 40519030.1316,
+   "name": "ARIA.AI",
    "net": "bsc",
-   "pool": "0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665",
-   "price": 2.56132191040802,
-   "rsi": 33.1,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "PIEVERSE",
-   "token": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+   "pool": "0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
+   "price": 0.221678896234226,
+   "rsi": 53.0,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "ARIA",
+   "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665",
-   "vol24h": 15193864
+   "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
+   "vol24h": 17509029
   },
   {
-   "age_d": 66.4,
-   "atr": 0.0003277899354342206,
-   "bar_ts": 1796335200000,
+   "age_d": 66.5,
+   "atr": 0.000326058812898805,
+   "bar_ts": 1796338800000,
    "chain": "Base",
-   "chg24h": -7.997,
-   "chg7d": -9.2,
-   "close": 0.011800374881420899,
-   "ema20": 0.012123719439872673,
-   "ema50": 0.012415537479610281,
+   "chg24h": -8.575,
+   "chg7d": -8.7,
+   "close": 0.011635530155374598,
+   "ema20": 0.012077225222877302,
+   "ema50": 0.012384922467252956,
    "fails": [],
    "gecko_id": "doppler-finance",
-   "liq": 639567,
-   "mcap": 11694824.16,
+   "liq": 639806,
+   "mcap": 11633592.25,
    "name": "Doppler Finance",
    "net": "base",
    "pool": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
-   "price": 0.0116989915286798,
-   "rsi": 35.7,
+   "price": 0.0116335922507457,
+   "rsi": 32.1,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "XDP",
@@ -349,7 +346,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
-   "vol24h": 7615929
+   "vol24h": 7668587
   }
  ]
 }
