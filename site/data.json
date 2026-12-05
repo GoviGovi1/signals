@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.008939,
-   "last_ts": "2026-12-05T13:00:37+00:00",
-   "move_pct": 7.96,
+   "last": 0.008823,
+   "last_ts": "2026-12-05T13:06:20+00:00",
+   "move_pct": 6.56,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -7761,45 +7761,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "GOOGLC",
-    "name": "Alphabet Inc.",
-    "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
-    "price": 282.200240583786,
-    "liq": 1800664,
-    "vol24h": 13302749,
-    "age_d": 44.4,
-    "chg24h": -2.282,
-    "chg7d": 2.0,
-    "mcap": 10619521.799953,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "BSC",
+    "symbol": "$BANANA",
+    "name": "Banana For Scale",
+    "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+    "price": 0.00377670171093631,
+    "liq": 2208493,
+    "vol24h": 9792616,
+    "age_d": 747.2,
+    "chg24h": -15.541,
+    "chg7d": -21.6,
+    "mcap": 37767172.48,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 41.1,
-    "url": "https://www.geckoterminal.com/base/pools/0x16c70f04c3080a127486cdf5a4c33c066bbf47c3"
+    "rsi": 24.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d"
    },
    {
-    "chain": "Base",
-    "symbol": "AERO",
-    "name": "Aero",
-    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.298623946163043,
-    "liq": 681259,
-    "vol24h": 8367943,
-    "age_d": 44.4,
-    "chg24h": -15.342,
-    "chg7d": -21.7,
-    "mcap": 236957576.925866,
+    "chain": "BSC",
+    "symbol": "JCT",
+    "name": "JANCTION",
+    "token": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
+    "price": 0.000734377657228916,
+    "liq": 383093,
+    "vol24h": 5906542,
+    "age_d": 184.9,
+    "chg24h": -52.899,
+    "chg7d": -50.6,
+    "mcap": 8451762.57801914,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 23.7,
-    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
+    "rsi": 25.5,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x7bb2f6dab157e444ad8717b0178035c1b1cf24958b37c2a205e61a3582283249"
    }
   ],
-  "onchain_checked": 76,
+  "onchain_checked": 75,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8379,7 +8381,7 @@
   ],
   "updated": {
    "unlocks": 1796467222,
-   "onchain": 1796472325,
+   "onchain": 1796475918,
    "sectors": 1796475637,
    "listings": 1796474119,
    "fundamentals": 1796467222
@@ -8419,6 +8421,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "bf96e4e4b0b71f0e66765e356a3c484275eadd9e24c2411368e2c14ff76494cd",
- "generated": "2026-12-05T13:01:06+00:00"
+ "digest": "43e010f0a408dbac769014a5a4cac29fed772ac59358c632818e85d68c83b5a9",
+ "generated": "2026-12-05T13:06:22+00:00"
 }
