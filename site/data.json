@@ -27,7 +27,7 @@
     0.05625915096735801
    ],
    "lev": 1,
-   "funding_pct": -0.0247,
+   "funding_pct": -0.0243,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-04T16:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06092,
-   "last_ts": "2026-12-05T01:06:28+00:00",
-   "move_pct": 7.93,
+   "last": 0.06141,
+   "last_ts": "2026-12-05T01:10:22+00:00",
+   "move_pct": 7.19,
    "closed": false,
    "rsi": 32.5,
    "trade_on": "Perps 1x",
@@ -75,9 +75,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.004685,
-   "last_ts": "2026-12-05T01:06:28+00:00",
-   "move_pct": -4.78,
+   "last": 0.004649,
+   "last_ts": "2026-12-05T01:10:22+00:00",
+   "move_pct": -5.51,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -107,7 +107,7 @@
     0.9021236045574581
    ],
    "lev": 1,
-   "funding_pct": 0.035,
+   "funding_pct": 0.0311,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-05T00:35:20+00:00",
@@ -115,14 +115,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.7419,
-   "last_ts": "2026-12-05T01:06:28+00:00",
-   "move_pct": 2.51,
+   "last": 0.7462,
+   "last_ts": "2026-12-05T01:10:22+00:00",
+   "move_pct": 3.11,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/O-PERP-HOT-20792.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "ACT-SPOT-HOT-20792",
+   "kind": "HOT",
+   "score": 497.47,
+   "reasons": [
+    "24h hot mover +26% with volume spike (3.2x the prior 3 days)",
+    "24h volume $1.3M on the OKX spot book, listed 751 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.0072864 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ACT",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.00828,
+   "sl0": 0.007286399999999999,
+   "sl": 0.007286399999999999,
+   "tps": [
+    0.0092736,
+    0.010267199999999999,
+    0.011260799999999998
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-05T01:10:22+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.00828,
+   "last_ts": "2026-12-05T01:10:22+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ACT-SPOT-HOT-20792.png",
    "setup": "HOT24"
   }
  ],
@@ -4593,7 +4633,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8514,6 +8554,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "870bc0a4254541ef9103bd763612645faf9482977b18fd248eece834099a4bef",
- "generated": "2026-12-05T01:06:30+00:00"
+ "digest": "7976a2de5066307782b0da79291f8f78e143b5e0ef42dbac90b69eadf14ff8a7",
+ "generated": "2026-12-05T01:10:27+00:00"
 }
