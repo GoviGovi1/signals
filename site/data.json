@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.009364,
-   "last_ts": "2026-12-05T18:00:37+00:00",
-   "move_pct": 13.09,
+   "last": 0.009294,
+   "last_ts": "2026-12-05T18:06:20+00:00",
+   "move_pct": 12.25,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -7762,47 +7762,45 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Ethereum",
-    "symbol": "PAXG",
-    "name": "Paxos Gold",
-    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-    "price": 3753.93495699604,
-    "liq": 6017232,
-    "vol24h": 9483603,
-    "age_d": 409.1,
-    "chg24h": 0.07,
-    "chg7d": 3.4,
-    "mcap": 1679028641.4443,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 53.1,
-    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
-   },
-   {
     "chain": "BSC",
-    "symbol": "LAB",
-    "name": "LAB",
-    "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
-    "price": 0.0165262849614656,
-    "liq": 444158,
-    "vol24h": 4097432,
-    "age_d": 418.3,
-    "chg24h": -38.042,
-    "chg7d": -59.2,
-    "mcap": 12758419.9111281,
+    "symbol": "JCT",
+    "name": "JANCTION",
+    "token": "0xea37a8de1de2d9d10772eeb569e28bfa5cb17707",
+    "price": 0.000641344997845869,
+    "liq": 360764,
+    "vol24h": 6309828,
+    "age_d": 185.1,
+    "chg24h": -58.24,
+    "chg7d": -58.3,
+    "mcap": 7371418.98440139,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 19.0,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2"
+    "rsi": 21.0,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x7bb2f6dab157e444ad8717b0178035c1b1cf24958b37c2a205e61a3582283249"
+   },
+   {
+    "chain": "Solana",
+    "symbol": "TRUMP",
+    "name": "OFFICIAL TRUMP",
+    "token": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "price": 0.7483466281886592,
+    "liq": 3159085,
+    "vol24h": 3050764,
+    "age_d": 686.5,
+    "chg24h": -2.811,
+    "chg7d": 1.4,
+    "mcap": 219469700.850873,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 52.2,
+    "url": "https://www.geckoterminal.com/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9"
    }
   ],
-  "onchain_checked": 75,
+  "onchain_checked": 74,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8382,7 +8380,7 @@
   ],
   "updated": {
    "unlocks": 1796488823,
-   "onchain": 1796490318,
+   "onchain": 1796493919,
    "sectors": 1796493637,
    "listings": 1796492721,
    "fundamentals": 1796488824
@@ -8422,6 +8420,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "ca8f2cd86000af0374d96f2a7fc7279bcbdcdb610e34712a83d9b3c6a92b4c73",
- "generated": "2026-12-05T18:01:13+00:00"
+ "digest": "ce124a425bcb1b91140c90639b78b5cddbf4e639b2dc7a9221f1f3aafc6ec19d",
+ "generated": "2026-12-05T18:06:22+00:00"
 }
