@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.010309,
-   "last_ts": "2026-12-06T12:10:21+00:00",
-   "move_pct": 24.5,
+   "last": 0.01027,
+   "last_ts": "2026-12-06T12:15:23+00:00",
+   "move_pct": 24.03,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -62,7 +62,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": -0.003,
+   "funding_pct": -0.0005,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -70,59 +70,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1885,
-   "last_ts": "2026-12-06T12:10:21+00:00",
-   "move_pct": 7.53,
+   "last": 0.1888,
+   "last_ts": "2026-12-06T12:15:23+00:00",
+   "move_pct": 7.7,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/ARX-PERP-HOT-20793.png",
    "setup": "HOT24"
-  },
-  {
-   "id": "ARIA-DEX-bsc-0x5d3a12c4-1796551200",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on BSC (GeckoTerminal), $6.6M volume 24h",
-    "Liquidity $2.1M, pool 474 days old",
-    "Safety: GoPlus had no data, be careful",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 73",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "BSC",
-   "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
-   "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "coin": "ARIA",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 0.236700697272493,
-   "sl0": 0.22070408576693096,
-   "sl": 0.22070408576693096,
-   "tps": [
-    0.252697308778055,
-    0.26869392028361705,
-    0.2846905317891791
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-06T11:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.22341466556832598,
-   "last_ts": "2026-12-06T12:10:21+00:00",
-   "move_pct": -5.61,
-   "closed": false,
-   "rsi": 72.6,
-   "trade_on": "On-chain spot (BSC DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/ARIA-DEX-bsc-0x5d3a12c4-1796551200.png",
-   "setup": null
   },
   {
    "id": "ELSA-DEX-base-0x29cc30f9-1796551200",
@@ -158,9 +114,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0888312422607695,
-   "last_ts": "2026-12-06T12:10:21+00:00",
-   "move_pct": -0.01,
+   "last": 0.0887568667419313,
+   "last_ts": "2026-12-06T12:15:23+00:00",
+   "move_pct": -0.1,
    "closed": false,
    "rsi": 73.1,
    "trade_on": "On-chain spot (Base DEX)",
@@ -170,6 +126,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "ARIA-DEX-bsc-0x5d3a12c4-1796551200",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on BSC (GeckoTerminal), $6.6M volume 24h",
+    "Liquidity $2.1M, pool 474 days old",
+    "Safety: GoPlus had no data, be careful",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 73",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "BSC",
+   "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
+   "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
+   "coin": "ARIA",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 0.236700697272493,
+   "sl0": 0.22070408576693096,
+   "sl": 0.22070408576693096,
+   "tps": [
+    0.252697308778055,
+    0.26869392028361705,
+    0.2846905317891791
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-06T11:00:00+00:00",
+   "closed_at": "2026-12-06T12:15:23+00:00",
+   "exit_price": 0.22070408576693096,
+   "result_r": -1.0,
+   "result_pct": -6.76,
+   "last": 0.22284585699240297,
+   "last_ts": "2026-12-06T12:15:23+00:00",
+   "move_pct": -5.61,
+   "closed": true,
+   "rsi": 72.6,
+   "trade_on": "On-chain spot (BSC DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": "charts/ARIA-DEX-bsc-0x5d3a12c4-1796551200.png",
+   "setup": null
+  },
   {
    "id": "XCH-SPOT-HOT-20793",
    "kind": "HOT",
@@ -2732,61 +2732,17 @@
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "JELLYJELLY-PERP-1795842000",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 2.6x volume",
-    "Timeframes: 1d up, 4h down, 4h structure mixed",
-    "Next support 0.036446 (3.6R away, 4h swing/swing)",
-    "Stop 0.040434 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 0.0% over 7d",
-    "OI +6% 24h with breakout",
-    "Track record: +0.5R on JELLYJELLY in the last 45 days (backtest)"
-   ],
-   "coin": "JELLYJELLY",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.03956,
-   "sl0": 0.04043449114061576,
-   "sl": 0.04043449114061576,
-   "tps": [
-    0.036511950471909804,
-    0.03560558683554618,
-    0.034947586835546184
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "expired",
-   "hits": 0,
-   "opened": "2026-11-28T06:00:00+00:00",
-   "closed_at": "2026-11-30T06:00:33+00:00",
-   "exit_price": 0.0382,
-   "result_r": 1.555,
-   "result_pct": 3.44,
-   "last": 0.0382,
-   "last_ts": "2026-11-30T06:00:33+00:00",
-   "move_pct": 3.44,
-   "closed": true,
-   "rsi": 35.0,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 426,
+   "trades": 427,
    "wins": 198,
-   "losses": 228,
-   "win_rate": 46.5,
-   "total_r": 47.02,
-   "avg_r": 0.11,
-   "total_pct": 143.63
+   "losses": 229,
+   "win_rate": 46.4,
+   "total_r": 46.02,
+   "avg_r": 0.108,
+   "total_pct": 136.87
   },
   "SPOT": {
    "trades": 124,
@@ -2807,13 +2763,13 @@
    "total_pct": 208.26
   },
   "DEX": {
-   "trades": 20,
+   "trades": 21,
    "wins": 10,
-   "losses": 10,
-   "win_rate": 50.0,
-   "total_r": -3.24,
-   "avg_r": -0.162,
-   "total_pct": 12.38
+   "losses": 11,
+   "win_rate": 47.6,
+   "total_r": -4.24,
+   "avg_r": -0.202,
+   "total_pct": 5.62
   },
   "kinds": {
    "HOT": {
@@ -2826,13 +2782,13 @@
     "total_pct": -38.57
    },
    "ONCHAIN": {
-    "trades": 20,
+    "trades": 21,
     "wins": 10,
-    "losses": 10,
-    "win_rate": 50.0,
-    "total_r": -3.24,
-    "avg_r": -0.162,
-    "total_pct": 12.38
+    "losses": 11,
+    "win_rate": 47.6,
+    "total_r": -4.24,
+    "avg_r": -0.202,
+    "total_pct": 5.62
    },
    "TA": {
     "trades": 288,
@@ -3044,13 +3000,13 @@
     "total_pct": -3.0
    },
    "ARIA": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 0.33,
-    "avg_r": 0.333,
-    "total_pct": 3.13
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": -0.67,
+    "avg_r": -0.334,
+    "total_pct": -3.63
    },
    "ARKM": {
     "trades": 3,
@@ -4637,7 +4593,7 @@
     "total_pct": -3.2
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8561,6 +8517,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "87cdf1ff286e52a9e65266622bbc753b9107519f728dc4537efe411fc4cd6e64",
- "generated": "2026-12-06T12:10:29+00:00"
+ "digest": "7b8609534264d84d24ceb67ce2a5468d1a9764cc1843b3431a23d7959879ba94",
+ "generated": "2026-12-06T12:15:32+00:00"
 }
