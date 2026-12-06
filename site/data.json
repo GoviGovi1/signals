@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.010107,
-   "last_ts": "2026-12-06T07:00:30+00:00",
-   "move_pct": 22.07,
+   "last": 0.01005,
+   "last_ts": "2026-12-06T07:06:21+00:00",
+   "move_pct": 21.38,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -62,7 +62,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": 0.0079,
+   "funding_pct": 0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1785,
-   "last_ts": "2026-12-06T07:00:30+00:00",
-   "move_pct": 1.83,
+   "last": 0.1792,
+   "last_ts": "2026-12-06T07:06:21+00:00",
+   "move_pct": 2.22,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -110,9 +110,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1108,
-   "last_ts": "2026-12-06T07:00:30+00:00",
-   "move_pct": -0.79,
+   "last": 1.1088,
+   "last_ts": "2026-12-06T07:06:21+00:00",
+   "move_pct": -0.96,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -7846,47 +7846,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "AGT",
-    "name": "Alaya Governance Token",
-    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0234158671827048,
-    "liq": 1279596,
-    "vol24h": 6261801,
-    "age_d": 569.7,
-    "chg24h": -1.909,
-    "chg7d": 62.3,
-    "mcap": 0.0,
+    "chain": "Base",
+    "symbol": "ELSA",
+    "name": "Elsa",
+    "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+    "price": 0.084361749503531,
+    "liq": 560355,
+    "vol24h": 5290228,
+    "age_d": 319.9,
+    "chg24h": 3.221,
+    "chg7d": -26.4,
+    "mcap": 25872352.917862,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 52.1,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+    "rsi": 63.5,
+    "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf"
    },
    {
     "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.30885135022429,
-    "liq": 57874275,
-    "vol24h": 4692888,
-    "age_d": 466.8,
-    "chg24h": -0.751,
-    "chg7d": -1.5,
-    "mcap": 0.0,
+    "symbol": "LIGHT",
+    "name": "LIGHT",
+    "token": "0x477c2c0459004e3354ba427fa285d7c053203c0e",
+    "price": 0.208547546847985,
+    "liq": 1278286,
+    "vol24h": 2853996,
+    "age_d": 436.8,
+    "chg24h": 10.42,
+    "chg7d": 11.7,
+    "mcap": 8979425.88323629,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 51.7,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 55.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xae02717e94c9b5bae817601a49b4584f58324015"
    }
   ],
-  "onchain_checked": 75,
+  "onchain_checked": 74,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -7988,6 +7988,21 @@
     ]
    },
    {
+    "id": "interoperability",
+    "name": "Interoperability",
+    "chg7d": -14.36,
+    "top": [
+     "TRAC",
+     "CKB",
+     "W",
+     "AXL",
+     "PHA"
+    ],
+    "tracked": [
+     "W"
+    ]
+   },
+   {
     "id": "solana-meme-coins",
     "name": "Solana Meme Coins",
     "chg7d": -14.54,
@@ -8044,21 +8059,6 @@
      "ENA",
      "LIT",
      "AAVE"
-    ]
-   },
-   {
-    "id": "interoperability",
-    "name": "Interoperability",
-    "chg7d": -15.24,
-    "top": [
-     "TRAC",
-     "CKB",
-     "W",
-     "AXL",
-     "PHA"
-    ],
-    "tracked": [
-     "W"
     ]
    },
    {
@@ -8466,8 +8466,8 @@
   ],
   "updated": {
    "unlocks": 1796532623,
-   "onchain": 1796537120,
-   "sectors": 1796539828,
+   "onchain": 1796540720,
+   "sectors": 1796540720,
    "listings": 1796537722,
    "fundamentals": 1796532624
   }
@@ -8506,6 +8506,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "ac1a4bf68c0e68c2b7306ceea4dfd8bd9e81adb9ad5e387c2f3fe0847840dc81",
- "generated": "2026-12-06T07:01:00+00:00"
+ "digest": "06f64c7609c8165364021cc6a0cda17bf75b00af46157103b81b0ea7f08f248c",
+ "generated": "2026-12-06T07:06:24+00:00"
 }
