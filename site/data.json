@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.010556,
-   "last_ts": "2026-12-06T22:00:30+00:00",
-   "move_pct": 27.49,
+   "last": 0.010523,
+   "last_ts": "2026-12-06T22:06:21+00:00",
+   "move_pct": 27.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -62,7 +62,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": 0.0218,
+   "funding_pct": 0.0199,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1813,
-   "last_ts": "2026-12-06T22:00:30+00:00",
-   "move_pct": 3.42,
+   "last": 0.1814,
+   "last_ts": "2026-12-06T22:06:21+00:00",
+   "move_pct": 3.48,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -7837,44 +7837,46 @@
   "onchain": [
    {
     "chain": "Base",
-    "symbol": "VVV",
-    "name": "Venice Token",
-    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "price": 23.5816677765557,
-    "liq": 2380584,
-    "vol24h": 3312694,
-    "age_d": 45.8,
-    "chg24h": 1.048,
-    "chg7d": -7.3,
-    "mcap": 1165444178.12599,
+    "symbol": "ELSA",
+    "name": "Elsa",
+    "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+    "price": 0.0885229970825069,
+    "liq": 575267,
+    "vol24h": 5110526,
+    "age_d": 320.5,
+    "chg24h": 11.425,
+    "chg7d": -24.1,
+    "mcap": 27007101.597735,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 64.3,
+    "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "$BANANA",
+    "name": "Banana For Scale",
+    "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+    "price": 0.00420789676741804,
+    "liq": 2459723,
+    "vol24h": 3709305,
+    "age_d": 748.5,
+    "chg24h": 6.834,
+    "chg7d": -8.6,
+    "mcap": 42050918.61,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 56.2,
-    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.299094078957,
-    "liq": 58120252,
-    "vol24h": 4579226,
-    "age_d": 467.4,
-    "chg24h": -0.174,
-    "chg7d": -1.1,
-    "mcap": 0.0,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 49.1,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 63.6,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d"
    }
   ],
-  "onchain_checked": 76,
+  "onchain_checked": 75,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8450,7 +8452,7 @@
   ],
   "updated": {
    "unlocks": 1796576125,
-   "onchain": 1796591119,
+   "onchain": 1796594723,
    "sectors": 1796594119,
    "listings": 1796594430,
    "fundamentals": 1796576126
@@ -8490,6 +8492,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "facfcaee16ca41d2575baf0457ae9ea8426907baeb14dd7258d5e198d9d05bd4",
- "generated": "2026-12-06T22:01:06+00:00"
+ "digest": "ec7a1520ca9695d59520d3cfe02e58d1115d22bc95f46524d58682f2ba17e773",
+ "generated": "2026-12-06T22:06:25+00:00"
 }
