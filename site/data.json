@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.010121,
-   "last_ts": "2026-12-06T15:00:30+00:00",
-   "move_pct": 22.23,
+   "last": 0.010086,
+   "last_ts": "2026-12-06T15:06:20+00:00",
+   "move_pct": 21.81,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -62,7 +62,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": 0.0098,
+   "funding_pct": 0.0131,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1824,
-   "last_ts": "2026-12-06T15:00:30+00:00",
-   "move_pct": 4.05,
+   "last": 0.1827,
+   "last_ts": "2026-12-06T15:06:20+00:00",
+   "move_pct": 4.22,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -7836,47 +7836,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
+    "chain": "Ethereum",
+    "symbol": "PAXG",
+    "name": "Paxos Gold",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "price": 3762.69825973921,
+    "liq": 6036513,
+    "vol24h": 4113605,
+    "age_d": 410.1,
+    "chg24h": 0.526,
+    "chg7d": 3.3,
+    "mcap": 1682961553.46246,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 53.3,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
+   },
+   {
     "chain": "Base",
-    "symbol": "ELSA",
-    "name": "Elsa",
-    "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
-    "price": 0.0891522692803188,
-    "liq": 579659,
-    "vol24h": 5265676,
-    "age_d": 320.2,
-    "chg24h": 11.41,
-    "chg7d": -19.7,
-    "mcap": 27341526.0815618,
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.322335819637317,
+    "liq": 665870,
+    "vol24h": 5021528,
+    "age_d": 45.5,
+    "chg24h": 10.515,
+    "chg7d": -13.8,
+    "mcap": 255671522.446396,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 74.0,
-    "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf"
-   },
-   {
-    "chain": "Ethereum",
-    "symbol": "PAXG",
-    "name": "Paxos Gold",
-    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-    "price": 3750.43667214965,
-    "liq": 6063295,
-    "vol24h": 3967726,
-    "age_d": 410.0,
-    "chg24h": 0.281,
-    "chg7d": 2.3,
-    "mcap": 1677477249.62701,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 50.0,
-    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
+    "trend_up": false,
+    "rsi": 61.2,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    }
   ],
-  "onchain_checked": 72,
+  "onchain_checked": 71,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8452,7 +8452,7 @@
   ],
   "updated": {
    "unlocks": 1796554226,
-   "onchain": 1796565920,
+   "onchain": 1796569521,
    "sectors": 1796568920,
    "listings": 1796567721,
    "fundamentals": 1796554226
@@ -8492,6 +8492,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "079ad41b16ae905aef27e019ed7561bab3678853b14b5f7b0bb91000cc23c469",
- "generated": "2026-12-06T15:01:05+00:00"
+ "digest": "4bfb6cc8898a72ca8f74c4fac133d7b4f7776b88d93e3c97eaddc95e755c4d5e",
+ "generated": "2026-12-06T15:06:27+00:00"
 }
