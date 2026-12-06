@@ -30,54 +30,14 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.009788,
-   "last_ts": "2026-12-06T04:35:16+00:00",
-   "move_pct": 18.21,
+   "last": 0.009731,
+   "last_ts": "2026-12-06T04:40:23+00:00",
+   "move_pct": 17.52,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/ACT-SPOT-HOT-20792.png",
-   "setup": "HOT24"
-  },
-  {
-   "id": "ZETA-SPOT-HOT-20793",
-   "kind": "HOT",
-   "score": 1229.18,
-   "reasons": [
-    "24h hot mover +35% with volume spike (5.9x the prior 3 days)",
-    "24h volume $724k on the OKX spot book, listed 1039 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.027345 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ZETA",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.02968,
-   "sl0": 0.027345003574959288,
-   "sl": 0.027345003574959288,
-   "tps": [
-    0.032014996425040715,
-    0.034349992850081425,
-    0.036684989275122135
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-06T00:00:39+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.02754,
-   "last_ts": "2026-12-06T04:35:16+00:00",
-   "move_pct": -7.21,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ZETA-SPOT-HOT-20793.png",
    "setup": "HOT24"
   },
   {
@@ -102,7 +62,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": 0.0134,
+   "funding_pct": 0.0108,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -110,18 +70,98 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1798,
-   "last_ts": "2026-12-06T04:35:16+00:00",
-   "move_pct": 2.57,
+   "last": 0.18,
+   "last_ts": "2026-12-06T04:40:23+00:00",
+   "move_pct": 2.68,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/ARX-PERP-HOT-20793.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "XCH-SPOT-HOT-20793",
+   "kind": "HOT",
+   "score": 662.32,
+   "reasons": [
+    "24h hot mover +33% with volume spike (3.4x the prior 3 days)",
+    "24h volume $628k on the OKX spot book, listed 2043 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.98525 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "XCH",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 1.1196,
+   "sl0": 0.9852479999999999,
+   "sl": 0.9852479999999999,
+   "tps": [
+    1.253952,
+    1.388304,
+    1.522656
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-06T04:40:23+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 1.1196,
+   "last_ts": "2026-12-06T04:40:23+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "only spot is listed",
+   "chart": "charts/XCH-SPOT-HOT-20793.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
+  {
+   "id": "ZETA-SPOT-HOT-20793",
+   "kind": "HOT",
+   "score": 1229.18,
+   "reasons": [
+    "24h hot mover +35% with volume spike (5.9x the prior 3 days)",
+    "24h volume $724k on the OKX spot book, listed 1039 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.027345 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ZETA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.02968,
+   "sl0": 0.027345003574959288,
+   "sl": 0.027345003574959288,
+   "tps": [
+    0.032014996425040715,
+    0.034349992850081425,
+    0.036684989275122135
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-06T00:00:39+00:00",
+   "closed_at": "2026-12-06T04:40:23+00:00",
+   "exit_price": 0.027345003574959288,
+   "result_r": -1.0,
+   "result_pct": -7.87,
+   "last": 0.02728,
+   "last_ts": "2026-12-06T04:40:23+00:00",
+   "move_pct": -7.21,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ZETA-SPOT-HOT-20793.png",
+   "setup": "HOT24"
+  },
   {
    "id": "POL-PERP-1796396400",
    "kind": "TA",
@@ -1863,7 +1903,7 @@
    "rsi": 65.2,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/1INCH-SPOT-1796090400.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2688,71 +2728,26 @@
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ARKM-PERP-1795831200",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Break of structure: closed below the last swing low 0.07133, after a lower high",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 0.06675 (3.1R away, 4h swing/swing)",
-    "Stop 0.072334 (2 ATR); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 10.0% over 7d",
-    "OI +6% 24h with breakout",
-    "Sector: Artificial Intelligence +2.8% 7d (middle, #6 of 20)",
-    "Track record: +0.1R on ARKM in the last 45 days (backtest)"
-   ],
-   "coin": "ARKM",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.07098,
-   "sl0": 0.07233364216171732,
-   "sl": 0.07098,
-   "tps": [
-    0.0668515231621288,
-    0.06549788100041148,
-    0.06414423883869416
-   ],
-   "lev": 1,
-   "funding_pct": -0.0105,
-   "status": "expired",
-   "hits": 2,
-   "opened": "2026-11-28T03:00:00+00:00",
-   "closed_at": "2026-11-30T03:00:33+00:00",
-   "exit_price": 0.06967,
-   "result_r": 2.259,
-   "result_pct": 4.31,
-   "last": 0.06967,
-   "last_ts": "2026-11-30T03:00:33+00:00",
-   "move_pct": 1.42,
-   "closed": true,
-   "rsi": 40.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 424,
+   "trades": 425,
    "wins": 198,
-   "losses": 226,
-   "win_rate": 46.7,
-   "total_r": 49.02,
-   "avg_r": 0.116,
-   "total_pct": 163.5
+   "losses": 227,
+   "win_rate": 46.6,
+   "total_r": 48.02,
+   "avg_r": 0.113,
+   "total_pct": 155.63
   },
   "SPOT": {
-   "trades": 122,
+   "trades": 123,
    "wins": 43,
-   "losses": 79,
-   "win_rate": 35.2,
-   "total_r": -25.86,
-   "avg_r": -0.212,
-   "total_pct": -57.14
+   "losses": 80,
+   "win_rate": 35.0,
+   "total_r": -26.86,
+   "avg_r": -0.218,
+   "total_pct": -65.01
   },
   "PERP": {
    "trades": 282,
@@ -2774,13 +2769,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 116,
+    "trades": 117,
     "wins": 60,
-    "losses": 56,
-    "win_rate": 51.7,
-    "total_r": 4.19,
-    "avg_r": 0.036,
-    "total_pct": -18.7
+    "losses": 57,
+    "win_rate": 51.3,
+    "total_r": 3.19,
+    "avg_r": 0.027,
+    "total_pct": -26.57
    },
    "ONCHAIN": {
     "trades": 20,
@@ -4547,6 +4542,15 @@
     "total_r": -1.0,
     "avg_r": -1.0,
     "total_pct": -2.05
+   },
+   "ZETA": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -7.87
    },
    "ZIL": {
     "trades": 2,
@@ -8500,6 +8504,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "416385973bf8001c7680b32586a5c3a702799ee755a6a7a4f3ce9eb1f7f17d47",
- "generated": "2026-12-06T04:35:20+00:00"
+ "digest": "fbf145dff82ebc2b03106b1908c92b145a607c28d4e67b9d5ccc05190e64161f",
+ "generated": "2026-12-06T04:40:29+00:00"
 }
