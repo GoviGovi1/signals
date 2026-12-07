@@ -22,7 +22,7 @@
     0.22032842956044035
    ],
    "lev": 1,
-   "funding_pct": 0.1091,
+   "funding_pct": 0.1138,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-06T00:00:39+00:00",
@@ -30,54 +30,14 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1838,
-   "last_ts": "2026-12-07T12:45:23+00:00",
-   "move_pct": 4.85,
+   "last": 0.1843,
+   "last_ts": "2026-12-07T12:50:24+00:00",
+   "move_pct": 5.13,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/ARX-PERP-HOT-20793.png",
-   "setup": "HOT24"
-  },
-  {
-   "id": "JELLYJELLY-PERP-HOT-20794",
-   "kind": "HOT",
-   "score": 1882.34,
-   "reasons": [
-    "24h hot mover +43% with volume spike (20x+ the prior 3 days)",
-    "24h volume $23.7M on the OKX perp book, listed 620 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.038458 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "JELLYJELLY",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.04222,
-   "sl0": 0.038457536495337515,
-   "sl": 0.038457536495337515,
-   "tps": [
-    0.04598246350466249,
-    0.04974492700932498,
-    0.053507390513987466
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-07T00:00:34+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.03915,
-   "last_ts": "2026-12-07T12:45:23+00:00",
-   "move_pct": -7.27,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/JELLYJELLY-PERP-HOT-20794.png",
    "setup": "HOT24"
   },
   {
@@ -102,7 +62,7 @@
     0.010715533385687339
    ],
    "lev": 1,
-   "funding_pct": -0.1734,
+   "funding_pct": -0.174,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-07T01:10:26+00:00",
@@ -110,18 +70,98 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.008286,
-   "last_ts": "2026-12-07T12:45:23+00:00",
-   "move_pct": -1.06,
+   "last": 0.008257,
+   "last_ts": "2026-12-07T12:50:24+00:00",
+   "move_pct": -1.41,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/WOO-PERP-HOT-20794.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "AZTEC-PERP-HOT-20794",
+   "kind": "HOT",
+   "score": 1683.44,
+   "reasons": [
+    "24h hot mover +37% with volume spike (20x+ the prior 3 days)",
+    "24h volume $47.7M on the OKX perp book, listed 299 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.0085923 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "AZTEC",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.009764,
+   "sl0": 0.00859232,
+   "sl": 0.00859232,
+   "tps": [
+    0.01093568,
+    0.012107360000000001,
+    0.01327904
+   ],
+   "lev": 1,
+   "funding_pct": -0.0597,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-07T12:50:24+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.009774,
+   "last_ts": "2026-12-07T12:50:24+00:00",
+   "move_pct": 0.1,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/AZTEC-PERP-HOT-20794.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
+  {
+   "id": "JELLYJELLY-PERP-HOT-20794",
+   "kind": "HOT",
+   "score": 1882.34,
+   "reasons": [
+    "24h hot mover +43% with volume spike (20x+ the prior 3 days)",
+    "24h volume $23.7M on the OKX perp book, listed 620 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.038458 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "JELLYJELLY",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.04222,
+   "sl0": 0.038457536495337515,
+   "sl": 0.038457536495337515,
+   "tps": [
+    0.04598246350466249,
+    0.04974492700932498,
+    0.053507390513987466
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-07T00:00:34+00:00",
+   "closed_at": "2026-12-07T12:50:24+00:00",
+   "exit_price": 0.038457536495337515,
+   "result_r": -1.0,
+   "result_pct": -8.91,
+   "last": 0.03855,
+   "last_ts": "2026-12-07T12:50:24+00:00",
+   "move_pct": -7.27,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/JELLYJELLY-PERP-HOT-20794.png",
+   "setup": "HOT24"
+  },
   {
    "id": "HUMA-SPOT-1796608800",
    "kind": "TA",
@@ -1861,7 +1901,7 @@
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/AIXBT-PERP-1796162400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2685,57 +2725,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "SPACE-SPOT-HOT-20787",
-   "kind": "HOT",
-   "score": 357.28,
-   "reasons": [
-    "24h hot mover +22% with volume spike (2.7x the prior 3 days)",
-    "24h volume $1.0M on the OKX spot book, listed 311 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0049987 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "SPACE",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.00538,
-   "sl0": 0.004998732666121492,
-   "sl": 0.004998732666121492,
-   "tps": [
-    0.005761267333878509,
-    0.006142534667757017,
-    0.0065238020016355255
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-11-30T00:00:30+00:00",
-   "closed_at": "2026-11-30T11:06:23+00:00",
-   "exit_price": 0.004998732666121492,
-   "result_r": -1.0,
-   "result_pct": -7.09,
-   "last": 0.004971,
-   "last_ts": "2026-11-30T11:06:23+00:00",
-   "move_pct": -3.9,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 430,
+   "trades": 431,
    "wins": 200,
-   "losses": 230,
-   "win_rate": 46.5,
-   "total_r": 48.8,
-   "avg_r": 0.113,
-   "total_pct": 169.63
+   "losses": 231,
+   "win_rate": 46.4,
+   "total_r": 47.8,
+   "avg_r": 0.111,
+   "total_pct": 160.72
   },
   "SPOT": {
    "trades": 126,
@@ -2747,13 +2747,13 @@
    "total_pct": -57.61
   },
   "PERP": {
-   "trades": 282,
+   "trades": 283,
    "wins": 145,
-   "losses": 137,
-   "win_rate": 51.4,
-   "total_r": 78.12,
-   "avg_r": 0.277,
-   "total_pct": 208.26
+   "losses": 138,
+   "win_rate": 51.2,
+   "total_r": 77.12,
+   "avg_r": 0.273,
+   "total_pct": 199.35
   },
   "DEX": {
    "trades": 22,
@@ -2766,13 +2766,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 119,
+    "trades": 120,
     "wins": 61,
-    "losses": 58,
-    "win_rate": 51.3,
-    "total_r": 3.97,
-    "avg_r": 0.033,
-    "total_pct": -17.2
+    "losses": 59,
+    "win_rate": 50.8,
+    "total_r": 2.97,
+    "avg_r": 0.025,
+    "total_pct": -26.11
    },
    "ONCHAIN": {
     "trades": 22,
@@ -3632,13 +3632,13 @@
     "total_pct": 9.33
    },
    "JELLYJELLY": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 1.55,
-    "avg_r": 1.555,
-    "total_pct": 3.44
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": 0.55,
+    "avg_r": 0.277,
+    "total_pct": -5.47
    },
    "KAT": {
     "trades": 7,
@@ -8500,6 +8500,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "967cef4ae9429d0516b23a774e932b22138ce82aa8611b35f8787e7e790e5509",
- "generated": "2026-12-07T12:45:27+00:00"
+ "digest": "7524af718e0d0320f99c3faf08ae6adc0ea14ced2cfa3e9d5e7815643d9e4077",
+ "generated": "2026-12-07T12:50:31+00:00"
 }
