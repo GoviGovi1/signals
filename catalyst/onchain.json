@@ -52,6 +52,14 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "SATINU"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "POIS"
@@ -88,14 +96,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "SATINU"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "FARTCOIN"
@@ -106,6 +106,15 @@
     "liquidity under $250k"
    ],
    "symbol": "PISTACIO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days",
+    "24h volume under $250k"
+   ],
+   "symbol": "SUZY"
   },
   {
    "chain": "Solana",
@@ -124,15 +133,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days",
-    "24h volume under $250k"
-   ],
-   "symbol": "SUZY"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "TRUMP"
@@ -140,16 +140,16 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "BRUH"
+   "symbol": "CATE"
   },
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "USELESS"
+   "symbol": "BRUH"
   },
   {
    "chain": "Base",
@@ -182,13 +182,6 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "DRB"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "VVV"
@@ -210,10 +203,24 @@
   {
    "chain": "Base",
    "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "DRB"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
    "symbol": "FLOWER"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
@@ -234,7 +241,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SNDKC"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -242,13 +249,6 @@
     "liquidity under $250k"
    ],
    "symbol": "ICNT"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -283,68 +283,68 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ARK"
+   "symbol": "SKYAI"
   },
   {
    "chain": "BSC",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SKYAI"
+   "symbol": "ARK"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796681122,
+ "updated": 1796684723,
  "watchlist": [
   {
-   "age_d": 366.2,
-   "atr": 0.00040837569968328006,
-   "bar_ts": 1796677200000,
-   "chain": "Ethereum",
-   "chg24h": 36.747,
-   "chg7d": 13.9,
-   "close": 0.009319625513091179,
-   "ema20": 0.009060797682378099,
-   "ema50": 0.008243298453259015,
+   "age_d": 42.8,
+   "atr": 0.005222706535078856,
+   "bar_ts": 1796680800000,
+   "chain": "Arbitrum",
+   "chg24h": -0.145,
+   "chg7d": 0.2,
+   "close": 1.00165589970024,
+   "ema20": 1.0001763506833183,
+   "ema50": 1.0000787307986925,
    "fails": [],
-   "gecko_id": "aztec",
-   "liq": 7915640,
-   "mcap": 37473499.6730726,
-   "name": "AZTEC",
-   "net": "eth",
-   "pool": "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
-   "price": 0.00934893871724824,
-   "rsi": 56.9,
+   "gecko_id": "global-dollar",
+   "liq": 645985,
+   "mcap": 2496132632.21327,
+   "name": "Global Dollar",
+   "net": "arbitrum",
+   "pool": "0x81659867a8ce20bb57be82fd9184f2ff1f887605",
+   "price": 0.999510485934865,
+   "rsi": 53.5,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "AZTEC",
-   "token": "0xa27ec0006e59f245217ff08cd52a7e8b169e62d2",
+   "symbol": "USDG",
+   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f",
-   "vol24h": 7572996
+   "url": "https://www.geckoterminal.com/arbitrum/pools/0x81659867a8ce20bb57be82fd9184f2ff1f887605",
+   "vol24h": 8535221
   },
   {
    "age_d": 571.4,
-   "atr": 0.0010850734172405565,
-   "bar_ts": 1796677200000,
+   "atr": 0.0010379390163913667,
+   "bar_ts": 1796680800000,
    "chain": "BSC",
-   "chg24h": 4.822,
-   "chg7d": 117.1,
-   "close": 0.029304215342920797,
-   "ema20": 0.027773157183815428,
-   "ema50": 0.02675803950782789,
+   "chg24h": 5.298,
+   "chg7d": 119.5,
+   "close": 0.0295417722586034,
+   "ema20": 0.027941596714942354,
+   "ema50": 0.02686708929329375,
    "fails": [],
    "gecko_id": "alaya-ai",
-   "liq": 1446942,
+   "liq": 1445391,
    "mcap": 0.0,
    "name": "Alaya Governance Token",
    "net": "bsc",
    "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "price": 0.0294673770335585,
-   "rsi": 62.5,
+   "price": 0.0293768040568864,
+   "rsi": 63.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "AGT",
@@ -352,7 +352,7 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "vol24h": 6402114
+   "vol24h": 6337533
   }
  ]
 }
