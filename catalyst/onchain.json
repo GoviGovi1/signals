@@ -36,13 +36,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "HKR"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "STONK"
@@ -50,10 +43,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "JESUS"
+   "symbol": "HKR"
   },
   {
    "chain": "Solana",
@@ -68,15 +60,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "TEST"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days",
-    "24h volume under $250k"
-   ],
    "symbol": "QBTC"
   },
   {
@@ -85,6 +68,14 @@
     "no DEX candles"
    ],
    "symbol": "AVA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "TEST"
   },
   {
    "chain": "Solana",
@@ -100,14 +91,14 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "PINU"
+   "symbol": "JESUS"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "STRK"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
@@ -119,10 +110,17 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "STRK"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "QRBTC"
+   "symbol": "PINU"
   },
   {
    "chain": "Solana",
@@ -141,9 +139,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "FLOAT"
   },
   {
    "chain": "Base",
@@ -178,14 +177,15 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "NVDAC"
+   "symbol": "DEGEN"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
-   "symbol": "DEGEN"
+   "symbol": "FLOWER"
   },
   {
    "chain": "Base",
@@ -199,6 +199,13 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "WELL"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "VVV"
   },
   {
@@ -206,7 +213,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "WELL"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -214,27 +221,6 @@
     "24h volume under $250k"
    ],
    "symbol": "TIG"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "SOGNI"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "NOCK"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "ICNT"
   },
   {
    "chain": "Base",
@@ -248,7 +234,21 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "KTA"
+   "symbol": "SOGNI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "ICNT"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "NOCK"
   },
   {
    "chain": "BSC",
@@ -296,65 +296,121 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796616322,
+ "updated": 1796619941,
  "watchlist": [
   {
-   "age_d": 46.0,
-   "atr": 0.007137706121571047,
-   "bar_ts": 1796612400000,
-   "chain": "Base",
-   "chg24h": 4.801,
-   "chg7d": -14.3,
-   "close": 0.330917628825479,
-   "ema20": 0.3244923546988301,
-   "ema50": 0.3235305631832787,
+   "age_d": 1361.1,
+   "atr": 0.0022244593578820593,
+   "bar_ts": 1796616000000,
+   "chain": "Arbitrum",
+   "chg24h": 9.08,
+   "chg7d": -1.5,
+   "close": 0.108645475279738,
+   "ema20": 0.10907263160660463,
+   "ema50": 0.10798268894937278,
    "fails": [],
-   "gecko_id": "aero",
-   "liq": 686339,
-   "mcap": 262925474.049408,
-   "name": "Aero",
-   "net": "base",
-   "pool": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "price": 0.331459821362597,
-   "rsi": 64.4,
+   "gecko_id": "arbitrum",
+   "liq": 1477904,
+   "mcap": 761924633.259329,
+   "name": "Arbitrum",
+   "net": "arbitrum",
+   "pool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+   "price": 0.108882612544428,
+   "rsi": 50.5,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "AERO",
-   "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+   "symbol": "ARB",
+   "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "vol24h": 4722276
+   "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+   "vol24h": 8906597
   },
   {
-   "age_d": 410.6,
-   "atr": 37.728420539249626,
-   "bar_ts": 1796612400000,
-   "chain": "Ethereum",
-   "chg24h": -0.944,
-   "chg7d": 2.7,
-   "close": 3739.8737338617398,
-   "ema20": 3753.254032351941,
-   "ema50": 3746.653178542783,
+   "age_d": 570.7,
+   "atr": 0.0010639092635343717,
+   "bar_ts": 1796616000000,
+   "chain": "BSC",
+   "chg24h": 20.605,
+   "chg7d": 100.0,
+   "close": 0.028156841608270398,
+   "ema20": 0.027308563953303434,
+   "ema50": 0.02585531005723343,
    "fails": [],
-   "gecko_id": "pax-gold",
-   "liq": 6003780,
-   "mcap": 1667861843.41296,
-   "name": "Paxos Gold",
+   "gecko_id": "alaya-ai",
+   "liq": 1438173,
+   "mcap": 0.0,
+   "name": "Alaya Governance Token",
+   "net": "bsc",
+   "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "price": 0.0282863491660936,
+   "rsi": 61.4,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "AGT",
+   "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "vol24h": 6098798
+  },
+  {
+   "age_d": 1332.5,
+   "atr": 7.335328417075228e-08,
+   "bar_ts": 1796616000000,
+   "chain": "Ethereum",
+   "chg24h": 15.372,
+   "chg7d": 0.6,
+   "close": 3.5438659305201095e-06,
+   "ema20": 3.4322532285944633e-06,
+   "ema50": 3.2762633272631815e-06,
+   "fails": [],
+   "gecko_id": "pepe",
+   "liq": 21844308,
+   "mcap": 1491845366.54031,
+   "name": "Pepe",
    "net": "eth",
-   "pool": "0xc756bba710d45647715079ce50aa16aab36ded42",
-   "price": 3728.80027210299,
-   "rsi": 47.1,
+   "pool": "0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+   "price": 3.54618689856501e-06,
+   "rsi": 69.6,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "PAXG",
-   "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+   "symbol": "PEPE",
+   "token": "0x6982508145454ce325ddbe47a25d4ec3d2311933",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0xa43fe16908251ee70ef74718545e4fe6c5ccec9f",
+   "vol24h": 4267672
+  },
+  {
+   "age_d": 46.1,
+   "atr": 2.9066499753225874,
+   "bar_ts": 1796616000000,
+   "chain": "Base",
+   "chg24h": 1.348,
+   "chg7d": -9.2,
+   "close": 136.405762001463,
+   "ema20": 137.77675717328918,
+   "ema50": 137.51949530020465,
+   "fails": [],
+   "gecko_id": "nvidia-coinbase-tokenized-stock",
+   "liq": 2265936,
+   "mcap": 10908744.5709168,
+   "name": "NVIDIA Corporation",
+   "net": "base",
+   "pool": "0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+   "price": 136.361877424901,
+   "rsi": 44.7,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "NVDAC",
+   "token": "0xb20000000000000000000078ee7ce2fe4908108c",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42",
-   "vol24h": 6394412
+   "url": "https://www.geckoterminal.com/base/pools/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec",
+   "vol24h": 23411843
   }
  ]
 }
