@@ -1,5 +1,5 @@
 {
- "checked": 81,
+ "checked": 82,
  "errors": [],
  "rejected": [
   {
@@ -30,17 +30,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "POPPY"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "POPPY"
   },
   {
    "chain": "Solana",
@@ -107,7 +107,21 @@
    "fails": [
     "liquidity under $250k"
    ],
+   "symbol": "PSYOPANIME"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
    "symbol": "DUH"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "STRK"
   },
   {
    "chain": "Solana",
@@ -120,16 +134,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "STRK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "no DEX candles"
    ],
-   "symbol": "AVA"
+   "symbol": "CATE"
   },
   {
    "chain": "Solana",
@@ -137,13 +144,6 @@
     "liquidity under $250k"
    ],
    "symbol": "JOB"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CATE"
   },
   {
    "chain": "Solana",
@@ -232,16 +232,16 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "ANTC"
+   "symbol": "ZRO"
   },
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "ZRO"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -261,16 +261,16 @@
   {
    "chain": "BSC",
    "fails": [
-    "hidden owner"
+    "liquidity under $250k"
    ],
-   "symbol": "PIEVERSE"
+   "symbol": "EVAA"
   },
   {
    "chain": "BSC",
    "fails": [
-    "liquidity under $250k"
+    "hidden owner"
    ],
-   "symbol": "EVAA"
+   "symbol": "PIEVERSE"
   },
   {
    "chain": "BSC",
@@ -295,27 +295,27 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796706322,
+ "updated": 1796709924,
  "watchlist": [
   {
    "age_d": 597.1,
-   "atr": 0.0015414161067015487,
-   "bar_ts": 1796702400000,
+   "atr": 0.0015132925351555246,
+   "bar_ts": 1796706000000,
    "chain": "BSC",
-   "chg24h": 38.025,
-   "chg7d": 15.8,
-   "close": 0.0394823468653689,
-   "ema20": 0.03684634633357462,
-   "ema50": 0.032923635806231935,
+   "chg24h": 40.938,
+   "chg7d": 19.5,
+   "close": 0.040317227106744895,
+   "ema20": 0.03717690640910315,
+   "ema50": 0.0332136507931074,
    "fails": [],
    "gecko_id": "skyai",
-   "liq": 4521864,
-   "mcap": 39458901.7800666,
+   "liq": 4577987,
+   "mcap": 40316455.0981247,
    "name": "SKYAI",
    "net": "bsc",
    "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "price": 0.0395227665611129,
-   "rsi": 69.2,
+   "price": 0.0403817078363439,
+   "rsi": 71.7,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
@@ -325,27 +325,27 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "vol24h": 7823702
+   "vol24h": 7863870
   },
   {
-   "age_d": 321.8,
-   "atr": 0.004496244638206228,
-   "bar_ts": 1796702400000,
+   "age_d": 321.9,
+   "atr": 0.004440126799737551,
+   "bar_ts": 1796706000000,
    "chain": "Base",
-   "chg24h": 2.755,
-   "chg7d": -4.3,
-   "close": 0.10389252900209399,
-   "ema20": 0.10580352552081654,
-   "ema50": 0.10010439341254164,
+   "chg24h": 0.617,
+   "chg7d": -10.4,
+   "close": 0.100922905621548,
+   "ema20": 0.10533870457969897,
+   "ema50": 0.1001366834154082,
    "fails": [],
    "gecko_id": "elsa",
-   "liq": 623348,
-   "mcap": 31177367.7308588,
+   "liq": 619958,
+   "mcap": 30940721.4221169,
    "name": "Elsa",
    "net": "base",
    "pool": "0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "price": 0.101659763844338,
-   "rsi": 48.9,
+   "price": 0.10085681873219,
+   "rsi": 44.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "ELSA",
@@ -353,7 +353,7 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "vol24h": 6210276
+   "vol24h": 6219852
   }
  ]
 }
