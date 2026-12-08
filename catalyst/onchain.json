@@ -16,14 +16,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "BITCOINER"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "SANTAHAT"
   },
   {
@@ -34,6 +26,14 @@
     "24h volume under $250k"
    ],
    "symbol": "QBTC"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "BITCOINER"
   },
   {
    "chain": "Solana",
@@ -53,14 +53,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "SATINU"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "POIS"
@@ -76,9 +68,24 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "SATINU"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "MIHAO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "PISTACIO"
   },
   {
    "chain": "Solana",
@@ -90,9 +97,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "mint authority on"
    ],
-   "symbol": "PISTACIO"
+   "symbol": "ZEC"
   },
   {
    "chain": "Solana",
@@ -106,23 +113,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "mint authority on"
-   ],
-   "symbol": "ZEC"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "DUH"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CATE"
   },
   {
    "chain": "Solana",
@@ -134,16 +127,23 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CATE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "BRUH"
+   "symbol": "JOB"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "TRUMP"
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -169,16 +169,16 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "24h volume under $250k"
    ],
-   "symbol": "VEIL"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "liquidity under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "VEIL"
   },
   {
    "chain": "Base",
@@ -242,14 +242,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ANTC"
+   "symbol": "GOOGLC"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "GOOGLC"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -295,63 +295,65 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796691920,
+ "updated": 1796695520,
  "watchlist": [
   {
-   "age_d": 83.0,
-   "atr": 581.8411631837879,
-   "bar_ts": 1796688000000,
-   "chain": "Ethereum",
-   "chg24h": 2.065,
-   "chg7d": -20.9,
-   "close": 47011.1613656451,
-   "ema20": 47303.314031473776,
-   "ema50": 46918.84482075856,
-   "fails": [],
-   "gecko_id": "circle-wrapped-btc",
-   "liq": 17564753,
-   "mcap": 189511110.244278,
-   "name": "Circle Wrapped Bitcoin",
-   "net": "eth",
-   "pool": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "price": 46823.3491275171,
-   "rsi": 48.3,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "CIRBTC",
-   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "vol24h": 5271035
-  },
-  {
    "age_d": 441.8,
-   "atr": 0.020916419978882717,
-   "bar_ts": 1796688000000,
+   "atr": 0.020376943304565662,
+   "bar_ts": 1796691600000,
    "chain": "BSC",
-   "chg24h": 14.835,
-   "chg7d": -44.6,
-   "close": 0.531658915080941,
-   "ema20": 0.5229791173130476,
-   "ema50": 0.5311645556058939,
+   "chg24h": 12.181,
+   "chg7d": -60.0,
+   "close": 0.536969865484932,
+   "ema20": 0.5243115695015014,
+   "ema50": 0.5314018298230326,
    "fails": [],
    "gecko_id": "river",
-   "liq": 516300,
-   "mcap": 21959057.2762766,
+   "liq": 519659,
+   "mcap": 22132403.495204,
    "name": "River",
    "net": "bsc",
    "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "price": 0.530584259533694,
-   "rsi": 54.6,
-   "safety": "ok",
-   "safety_notes": [],
+   "price": 0.536025245155193,
+   "rsi": 56.7,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
    "symbol": "RIVER",
    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "vol24h": 7455344
+   "vol24h": 7423387
+  },
+  {
+   "age_d": 83.0,
+   "atr": 557.2431270073179,
+   "bar_ts": 1796691600000,
+   "chain": "Ethereum",
+   "chg24h": 0.08,
+   "chg7d": -21.2,
+   "close": 46847.1310470892,
+   "ema20": 47259.868032960956,
+   "ema50": 46916.03251590878,
+   "fails": [],
+   "gecko_id": "circle-wrapped-btc",
+   "liq": 17567164,
+   "mcap": 190534937.510234,
+   "name": "Circle Wrapped Bitcoin",
+   "net": "eth",
+   "pool": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "price": 46847.1310470892,
+   "rsi": 46.4,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "CIRBTC",
+   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "vol24h": 5270910
   }
  ]
 }
