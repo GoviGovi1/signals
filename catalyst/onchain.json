@@ -16,14 +16,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "QBTC"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "BITCOINER"
   },
   {
@@ -37,9 +29,11 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days",
+    "24h volume under $250k"
    ],
-   "symbol": "QI"
+   "symbol": "QBTC"
   },
   {
    "chain": "Solana",
@@ -48,6 +42,13 @@
     "pool younger than 7 days"
    ],
    "symbol": "POPPY"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "QI"
   },
   {
    "chain": "Solana",
@@ -77,13 +78,6 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "AVA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
    "symbol": "CLAUDIA"
   },
   {
@@ -98,7 +92,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "FARTCOIN"
+   "symbol": "AVA"
   },
   {
    "chain": "Solana",
@@ -126,6 +120,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "FARTCOIN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "mint authority on"
    ],
    "symbol": "ZEC"
@@ -135,14 +136,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "TRUMP"
+   "symbol": "CATE"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CATE"
+   "symbol": "TRUMP"
   },
   {
    "chain": "Solana",
@@ -246,16 +247,16 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "ICNT"
+   "symbol": "GOOGLC"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "GOOGLC"
+   "symbol": "ICNT"
   },
   {
    "chain": "BSC",
@@ -294,57 +295,57 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796684723,
+ "updated": 1796688321,
  "watchlist": [
   {
-   "age_d": 42.8,
-   "atr": 0.005222706535078856,
-   "bar_ts": 1796680800000,
-   "chain": "Arbitrum",
-   "chg24h": -0.145,
-   "chg7d": 0.2,
-   "close": 1.00165589970024,
-   "ema20": 1.0001763506833183,
-   "ema50": 1.0000787307986925,
+   "age_d": 411.4,
+   "atr": 31.318634401194277,
+   "bar_ts": 1796684400000,
+   "chain": "Ethereum",
+   "chg24h": -0.728,
+   "chg7d": 4.2,
+   "close": 3760.34316554591,
+   "ema20": 3747.1894278163863,
+   "ema50": 3745.609163738088,
    "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 645985,
-   "mcap": 2496132632.21327,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x81659867a8ce20bb57be82fd9184f2ff1f887605",
-   "price": 0.999510485934865,
-   "rsi": 53.5,
+   "gecko_id": "pax-gold",
+   "liq": 6043703,
+   "mcap": 1681983235.80073,
+   "name": "Paxos Gold",
+   "net": "eth",
+   "pool": "0xc756bba710d45647715079ce50aa16aab36ded42",
+   "price": 3760.34316554591,
+   "rsi": 53.3,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+   "symbol": "PAXG",
+   "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x81659867a8ce20bb57be82fd9184f2ff1f887605",
-   "vol24h": 8535221
+   "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42",
+   "vol24h": 8309411
   },
   {
-   "age_d": 571.4,
-   "atr": 0.0010379390163913667,
-   "bar_ts": 1796680800000,
+   "age_d": 571.5,
+   "atr": 0.0010039182945839888,
+   "bar_ts": 1796684400000,
    "chain": "BSC",
-   "chg24h": 5.298,
-   "chg7d": 119.5,
-   "close": 0.0295417722586034,
-   "ema20": 0.027941596714942354,
-   "ema50": 0.02686708929329375,
+   "chg24h": 3.625,
+   "chg7d": 115.3,
+   "close": 0.029173132363710597,
+   "ema20": 0.0280588858243766,
+   "ema50": 0.026957423967853417,
    "fails": [],
    "gecko_id": "alaya-ai",
-   "liq": 1445391,
+   "liq": 1439802,
    "mcap": 0.0,
    "name": "Alaya Governance Token",
    "net": "bsc",
    "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "price": 0.0293768040568864,
-   "rsi": 63.7,
+   "price": 0.0291868911757685,
+   "rsi": 60.4,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "AGT",
@@ -352,7 +353,7 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "vol24h": 6337533
+   "vol24h": 6280285
   }
  ]
 }
