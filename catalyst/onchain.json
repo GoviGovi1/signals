@@ -1,7 +1,15 @@
 {
- "checked": 82,
+ "checked": 83,
  "errors": [],
  "rejected": [
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "TWO"
+  },
   {
    "chain": "Solana",
    "fails": [
@@ -16,14 +24,6 @@
     "no DEX candles"
    ],
    "symbol": "CLAUDIA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "TWO"
   },
   {
    "chain": "Solana",
@@ -51,6 +51,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CATE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
@@ -61,29 +68,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CATE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
    "symbol": "STONK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "ALM"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SI"
   },
   {
    "chain": "Solana",
@@ -97,7 +82,37 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "SI"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "USELESS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "GOLD"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "JOSE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "POIS"
   },
   {
    "chain": "Solana",
@@ -112,38 +127,7 @@
     "liquidity under $250k",
     "24h volume under $250k"
    ],
-   "symbol": "GOLD"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "POIS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
    "symbol": "BONK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "JOSE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "QI"
   },
   {
    "chain": "Solana",
@@ -151,6 +135,21 @@
     "no DEX candles"
    ],
    "symbol": "FARTCOIN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "JOB"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "SNOWBALL"
   },
   {
    "chain": "Base",
@@ -169,16 +168,16 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "DRB"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -220,14 +219,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "METAC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SPCXC"
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
@@ -236,6 +228,13 @@
     "24h volume under $250k"
    ],
    "symbol": "AXIS"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SPCXC"
   },
   {
    "chain": "Base",
@@ -250,13 +249,6 @@
     "24h volume under $250k"
    ],
    "symbol": "NOCK"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "KTA"
   },
   {
    "chain": "BSC",
@@ -293,58 +285,152 @@
     "no DEX candles"
    ],
    "symbol": "RIVER"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "ALM"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796850323,
+ "updated": 1796853920,
  "watchlist": [
   {
-   "age_d": 44.7,
-   "atr": 0.0061743233113700545,
-   "bar_ts": 1796846400000,
+   "age_d": 321.7,
+   "atr": 0.001859169280887616,
+   "bar_ts": 1796850000000,
+   "chain": "BSC",
+   "chg24h": 18.458,
+   "chg7d": 9.8,
+   "close": 0.027985445841159497,
+   "ema20": 0.027106449794018453,
+   "ema50": 0.02527036907275273,
+   "fails": [],
+   "gecko_id": "fight-2",
+   "liq": 1615308,
+   "mcap": 57340339.506,
+   "name": "FIGHT",
+   "net": "bsc",
+   "pool": "0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
+   "price": 0.027970897321631,
+   "rsi": 55.7,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "FIGHT",
+   "token": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c",
+   "vol24h": 31283717
+  },
+  {
+   "age_d": 48.8,
+   "atr": 10.65389186592478,
+   "bar_ts": 1796850000000,
+   "chain": "Base",
+   "chg24h": -1.095,
+   "chg7d": 1.1,
+   "close": 652.083026189925,
+   "ema20": 652.0133083275148,
+   "ema50": 650.3304639465493,
+   "fails": [],
+   "gecko_id": "meta-coinbase-tokenized-stock",
+   "liq": 1142343,
+   "mcap": 6038579.23240248,
+   "name": "Meta Platforms Inc.",
+   "net": "base",
+   "pool": "0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+   "price": 652.083026189925,
+   "rsi": 49.8,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "METAC",
+   "token": "0xb2000000000000000000008bc8786b856e61707c",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/base/pools/0xd072410fa13d242e1d53721bcf7af02e3455dc96",
+   "vol24h": 12730976
+  },
+  {
+   "age_d": 598.8,
+   "atr": 0.0026894430496697667,
+   "bar_ts": 1796850000000,
+   "chain": "BSC",
+   "chg24h": 25.81,
+   "chg7d": 41.8,
+   "close": 0.046181028722396496,
+   "ema20": 0.041875980395651165,
+   "ema50": 0.038896495842514464,
+   "fails": [],
+   "gecko_id": "skyai",
+   "liq": 4933555,
+   "mcap": 46278868.3695301,
+   "name": "SKYAI",
+   "net": "bsc",
+   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "price": 0.0463537713648108,
+   "rsi": 63.8,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "SKYAI",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "vol24h": 7681256
+  },
+  {
+   "age_d": 44.8,
+   "atr": 0.006206666357794738,
+   "bar_ts": 1796850000000,
    "chain": "Arbitrum",
-   "chg24h": 0.192,
-   "chg7d": -0.0,
-   "close": 1.00079915764941,
-   "ema20": 0.9998366189000704,
-   "ema50": 1.000060201969926,
+   "chg24h": 0.376,
+   "chg7d": 0.6,
+   "close": 1.00565532021479,
+   "ema20": 1.000390780930312,
+   "ema50": 1.0002795884517073,
    "fails": [],
    "gecko_id": "global-dollar",
-   "liq": 1118819,
-   "mcap": 2503215500.66514,
+   "liq": 1123168,
+   "mcap": 2513724298.14982,
    "name": "Global Dollar",
    "net": "arbitrum",
    "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 1.00145110894915,
-   "rsi": 52.4,
+   "price": 1.00565532021479,
+   "rsi": 62.3,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "USDG",
    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-   "trend_up": false,
+   "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 6907241
+   "vol24h": 6960397
   },
   {
-   "age_d": 547.3,
-   "atr": 0.0006930703801757112,
-   "bar_ts": 1796846400000,
+   "age_d": 547.4,
+   "atr": 0.000797315142069928,
+   "bar_ts": 1796850000000,
    "chain": "BSC",
-   "chg24h": -1.947,
-   "chg7d": 14.5,
-   "close": 0.0235168803475776,
-   "ema20": 0.02306158109432158,
-   "ema50": 0.02338626187694135,
+   "chg24h": -1.694,
+   "chg7d": 14.7,
+   "close": 0.023638951073308,
+   "ema20": 0.02311656871193083,
+   "ema50": 0.023396137981107276,
    "fails": [],
    "gecko_id": "meet48",
-   "liq": 1008324,
-   "mcap": 53542173.3511726,
+   "liq": 1008360,
+   "mcap": 53584928.907048,
    "name": "MEET48 Token",
    "net": "bsc",
    "pool": "0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "price": 0.0234221489966386,
-   "rsi": 54.7,
+   "price": 0.0235369570360723,
+   "rsi": 56.1,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "IDOL",
@@ -352,7 +438,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "vol24h": 4701307
+   "vol24h": 4892935
   }
  ]
 }
