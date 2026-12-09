@@ -1,5 +1,5 @@
 {
- "checked": 86,
+ "checked": 85,
  "errors": [],
  "rejected": [
   {
@@ -29,14 +29,6 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "QI"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "BITCAT"
@@ -48,6 +40,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "POPPY"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "QI"
   },
   {
    "chain": "Solana",
@@ -81,6 +81,14 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "LAURA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "mint authority on",
     "freeze authority on",
     "balances can be changed"
@@ -90,10 +98,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "LAURA"
+   "symbol": "STONK"
   },
   {
    "chain": "Solana",
@@ -107,9 +114,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "STONK"
+   "symbol": "ALM"
   },
   {
    "chain": "Solana",
@@ -128,14 +136,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "ALM"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "ETCHY"
@@ -146,7 +146,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SATINU"
+   "symbol": "OPCAT"
   },
   {
    "chain": "Base",
@@ -168,13 +168,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "ANTS"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "VVV"
   },
   {
    "chain": "Base",
@@ -214,9 +207,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "AERO"
+   "symbol": "VVV"
   },
   {
    "chain": "Base",
@@ -224,6 +217,13 @@
     "no DEX candles"
    ],
    "symbol": "METAC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -245,13 +245,6 @@
     "24h volume under $250k"
    ],
    "symbol": "NOCK"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "SOGNI"
   },
   {
    "chain": "Base",
@@ -295,66 +288,75 @@
     "transfers can be paused"
    ],
    "symbol": "STAR"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "$BANANA"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796810721,
+ "updated": 1796814321,
  "watchlist": [
   {
-   "age_d": 598.3,
-   "atr": 0.002550651096792172,
-   "bar_ts": 1796806800000,
+   "age_d": 440.4,
+   "atr": 0.0006941550865090844,
+   "bar_ts": 1796810400000,
    "chain": "BSC",
-   "chg24h": -16.682,
-   "chg7d": 4.8,
-   "close": 0.03442473561621599,
-   "ema20": 0.037815249251633994,
-   "ema50": 0.03644254101731593,
+   "chg24h": 6.083,
+   "chg7d": -1.0,
+   "close": 0.016285344577123096,
+   "ema20": 0.016415872854005018,
+   "ema50": 0.015564344975004543,
    "fails": [],
-   "gecko_id": "skyai",
-   "liq": 4215408,
-   "mcap": 34328907.3771747,
-   "name": "SKYAI",
+   "gecko_id": "hana-network",
+   "liq": 1023809,
+   "mcap": 3927347.2296,
+   "name": "Hana Token",
    "net": "bsc",
-   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "price": 0.0343844691934442,
-   "rsi": 42.0,
+   "pool": "0xd21bc2291c1aef340f5265e257b18aa5dafed759",
+   "price": 0.0163639467874645,
+   "rsi": 50.9,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "SKYAI",
-   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
-   "trend_up": false,
+   "symbol": "HANA",
+   "token": "0x6261963ebe9ff014aad10ecc3b0238d4d04e8353",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "vol24h": 5375512
+   "url": "https://www.geckoterminal.com/bsc/pools/0xd21bc2291c1aef340f5265e257b18aa5dafed759",
+   "vol24h": 3180542
   },
   {
-   "age_d": 205.0,
-   "atr": 0.006018973479292358,
-   "bar_ts": 1796806800000,
+   "age_d": 470.0,
+   "atr": 0.10059823076434041,
+   "bar_ts": 1796810400000,
    "chain": "BSC",
-   "chg24h": -6.406,
-   "chg7d": -1.7,
-   "close": 0.10909991900066798,
-   "ema20": 0.11580482670444839,
-   "ema50": 0.10990140012259564,
+   "chg24h": 0.857,
+   "chg7d": -1.6,
+   "close": 6.31365265035305,
+   "ema20": 6.310692419747354,
+   "ema50": 6.314236784669226,
    "fails": [],
-   "gecko_id": "zest-protocol",
-   "liq": 1197322,
-   "mcap": 16137302.1966,
-   "name": "Zest",
+   "gecko_id": "ark-3",
+   "liq": 58206831,
+   "mcap": 0.0,
+   "name": "ARK",
    "net": "bsc",
-   "pool": "0xce7217a1091a273e0253557f03bde40386935bda4602ab8ab5c966ee664a3295",
-   "price": 0.110529467101716,
-   "rsi": 43.5,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "ZEST",
-   "token": "0x5506599c722389a60580b5213ea1da60d64754a1",
+   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "price": 6.34722492074306,
+   "rsi": 50.3,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "ARK",
+   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xce7217a1091a273e0253557f03bde40386935bda4602ab8ab5c966ee664a3295",
-   "vol24h": 3377248
+   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "vol24h": 5321182
   }
  ]
 }
