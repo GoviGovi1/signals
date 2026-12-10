@@ -78,9 +78,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "CATE"
+   "symbol": "REVBTC"
   },
   {
    "chain": "Solana",
@@ -88,6 +89,13 @@
     "no DEX candles"
    ],
    "symbol": "USELESS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CATE"
   },
   {
    "chain": "Solana",
@@ -103,7 +111,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "REVBTC"
+   "symbol": "CAT"
   },
   {
    "chain": "Solana",
@@ -126,14 +134,6 @@
     "no DEX candles"
    ],
    "symbol": "VINE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "CAT"
   },
   {
    "chain": "Solana",
@@ -217,14 +217,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "METAC"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ELSA"
+   "symbol": "METAC"
   },
   {
    "chain": "Base",
@@ -287,71 +287,72 @@
   {
    "chain": "BSC",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "$BANANA"
+   "symbol": "ALM"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796875522,
+ "updated": 1796879121,
  "watchlist": [
   {
-   "age_d": 45.0,
-   "atr": 0.005369992857962051,
-   "bar_ts": 1796871600000,
-   "chain": "Arbitrum",
-   "chg24h": -0.147,
-   "chg7d": -0.1,
-   "close": 1.0007283299120298,
-   "ema20": 1.0005940094927457,
-   "ema50": 1.0003945220827637,
+   "age_d": 443.9,
+   "atr": 0.02634123100985141,
+   "bar_ts": 1796875200000,
+   "chain": "BSC",
+   "chg24h": 4.724,
+   "chg7d": -46.1,
+   "close": 0.6286685588217109,
+   "ema20": 0.6405593119576024,
+   "ema50": 0.6269896865223115,
    "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 1118177,
-   "mcap": 2520211908.74252,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 0.99945414683863,
-   "rsi": 50.5,
+   "gecko_id": "river",
+   "liq": 548294,
+   "mcap": 26036603.9405253,
+   "name": "River",
+   "net": "bsc",
+   "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "price": 0.630723189372061,
+   "rsi": 46.1,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+   "symbol": "RIVER",
+   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 8973420
+   "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "vol24h": 8161037
   },
   {
-   "age_d": 85.1,
-   "atr": 575.9613202499651,
-   "bar_ts": 1796871600000,
-   "chain": "Ethereum",
-   "chg24h": 3.116,
-   "chg7d": -17.5,
-   "close": 48857.0933926761,
-   "ema20": 49407.254272700106,
-   "ema50": 48621.403573514035,
+   "age_d": 751.8,
+   "atr": 0.00012684334949347224,
+   "bar_ts": 1796875200000,
+   "chain": "BSC",
+   "chg24h": 9.1,
+   "chg7d": 3.3,
+   "close": 0.00499073110917694,
+   "ema20": 0.0049805293921200144,
+   "ema50": 0.0047579775965967104,
    "fails": [],
-   "gecko_id": "circle-wrapped-btc",
-   "liq": 18304833,
-   "mcap": 192117255.247102,
-   "name": "Circle Wrapped Bitcoin",
-   "net": "eth",
-   "pool": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "price": 48857.0933926761,
-   "rsi": 45.8,
+   "gecko_id": "banana-for-scale-2",
+   "liq": 2625728,
+   "mcap": 49963939.41,
+   "name": "Banana For Scale",
+   "net": "bsc",
+   "pool": "0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
+   "price": 0.00499414598902602,
+   "rsi": 53.5,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "CIRBTC",
-   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "symbol": "$BANANA",
+   "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "vol24h": 5169113
+   "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
+   "vol24h": 4910367
   }
  ]
 }
