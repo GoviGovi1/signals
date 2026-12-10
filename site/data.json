@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": -0.0212,
+   "funding_pct": -0.0225,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001148,
-   "last_ts": "2026-12-10T19:00:33+00:00",
-   "move_pct": 1.88,
+   "last": 0.001147,
+   "last_ts": "2026-12-10T19:06:26+00:00",
+   "move_pct": 1.97,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3156,
-   "last_ts": "2026-12-10T19:00:33+00:00",
-   "move_pct": 1.93,
+   "last": 0.3149,
+   "last_ts": "2026-12-10T19:06:26+00:00",
+   "move_pct": 2.14,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06224,
-   "last_ts": "2026-12-10T19:00:33+00:00",
-   "move_pct": -0.95,
+   "last": 0.06225,
+   "last_ts": "2026-12-10T19:06:26+00:00",
+   "move_pct": -0.94,
    "closed": false,
    "rsi": 61.3,
    "trade_on": "Spot",
@@ -7944,87 +7944,45 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "ANTC",
-    "name": "Anthropic, PBC",
-    "token": "0xb20000000000000000000016e38fd364d271ba28",
-    "price": 119.4893936843,
-    "liq": 701787,
-    "vol24h": 14641855,
-    "age_d": 21.1,
-    "chg24h": -0.077,
-    "chg7d": -0.2,
-    "mcap": 1555264.07198819,
+    "chain": "BSC",
+    "symbol": "SKYAI",
+    "name": "SKYAI",
+    "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+    "price": 0.0480424673099278,
+    "liq": 4962249,
+    "vol24h": 9754192,
+    "age_d": 599.6,
+    "chg24h": 5.619,
+    "chg7d": 64.9,
+    "mcap": 47964835.5582462,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 51.6,
-    "url": "https://www.geckoterminal.com/base/pools/0x599c4225fe90214795a0be228d20d7680f8ced15"
+    "rsi": 57.3,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
    },
    {
-    "chain": "Base",
-    "symbol": "NVDAC",
-    "name": "NVIDIA Corporation",
-    "token": "0xb20000000000000000000078ee7ce2fe4908108c",
-    "price": 126.487256883621,
-    "liq": 4112880,
-    "vol24h": 38011440,
-    "age_d": 49.6,
-    "chg24h": -4.908,
-    "chg7d": -16.7,
-    "mcap": 13219926.6355789,
+    "chain": "BSC",
+    "symbol": "IDOL",
+    "name": "MEET48 Token",
+    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+    "price": 0.0233075905488321,
+    "liq": 989493,
+    "vol24h": 5249595,
+    "age_d": 548.2,
+    "chg24h": -0.124,
+    "chg7d": 12.9,
+    "mcap": 53062746.4074402,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 31.6,
-    "url": "https://www.geckoterminal.com/base/pools/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "AGT",
-    "name": "Alaya Governance Token",
-    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0351688261308994,
-    "liq": 1560383,
-    "vol24h": 9670999,
-    "age_d": 574.2,
-    "chg24h": -5.831,
-    "chg7d": 29.7,
-    "mcap": 0.0,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 48.4,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
-   },
-   {
-    "chain": "Ethereum",
-    "symbol": "PAXG",
-    "name": "Paxos Gold",
-    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-    "price": 3696.5369605212,
-    "liq": 5972880,
-    "vol24h": 4392731,
-    "age_d": 414.2,
-    "chg24h": -1.332,
-    "chg7d": -1.1,
-    "mcap": 1616762302.77377,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 35.8,
-    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
+    "rsi": 54.3,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
    }
   ],
-  "onchain_checked": 82,
+  "onchain_checked": 81,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8077,28 +8035,6 @@
     ],
     "tracked": [
      "ZEC"
-    ]
-   },
-   {
-    "id": "decentralized-finance-defi",
-    "name": "Decentralized Finance DeFi",
-    "chg7d": -2.83,
-    "top": [
-     "HYPE",
-     "STETH",
-     "WSTETH",
-     "LINK",
-     "DAI"
-    ],
-    "tracked": [
-     "LINK",
-     "HYPE",
-     "BTW",
-     "ENA",
-     "AAVE",
-     "UNI",
-     "PUMP",
-     "LIT"
     ]
    },
    {
@@ -8227,6 +8163,28 @@
      "POL",
      "ZK",
      "MAGIC"
+    ]
+   },
+   {
+    "id": "decentralized-finance-defi",
+    "name": "Decentralized Finance DeFi",
+    "chg7d": -8.02,
+    "top": [
+     "HYPE",
+     "STETH",
+     "WSTETH",
+     "LINK",
+     "DAI"
+    ],
+    "tracked": [
+     "LINK",
+     "HYPE",
+     "BTW",
+     "ENA",
+     "AAVE",
+     "UNI",
+     "PUMP",
+     "LIT"
     ]
    },
    {
@@ -8588,8 +8546,8 @@
   ],
   "updated": {
    "unlocks": 1796925922,
-   "onchain": 1796925942,
-   "sectors": 1796928624,
+   "onchain": 1796929522,
+   "sectors": 1796929522,
    "listings": 1796929232,
    "fundamentals": 1796925922
   }
@@ -8628,6 +8586,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "809f1878995c0e7754e1cd5c9e2ccd63c0171354b6f2ba19a6647308f59c4bd1",
- "generated": "2026-12-10T19:01:01+00:00"
+ "digest": "68c02c6fd232772d8b5f6e04227a70c5730d07119366f87e251e3812d53c98ee",
+ "generated": "2026-12-10T19:06:29+00:00"
 }
