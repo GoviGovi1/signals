@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05891,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": 1.64,
+   "last": 0.05889,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": 1.67,
    "closed": false,
    "rsi": 42.9,
    "trade_on": "Perps 1x",
@@ -81,7 +81,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.001183,
-   "last_ts": "2026-12-10T07:15:25+00:00",
+   "last_ts": "2026-12-10T07:20:19+00:00",
    "move_pct": -1.11,
    "closed": false,
    "rsi": 27.8,
@@ -124,55 +124,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3244,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": -0.81,
+   "last": 0.3245,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": -0.84,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ENSO-PERP-1796785200.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "ALLO-SPOT-HOT-20797",
-   "kind": "HOT",
-   "score": 1773.64,
-   "reasons": [
-    "24h hot mover +43% with volume spike (6.4x the prior 3 days)",
-    "24h volume $6.6M on the OKX spot book, listed 394 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.13724 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ALLO",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.15595,
-   "sl0": 0.137236,
-   "sl": 0.137236,
-   "tps": [
-    0.174664,
-    0.193378,
-    0.212092
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-10T00:00:32+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.1404,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": -9.97,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ALLO-SPOT-HOT-20797.png",
-   "setup": "HOT24"
   },
   {
    "id": "PONS-PERP-HOT-20797",
@@ -204,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13979,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": -3.1,
+   "last": 0.14025,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": -2.78,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -249,9 +209,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 82.34,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": -1.72,
+   "last": 82.16,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": -1.93,
    "closed": false,
    "rsi": 63.4,
    "trade_on": "Spot",
@@ -294,9 +254,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06361,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": 1.23,
+   "last": 0.06383,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": 1.58,
    "closed": false,
    "rsi": 61.3,
    "trade_on": "Spot",
@@ -342,9 +302,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1345,
-   "last_ts": "2026-12-10T07:15:25+00:00",
-   "move_pct": -0.3,
+   "last": 0.1347,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": -0.15,
    "closed": false,
    "rsi": 63.2,
    "trade_on": "Spot",
@@ -354,6 +314,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "ALLO-SPOT-HOT-20797",
+   "kind": "HOT",
+   "score": 1773.64,
+   "reasons": [
+    "24h hot mover +43% with volume spike (6.4x the prior 3 days)",
+    "24h volume $6.6M on the OKX spot book, listed 394 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.13724 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ALLO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.15595,
+   "sl0": 0.137236,
+   "sl": 0.137236,
+   "tps": [
+    0.174664,
+    0.193378,
+    0.212092
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-10T00:00:32+00:00",
+   "closed_at": "2026-12-10T07:20:19+00:00",
+   "exit_price": 0.137236,
+   "result_r": -1.0,
+   "result_pct": -12.0,
+   "last": 0.13807,
+   "last_ts": "2026-12-10T07:20:19+00:00",
+   "move_pct": -9.97,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ALLO-SPOT-HOT-20797.png",
+   "setup": "HOT24"
+  },
   {
    "id": "BASED-SPOT-1796706000",
    "kind": "TA",
@@ -2065,7 +2065,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/BIGTIME-SPOT-HOT-20792.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2908,71 +2908,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "LTC-PERP-1796245200",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke down from a 7-day range at 42.080 (range 42.080\u201345.640) on 1.8x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 40.163 (3.7R away, 4h swing/swing/volume node)",
-    "Stop 42.297 (above the breakdown level); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 0.2% over 7d",
-    "OI +0% 24h",
-    "Sector: Layer 1 -0.8% 7d (lagging, #18 of 20)",
-    "Track record: +1.2R on LTC in the last 45 days (backtest)"
-   ],
-   "coin": "LTC",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 41.84,
-   "sl0": 42.29710266304478,
-   "sl": 41.84,
-   "tps": [
-    40.217607697011196,
-    39.76050503396642,
-    39.30340237092164
-   ],
-   "lev": 3,
-   "funding_pct": 0.007,
-   "status": "tp3",
-   "hits": 3,
-   "opened": "2026-12-02T22:00:00+00:00",
-   "closed_at": "2026-12-03T09:40:24+00:00",
-   "exit_price": 39.30340237092164,
-   "result_r": 4.799,
-   "result_pct": 5.24,
-   "last": 39.49,
-   "last_ts": "2026-12-03T09:40:24+00:00",
-   "move_pct": 4.04,
-   "closed": true,
-   "rsi": 31.4,
-   "trade_on": "Perps 3x",
-   "market_reason": "shorts need perps; 3x keeps liquidation 3x+ further away than the stop",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 461,
+   "trades": 462,
    "wins": 212,
-   "losses": 249,
-   "win_rate": 46.0,
-   "total_r": 44.42,
-   "avg_r": 0.096,
-   "total_pct": 171.43
+   "losses": 250,
+   "win_rate": 45.9,
+   "total_r": 43.42,
+   "avg_r": 0.094,
+   "total_pct": 159.43
   },
   "SPOT": {
-   "trades": 137,
+   "trades": 138,
    "wins": 48,
-   "losses": 89,
-   "win_rate": 35.0,
-   "total_r": -29.03,
-   "avg_r": -0.212,
-   "total_pct": -47.3
+   "losses": 90,
+   "win_rate": 34.8,
+   "total_r": -30.03,
+   "avg_r": -0.218,
+   "total_pct": -59.3
   },
   "PERP": {
    "trades": 300,
@@ -2994,13 +2949,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 130,
+    "trades": 131,
     "wins": 68,
-    "losses": 62,
-    "win_rate": 52.3,
-    "total_r": 6.94,
-    "avg_r": 0.053,
-    "total_pct": 5.86
+    "losses": 63,
+    "win_rate": 51.9,
+    "total_r": 5.94,
+    "avg_r": 0.045,
+    "total_pct": -6.14
    },
    "ONCHAIN": {
     "trades": 24,
@@ -3156,6 +3111,15 @@
     "total_r": 0.25,
     "avg_r": 0.25,
     "total_pct": 2.26
+   },
+   "ALLO": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -12.0
    },
    "ANIME": {
     "trades": 2,
@@ -4940,7 +4904,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8306,6 +8270,28 @@
     ]
    },
    {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": -7.69,
+    "top": [
+     "TRUMP",
+     "PENGU",
+     "BONK",
+     "WIF",
+     "USELESS"
+    ],
+    "tracked": [
+     "TRUMP",
+     "PENGU",
+     "USELESS",
+     "WIF",
+     "FARTCOIN",
+     "ACT",
+     "PNUT",
+     "BOME"
+    ]
+   },
+   {
     "id": "exchange-based-tokens",
     "name": "Exchange Based Tokens",
     "chg7d": -7.74,
@@ -8597,28 +8583,6 @@
     ]
    },
    {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": -12.9,
-    "top": [
-     "TRUMP",
-     "PENGU",
-     "BONK",
-     "WIF",
-     "USELESS"
-    ],
-    "tracked": [
-     "TRUMP",
-     "PENGU",
-     "USELESS",
-     "WIF",
-     "FARTCOIN",
-     "ACT",
-     "PNUT",
-     "BOME"
-    ]
-   },
-   {
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "chg7d": -14.13,
@@ -8790,7 +8754,7 @@
   "updated": {
    "unlocks": 1796882433,
    "onchain": 1796886321,
-   "sectors": 1796886321,
+   "sectors": 1796887219,
    "listings": 1796883928,
    "fundamentals": 1796882433
   }
@@ -8829,6 +8793,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3a6529dc8231508906baf1790b457d97f463c08eddb4d6086ed784750d0e7e57",
- "generated": "2026-12-10T07:15:29+00:00"
+ "digest": "c86676bfa61ab49d7b7cf720e77d83a6f5913762db2e3cbd30430fe49b93e2c3",
+ "generated": "2026-12-10T07:20:23+00:00"
 }
