@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "BASED-SPOT-1796706000",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.03605 (range 0.03273\u20130.03605) on 4.9x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.041054 (3.0R away, 4h swing/swing/volume node)",
-    "Stop 0.035589 (below the breakout level); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 7.9% over 7d",
-    "OI +7% 24h with breakout",
-    "Sector: Decentralized Perpetuals -16.7% 7d (lagging, #20 of 20)",
-    "Track record: +0.9R on BASED in the last 45 days (backtest)"
-   ],
-   "coin": "BASED",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.03695,
-   "sl0": 0.03559881992163393,
-   "sl": 0.03559881992163393,
-   "tps": [
-    0.040949579853562984,
-    0.04230075993192905,
-    0.04365194001029511
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-08T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.03677,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": -0.49,
-   "closed": false,
-   "rsi": 75.6,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/BASED-SPOT-1796706000.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "FARTCOIN-PERP-1796724000",
    "kind": "TA",
    "score": 1,
@@ -80,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05907,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": 1.37,
+   "last": 0.05939,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": 0.83,
    "closed": false,
    "rsi": 42.9,
    "trade_on": "Perps 1x",
@@ -126,7 +81,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.001168,
-   "last_ts": "2026-12-10T05:55:21+00:00",
+   "last_ts": "2026-12-10T06:00:54+00:00",
    "move_pct": 0.17,
    "closed": false,
    "rsi": 27.8,
@@ -169,59 +124,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3264,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": -1.43,
+   "last": 0.3267,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": -1.52,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ENSO-PERP-1796785200.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "CIRBTC-DEX-eth-0x72dfb2e4-1796803200",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Ethereum (GeckoTerminal), $3.1M volume 24h",
-    "Liquidity $18.2M, pool 84 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 63",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Ethereum",
-   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "coin": "CIRBTC",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 48482.032608891,
-   "sl0": 47600.25186378533,
-   "sl": 48482.032608891,
-   "tps": [
-    49363.81335399667,
-    50245.59409910234,
-    51127.37484420801
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp2",
-   "hits": 2,
-   "opened": "2026-12-09T09:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 48648.953611094395,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": 0.34,
-   "closed": false,
-   "rsi": 63.3,
-   "trade_on": "On-chain spot (Ethereum DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/CIRBTC-DEX-eth-0x72dfb2e4-1796803200.png",
-   "setup": null
   },
   {
    "id": "ALLO-SPOT-HOT-20797",
@@ -253,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14278,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": -8.45,
+   "last": 0.14231,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": -8.75,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -285,7 +196,7 @@
     0.17538622496955275
    ],
    "lev": 1,
-   "funding_pct": 0.004,
+   "funding_pct": 0.0043,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T00:00:32+00:00",
@@ -293,9 +204,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13672,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": -5.23,
+   "last": 0.13765,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": -4.58,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -338,18 +249,152 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 82.67,
-   "last_ts": "2026-12-10T05:55:21+00:00",
-   "move_pct": -1.32,
+   "last": 82.94,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": -1.0,
    "closed": false,
    "rsi": 63.4,
    "trade_on": "Spot",
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": "charts/OKB-SPOT-1796871600.png",
    "setup": "BOS"
+  },
+  {
+   "id": "POL-SPOT-1796878800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed above the last swing high 0.06258, after a higher low",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.066608 (2.6R away, 4h swing/swing)",
+    "Stop 0.061345 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 1.0% over 7d",
+    "OI +2% 24h",
+    "Sector: Zero Knowledge ZK -11.2% 7d (middle, #8 of 20)",
+    "Track record: +2.9R on POL in the last 45 days (backtest)"
+   ],
+   "coin": "POL",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.06284,
+   "sl0": 0.06138405394857373,
+   "sl": 0.06138405394857373,
+   "tps": [
+    0.0665407292053787,
+    0.06897728016079271,
+    0.07151639640283093
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-10T06:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.063,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": 0.25,
+   "closed": false,
+   "rsi": 61.3,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/POL-SPOT-1796878800.png",
+   "setup": "BOS"
   }
  ],
  "closed": [
+  {
+   "id": "BASED-SPOT-1796706000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.03605 (range 0.03273\u20130.03605) on 4.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.041054 (3.0R away, 4h swing/swing/volume node)",
+    "Stop 0.035589 (below the breakout level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 7.9% over 7d",
+    "OI +7% 24h with breakout",
+    "Sector: Decentralized Perpetuals -16.7% 7d (lagging, #20 of 20)",
+    "Track record: +0.9R on BASED in the last 45 days (backtest)"
+   ],
+   "coin": "BASED",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.03695,
+   "sl0": 0.03559881992163393,
+   "sl": 0.03559881992163393,
+   "tps": [
+    0.040949579853562984,
+    0.04230075993192905,
+    0.04365194001029511
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "expired",
+   "hits": 0,
+   "opened": "2026-12-08T06:00:00+00:00",
+   "closed_at": "2026-12-10T06:00:54+00:00",
+   "exit_price": 0.03669,
+   "result_r": -0.192,
+   "result_pct": -0.7,
+   "last": 0.03669,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": -0.49,
+   "closed": true,
+   "rsi": 75.6,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/BASED-SPOT-1796706000.png",
+   "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "CIRBTC-DEX-eth-0x72dfb2e4-1796803200",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on Ethereum (GeckoTerminal), $3.1M volume 24h",
+    "Liquidity $18.2M, pool 84 days old",
+    "Safety: GoPlus OK",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 63",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "Ethereum",
+   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "coin": "CIRBTC",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 48482.032608891,
+   "sl0": 47600.25186378533,
+   "sl": 48482.032608891,
+   "tps": [
+    49363.81335399667,
+    50245.59409910234,
+    51127.37484420801
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped_be",
+   "hits": 2,
+   "opened": "2026-12-09T09:00:00+00:00",
+   "closed_at": "2026-12-10T06:00:54+00:00",
+   "exit_price": 48482.032608891,
+   "result_r": 1.0,
+   "result_pct": 1.82,
+   "last": 48346.234660526694,
+   "last_ts": "2026-12-10T06:00:54+00:00",
+   "move_pct": 0.34,
+   "closed": true,
+   "rsi": 63.3,
+   "trade_on": "On-chain spot (Ethereum DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": "charts/CIRBTC-DEX-eth-0x72dfb2e4-1796803200.png",
+   "setup": null
+  },
   {
    "id": "KAT-SPOT-HOT-20797",
    "kind": "HOT",
@@ -2016,7 +2061,7 @@
    "rsi": 34.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/FLOCK-PERP-1796374800.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2060,7 +2105,7 @@
    "rsi": 30.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/CFX-PERP-1796414400.png",
+   "chart": null,
    "setup": "RETEST"
   },
   {
@@ -2860,116 +2905,26 @@
    "market_reason": "shorts need perps; 3x keeps liquidation 3x+ further away than the stop",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "STRK-PERP-1796162400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke down from a 10-day range at 0.0279 (range 0.0279\u20130.03412) on 2.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "No support below in the last 50 days",
-    "Stop 0.028231 (above the breakdown level); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 8.5% over 7d",
-    "OI +0% 24h",
-    "Sector: Layer 2 +1.4% 7d (middle, #12 of 20)",
-    "Track record: +0.3R on STRK in the last 45 days (backtest)"
-   ],
-   "coin": "STRK",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.02728,
-   "sl0": 0.028230502780101543,
-   "sl": 0.02728,
-   "tps": [
-    0.026329497219898454,
-    0.02537899443979691,
-    0.024428491659695364
-   ],
-   "lev": 2,
-   "funding_pct": -0.0017,
-   "status": "stopped_be",
-   "hits": 2,
-   "opened": "2026-12-01T23:00:00+00:00",
-   "closed_at": "2026-12-03T07:45:23+00:00",
-   "exit_price": 0.02728,
-   "result_r": 0.75,
-   "result_pct": 2.61,
-   "last": 0.02725,
-   "last_ts": "2026-12-03T07:45:23+00:00",
-   "move_pct": 1.1,
-   "closed": true,
-   "rsi": 30.5,
-   "trade_on": "Perps 2x",
-   "market_reason": "shorts need perps; 2x keeps liquidation 3x+ further away than the stop",
-   "chart": null,
-   "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "FARTCOIN-PERP-1796274000",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Broke down from a 2-day range at 0.08192 (range 0.08192\u20130.08693) on 5.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next support 0.07313 (4.5R away, 4h swing/swing)",
-    "Stop 0.082717 (above the breakdown level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 5.7% over 7d",
-    "OI +5% 24h",
-    "Sector: Solana Meme Coins +2.6% 7d (leading, #1 of 20)",
-    "Track record: +1.4R on FARTCOIN in the last 45 days (backtest)"
-   ],
-   "coin": "FARTCOIN",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.08098,
-   "sl0": 0.08271708773984604,
-   "sl": 0.08271708773984604,
-   "tps": [
-    0.07332927193496151,
-    0.07223927193496152,
-    0.07050218419511547
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-03T06:00:00+00:00",
-   "closed_at": "2026-12-03T06:30:35+00:00",
-   "exit_price": 0.08271708773984604,
-   "result_r": -1.0,
-   "result_pct": -2.15,
-   "last": 0.08266,
-   "last_ts": "2026-12-03T06:30:35+00:00",
-   "move_pct": -1.69,
-   "closed": true,
-   "rsi": 33.5,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 459,
-   "wins": 211,
-   "losses": 248,
+   "trades": 461,
+   "wins": 212,
+   "losses": 249,
    "win_rate": 46.0,
-   "total_r": 43.61,
-   "avg_r": 0.095,
-   "total_pct": 170.31
+   "total_r": 44.42,
+   "avg_r": 0.096,
+   "total_pct": 171.43
   },
   "SPOT": {
-   "trades": 136,
+   "trades": 137,
    "wins": 48,
-   "losses": 88,
-   "win_rate": 35.3,
-   "total_r": -28.84,
+   "losses": 89,
+   "win_rate": 35.0,
+   "total_r": -29.03,
    "avg_r": -0.212,
-   "total_pct": -46.6
+   "total_pct": -47.3
   },
   "PERP": {
    "trades": 300,
@@ -2981,13 +2936,13 @@
    "total_pct": 199.55
   },
   "DEX": {
-   "trades": 23,
-   "wins": 11,
+   "trades": 24,
+   "wins": 12,
    "losses": 12,
-   "win_rate": 47.8,
-   "total_r": -3.24,
-   "avg_r": -0.141,
-   "total_pct": 17.36
+   "win_rate": 50.0,
+   "total_r": -2.24,
+   "avg_r": -0.093,
+   "total_pct": 19.18
   },
   "kinds": {
    "HOT": {
@@ -3000,22 +2955,22 @@
     "total_pct": 5.86
    },
    "ONCHAIN": {
-    "trades": 23,
-    "wins": 11,
+    "trades": 24,
+    "wins": 12,
     "losses": 12,
-    "win_rate": 47.8,
-    "total_r": -3.24,
-    "avg_r": -0.141,
-    "total_pct": 17.36
+    "win_rate": 50.0,
+    "total_r": -2.24,
+    "avg_r": -0.093,
+    "total_pct": 19.18
    },
    "TA": {
-    "trades": 306,
+    "trades": 307,
     "wins": 132,
-    "losses": 174,
-    "win_rate": 43.1,
-    "total_r": 39.91,
-    "avg_r": 0.13,
-    "total_pct": 147.09
+    "losses": 175,
+    "win_rate": 43.0,
+    "total_r": 39.72,
+    "avg_r": 0.129,
+    "total_pct": 146.39
    }
   },
   "coins": {
@@ -3335,13 +3290,13 @@
     "total_pct": 1.85
    },
    "BASED": {
-    "trades": 4,
+    "trades": 5,
     "wins": 2,
-    "losses": 2,
-    "win_rate": 50.0,
-    "total_r": 2.01,
-    "avg_r": 0.502,
-    "total_pct": 9.01
+    "losses": 3,
+    "win_rate": 40.0,
+    "total_r": 1.82,
+    "avg_r": 0.363,
+    "total_pct": 8.31
    },
    "BAT": {
     "trades": 1,
@@ -3531,6 +3486,15 @@
     "total_r": -1.0,
     "avg_r": -1.0,
     "total_pct": -2.42
+   },
+   "CIRBTC": {
+    "trades": 1,
+    "wins": 1,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_r": 1.0,
+    "avg_r": 1.0,
+    "total_pct": 1.82
    },
    "CNPY": {
     "trades": 2,
@@ -4928,7 +4892,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7554,7 +7518,7 @@
     "tokens": 10729470,
     "tracked": true,
     "ts": 1796902632,
-    "usd": 302258,
+    "usd": 299514,
     "who": [
      "Community & Ecosystem",
      "Strategic Participants",
@@ -7569,7 +7533,7 @@
     "tokens": 50411392,
     "tracked": true,
     "ts": 1796947200,
-    "usd": 370171,
+    "usd": 373196,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -7584,7 +7548,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1796947200,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7598,7 +7562,7 @@
     "tokens": 4543478,
     "tracked": true,
     "ts": 1797019950,
-    "usd": 1605646,
+    "usd": 1629537,
     "who": [
      "Community",
      "Foundation"
@@ -7612,7 +7576,7 @@
     "tokens": 6875000000,
     "tracked": true,
     "ts": 1797030841,
-    "usd": 16974375,
+    "usd": 17125625,
     "who": [
      "Team",
      "Existing Investors"
@@ -7626,7 +7590,7 @@
     "tokens": 119861110,
     "tracked": true,
     "ts": 1797160920,
-    "usd": 3698971,
+    "usd": 3735270,
     "who": [
      "Private Sale",
      "Team",
@@ -7641,7 +7605,7 @@
     "tokens": 226356431,
     "tracked": true,
     "ts": 1797242319,
-    "usd": 9952219,
+    "usd": 9525639,
     "who": [
      "Early Contributors",
      "Investors",
@@ -7656,7 +7620,7 @@
     "tokens": 92645833,
     "tracked": true,
     "ts": 1797332319,
-    "usd": 9585552,
+    "usd": 9630273,
     "who": [
      "Team, Contributors & Advisors",
      "Investors"
@@ -7670,7 +7634,7 @@
     "tokens": 5289778,
     "tracked": true,
     "ts": 1797421032,
-    "usd": 3194083,
+    "usd": 3157365,
     "who": [
      "Community",
      "Ecosystem",
@@ -7685,7 +7649,7 @@
     "tokens": 173038250,
     "tracked": true,
     "ts": 1797474700,
-    "usd": 1022354,
+    "usd": 1029027,
     "who": [
      "Investors",
      "Team"
@@ -7699,7 +7663,7 @@
     "tokens": 7091667,
     "tracked": true,
     "ts": 1797519258,
-    "usd": 1241568,
+    "usd": 1227407,
     "who": [
      "Ecosystem"
     ]
@@ -7712,7 +7676,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1797552000,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7726,7 +7690,7 @@
     "tokens": 17597619,
     "tracked": true,
     "ts": 1797691146,
-    "usd": 2058314,
+    "usd": 2083804,
     "who": [
      "Ecosystem & Network Growth",
      "Core Contributors",
@@ -7741,7 +7705,7 @@
     "tokens": 23625000,
     "tracked": true,
     "ts": 1797733900,
-    "usd": 16334252,
+    "usd": 16415313,
     "who": [
      "Strategic Partners",
      "Core Contributors"
@@ -7755,7 +7719,7 @@
     "tokens": 12328169,
     "tracked": true,
     "ts": 1797984000,
-    "usd": 324012,
+    "usd": 322764,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -7770,7 +7734,7 @@
     "tokens": 36583333,
     "tracked": true,
     "ts": 1797994002,
-    "usd": 28590584,
+    "usd": 28007841,
     "who": [
      "TON Believers Fund"
     ]
@@ -7783,7 +7747,7 @@
     "tokens": 292857143,
     "tracked": true,
     "ts": 1798058574,
-    "usd": 1238420,
+    "usd": 1243977,
     "who": [
      "Team",
      "Investors",
@@ -7798,7 +7762,7 @@
     "tokens": 492708333,
     "tracked": true,
     "ts": 1798129069,
-    "usd": 3600428,
+    "usd": 3632765,
     "who": [
      "Investors",
      "Category Labs Treasury"
@@ -7812,7 +7776,7 @@
     "tokens": 50411392,
     "tracked": true,
     "ts": 1798156800,
-    "usd": 370171,
+    "usd": 373196,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -7827,7 +7791,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1798156800,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7841,7 +7805,7 @@
     "tokens": 227777778,
     "tracked": true,
     "ts": 1798204545,
-    "usd": 5535644,
+    "usd": 5691398,
     "who": [
      "Ecosystem & Growth",
      "Team",
@@ -7856,7 +7820,7 @@
     "tokens": 32708333,
     "tracked": true,
     "ts": 1798258203,
-    "usd": 614735,
+    "usd": 631914,
     "who": [
      "Community Reserve",
      "Subsidies",
@@ -7871,7 +7835,7 @@
     "tokens": 18241468,
     "tracked": true,
     "ts": 1798334601,
-    "usd": 188196,
+    "usd": 188881,
     "who": [
      "Team",
      "Private Sale",
@@ -7886,7 +7850,7 @@
     "tokens": 10212489,
     "tracked": true,
     "ts": 1798446918,
-    "usd": 2829046,
+    "usd": 2910533,
     "who": [
      "Contributors",
      "Future Incentives",
@@ -7901,7 +7865,7 @@
     "tokens": 20833333,
     "tracked": true,
     "ts": 1798534230,
-    "usd": 391551,
+    "usd": 402493,
     "who": [
      "Early Contributor"
     ]
@@ -7914,7 +7878,7 @@
     "tokens": 166666667,
     "tracked": true,
     "ts": 1798587888,
-    "usd": 604655,
+    "usd": 608587,
     "who": [
      "Investors",
      "Team",
@@ -7929,7 +7893,7 @@
     "tokens": 36820227,
     "tracked": true,
     "ts": 1798712031,
-    "usd": 2544278,
+    "usd": 2587077,
     "who": [
      "Investors",
      "Early Contributors"
@@ -7943,7 +7907,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1798761600,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7957,7 +7921,7 @@
     "tokens": 44260417,
     "tracked": true,
     "ts": 1798786605,
-    "usd": 1468170,
+    "usd": 1458398,
     "who": [
      "Core Contributors",
      "Protocol Treasury",
@@ -7972,7 +7936,7 @@
     "tokens": 10358084,
     "tracked": true,
     "ts": 1798912572,
-    "usd": 273062,
+    "usd": 275378,
     "who": [
      "Foundation",
      "Ecosystem & Incentives"
@@ -7986,7 +7950,7 @@
     "tokens": 12328169,
     "tracked": true,
     "ts": 1799193600,
-    "usd": 324012,
+    "usd": 322764,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -8001,7 +7965,7 @@
     "tokens": 50661600,
     "tracked": true,
     "ts": 1799309094,
-    "usd": 222908,
+    "usd": 224370,
     "who": [
      "Ecosystem / Treasury",
      "Team",
@@ -8016,7 +7980,7 @@
     "tokens": 2277777778,
     "tracked": true,
     "ts": 1799338659,
-    "usd": 36502007,
+    "usd": 37936582,
     "who": [
      "Ecosystem & Community",
      "Team",
@@ -8031,7 +7995,7 @@
     "tokens": 50411392,
     "tracked": true,
     "ts": 1799366400,
-    "usd": 370171,
+    "usd": 373196,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -8046,7 +8010,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1799366400,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -8056,11 +8020,11 @@
     "big": true,
     "coin": "MOVE",
     "insider_pct": 70,
-    "pct": 3.45,
+    "pct": 3.33,
     "tokens": 164583333,
     "tracked": true,
     "ts": 1799445975,
-    "usd": 603431,
+    "usd": 598927,
     "who": [
      "Early Backers",
      "Ecosystem & Community",
@@ -8071,10 +8035,10 @@
   "unlocks_recent": [
    {
     "insider_pct": 70,
-    "pct": 3.45,
+    "pct": 3.33,
     "tokens": 164583333,
     "ts": 1796816232,
-    "usd": 603431,
+    "usd": 598927,
     "who": [
      "Early Backers",
      "Ecosystem & Community",
@@ -8087,7 +8051,7 @@
     "pct": 0.26,
     "tokens": 12328169,
     "ts": 1796774400,
-    "usd": 324012,
+    "usd": 322764,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -8100,7 +8064,7 @@
     "pct": 3.1,
     "tokens": 888888889,
     "ts": 1796708916,
-    "usd": 14244685,
+    "usd": 14804520,
     "who": [
      "Ecosystem & Community"
     ],
@@ -8111,7 +8075,7 @@
     "pct": 1.05,
     "tokens": 50661600,
     "ts": 1796679351,
-    "usd": 222908,
+    "usd": 224370,
     "who": [
      "Ecosystem / Treasury",
      "Team",
@@ -8124,7 +8088,7 @@
     "pct": 0.34,
     "tokens": 1941766,
     "ts": 1796342400,
-    "usd": 20033,
+    "usd": 20106,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -8136,7 +8100,7 @@
     "pct": 2.34,
     "tokens": 10358084,
     "ts": 1796282829,
-    "usd": 273062,
+    "usd": 275378,
     "who": [
      "Foundation",
      "Ecosystem & Incentives"
@@ -8148,7 +8112,7 @@
     "pct": 31.3,
     "tokens": 192500000,
     "ts": 1796276916,
-    "usd": 6950087,
+    "usd": 6523042,
     "who": [
      "Foundation",
      "Labs",
@@ -8161,7 +8125,7 @@
     "pct": 13.79,
     "tokens": 600000000,
     "ts": 1796256000,
-    "usd": 2637042,
+    "usd": 2597809,
     "who": [
      "Player Rewards",
      "Ecosystem / Treasury"
@@ -8173,7 +8137,7 @@
     "pct": 2.53,
     "tokens": 44260417,
     "ts": 1796156862,
-    "usd": 1468170,
+    "usd": 1458398,
     "who": [
      "Core Contributors",
      "Protocol Treasury",
@@ -8186,7 +8150,7 @@
     "pct": 3.77,
     "tokens": 36820227,
     "ts": 1796082288,
-    "usd": 2544278,
+    "usd": 2587077,
     "who": [
      "Investors",
      "Early Contributors"
@@ -8776,11 +8740,11 @@
    }
   ],
   "updated": {
-   "unlocks": 1796860522,
+   "unlocks": 1796882433,
    "onchain": 1796879121,
    "sectors": 1796881821,
    "listings": 1796880323,
-   "fundamentals": 1796860523
+   "fundamentals": 1796882433
   }
  },
  "filters": {
@@ -8817,6 +8781,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "fabedc5c4b6e86a652f82d40800a4865ac4a63ac0b20a9698ffaeb3630275f51",
- "generated": "2026-12-10T05:55:27+00:00"
+ "digest": "5cd5e245e32736e93d0a47ee4ef4912db75fb5b5c93976a02e5bb86f8c4ede43",
+ "generated": "2026-12-10T06:01:37+00:00"
 }
