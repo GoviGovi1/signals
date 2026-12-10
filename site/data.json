@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": -0.0448,
+   "funding_pct": -0.0441,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001144,
-   "last_ts": "2026-12-10T20:55:27+00:00",
-   "move_pct": 2.22,
+   "last": 0.001146,
+   "last_ts": "2026-12-10T21:00:32+00:00",
+   "move_pct": 2.05,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3149,
-   "last_ts": "2026-12-10T20:55:27+00:00",
-   "move_pct": 2.14,
+   "last": 0.3136,
+   "last_ts": "2026-12-10T21:00:32+00:00",
+   "move_pct": 2.55,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -89,6 +89,146 @@
    "chart": "charts/ENSO-PERP-1796785200.png",
    "setup": "BREAKOUT20"
   },
+  {
+   "id": "QUANT-PERP-1796932800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed below the last swing low 118.00, after a lower high",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 110.28 (2.5R away, 4h swing/swing)",
+    "Stop 119.82 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 4.5% over 7d",
+    "OI +3% 24h",
+    "Track record: +1.7R on QUANT in the last 45 days (backtest)"
+   ],
+   "coin": "QUANT",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 117.1,
+   "sl0": 119.82151119207036,
+   "sl": 119.82151119207036,
+   "tps": [
+    110.53060473396621,
+    108.45560473396621,
+    107.0556047339662
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-10T21:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 116.8,
+   "last_ts": "2026-12-10T21:00:32+00:00",
+   "move_pct": 0.26,
+   "closed": false,
+   "rsi": 42.2,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/QUANT-PERP-1796932800.png",
+   "setup": "BOS"
+  },
+  {
+   "id": "RAY-PERP-1796932800",
+   "kind": "TA",
+   "score": -2,
+   "reasons": [
+    "Chart: Break of structure: closed below the last swing low 1.1659, after a lower high",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 1.0771 (2.1R away, swing)",
+    "Stop 1.2027 (structure); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 0.2% over 7d",
+    "OI +3% 24h",
+    "funding -0.105%/8h: shorts crowded",
+    "Fees +25% 7d",
+    "DEX volume +40% 7d",
+    "price only -8% 7d",
+    "Sector: Decentralized Finance DeFi -8.0% 7d (middle, #7 of 20)",
+    "Track record: +2.7R on RAY in the last 45 days (backtest)"
+   ],
+   "coin": "RAY",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 1.1628,
+   "sl0": 1.202749632259283,
+   "sl": 1.202749632259283,
+   "tps": [
+    1.0791280105740864,
+    0.9852780105740861,
+    0.9453283783148032
+   ],
+   "lev": 1,
+   "funding_pct": -0.1055,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-10T21:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 1.1585,
+   "last_ts": "2026-12-10T21:00:32+00:00",
+   "move_pct": 0.37,
+   "closed": false,
+   "rsi": 37.6,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/RAY-PERP-1796932800.png",
+   "setup": "BOS"
+  },
+  {
+   "id": "SHIB-PERP-1796932800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 0.5x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 3.0391e-06 (2.0R away, swing/volume node)",
+    "Stop 3.3463e-06 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 2.8% over 7d",
+    "OI +1% 24h",
+    "Sector: Meme Token -9.5% 7d (middle, #14 of 20)",
+    "Track record: +5.6R on SHIB in the last 45 days (backtest)"
+   ],
+   "coin": "SHIB",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 3.244e-06,
+   "sl0": 3.346287046411314e-06,
+   "sl": 3.346287046411314e-06,
+   "tps": [
+    3.0435999185544943e-06,
+    2.761449918554494e-06,
+    2.7034499185544947e-06
+   ],
+   "lev": 1,
+   "funding_pct": -0.0018,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-10T21:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 3.242e-06,
+   "last_ts": "2026-12-10T21:00:32+00:00",
+   "move_pct": 0.06,
+   "closed": false,
+   "rsi": 37.7,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/SHIB-PERP-1796932800.png",
+   "setup": "BREAKOUT20"
+  }
+ ],
+ "closed": [
   {
    "id": "POL-SPOT-1796878800",
    "kind": "TA",
@@ -117,25 +257,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-10T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06148,
-   "last_ts": "2026-12-10T20:55:27+00:00",
+   "closed_at": "2026-12-10T21:00:32+00:00",
+   "exit_price": 0.06138405394857373,
+   "result_r": -1.0,
+   "result_pct": -2.32,
+   "last": 0.06146,
+   "last_ts": "2026-12-10T21:00:32+00:00",
    "move_pct": -2.16,
-   "closed": false,
+   "closed": true,
    "rsi": 61.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/POL-SPOT-1796878800.png",
    "setup": "BOS"
-  }
- ],
- "closed": [
+  },
   {
    "id": "CRV-SPOT-1796882400",
    "kind": "TA",
@@ -2682,70 +2820,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "PEOPLE-PERP-1796274000",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke down from a 2-day range at 0.004908 (range 0.004908\u20130.005139) on 4.9x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next support 0.0045265 (2.9R away, 4h swing/swing)",
-    "Stop 0.0049482 (above the breakdown level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 5.6% over 7d",
-    "OI +10% 24h with breakout",
-    "Track record: +4.4R on PEOPLE in the last 45 days (backtest)"
-   ],
-   "coin": "PEOPLE",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.004839,
-   "sl0": 0.0049482316337565715,
-   "sl": 0.004839,
-   "tps": [
-    0.004536557908439143,
-    0.004426057908439142,
-    0.004316826274682571
-   ],
-   "lev": 1,
-   "funding_pct": -0.0031,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-03T06:00:00+00:00",
-   "closed_at": "2026-12-03T14:30:30+00:00",
-   "exit_price": 0.004839,
-   "result_r": 0.692,
-   "result_pct": 1.56,
-   "last": 0.004847,
-   "last_ts": "2026-12-03T14:30:30+00:00",
-   "move_pct": 1.05,
-   "closed": true,
-   "rsi": 29.7,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 468,
+   "trades": 469,
    "wins": 213,
-   "losses": 255,
-   "win_rate": 45.5,
-   "total_r": 39.44,
-   "avg_r": 0.084,
-   "total_pct": 141.2
+   "losses": 256,
+   "win_rate": 45.4,
+   "total_r": 38.44,
+   "avg_r": 0.082,
+   "total_pct": 138.88
   },
   "SPOT": {
-   "trades": 141,
+   "trades": 142,
    "wins": 48,
-   "losses": 93,
-   "win_rate": 34.0,
-   "total_r": -33.03,
-   "avg_r": -0.234,
-   "total_pct": -68.92
+   "losses": 94,
+   "win_rate": 33.8,
+   "total_r": -34.03,
+   "avg_r": -0.24,
+   "total_pct": -71.24
   },
   "PERP": {
    "trades": 303,
@@ -2785,13 +2879,13 @@
     "total_pct": 19.18
    },
    "TA": {
-    "trades": 312,
+    "trades": 313,
     "wins": 133,
-    "losses": 179,
-    "win_rate": 42.6,
-    "total_r": 36.73,
-    "avg_r": 0.118,
-    "total_pct": 135.35
+    "losses": 180,
+    "win_rate": 42.5,
+    "total_r": 35.73,
+    "avg_r": 0.114,
+    "total_pct": 133.03
    }
   },
   "coins": {
@@ -4146,13 +4240,13 @@
     "total_pct": 5.07
    },
    "POL": {
-    "trades": 2,
+    "trades": 3,
     "wins": 2,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 2.5,
-    "avg_r": 1.25,
-    "total_pct": 11.76
+    "losses": 1,
+    "win_rate": 66.7,
+    "total_r": 1.5,
+    "avg_r": 0.5,
+    "total_pct": 9.44
    },
    "PONS": {
     "trades": 4,
@@ -4722,7 +4816,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8602,6 +8696,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f006181fdf473c704b738da77e7a34a755789d382969fb3ae445ed3df4414a80",
- "generated": "2026-12-10T20:55:30+00:00"
+ "digest": "035d48a1b2e050b48c1a2e2e78c95a671d13cb561f8c86c9323c4266017c9fa1",
+ "generated": "2026-12-10T21:01:20+00:00"
 }
