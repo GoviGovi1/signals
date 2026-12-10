@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": 0.0031,
+   "funding_pct": 0.0033,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001174,
-   "last_ts": "2026-12-10T13:55:21+00:00",
-   "move_pct": -0.34,
+   "last": 0.001172,
+   "last_ts": "2026-12-10T14:00:33+00:00",
+   "move_pct": -0.17,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3184,
-   "last_ts": "2026-12-10T13:55:21+00:00",
-   "move_pct": 1.06,
+   "last": 0.3181,
+   "last_ts": "2026-12-10T14:00:33+00:00",
+   "move_pct": 1.15,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06234,
-   "last_ts": "2026-12-10T13:55:21+00:00",
-   "move_pct": -0.8,
+   "last": 0.06228,
+   "last_ts": "2026-12-10T14:00:33+00:00",
+   "move_pct": -0.89,
    "closed": false,
    "rsi": 61.3,
    "trade_on": "Spot",
@@ -172,15 +172,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1318,
-   "last_ts": "2026-12-10T13:55:21+00:00",
-   "move_pct": -2.3,
+   "last": 0.1314,
+   "last_ts": "2026-12-10T14:00:33+00:00",
+   "move_pct": -2.59,
    "closed": false,
    "rsi": 63.2,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/CRV-SPOT-1796882400.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "ESP-PERP-1796907600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour high on 0.9x volume",
+    "Timeframes: 1d up, 4h up, 4h structure mixed",
+    "Next resistance 0.10948 (2.2R away, 4h swing/swing/volume node)",
+    "Stop 0.094182 (2 ATR); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 28.9% over 7d",
+    "OI +3% 24h",
+    "Track record: +1.0R on ESP in the last 45 days (backtest)"
+   ],
+   "coin": "ESP",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.09889,
+   "sl0": 0.09418245678640555,
+   "sl": 0.09418245678640555,
+   "tps": [
+    0.10912421203675819,
+    0.11383175525035265,
+    0.1185392984639471
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-10T14:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.09858,
+   "last_ts": "2026-12-10T14:00:33+00:00",
+   "move_pct": -0.31,
+   "closed": false,
+   "rsi": 60.4,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/ESP-PERP-1796907600.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
@@ -4769,7 +4813,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8685,6 +8729,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a92f0fecb83f09bbaee9a911fe1f279eba3e910926d284c9a8955addaac27e95",
- "generated": "2026-12-10T13:55:24+00:00"
+ "digest": "71961a900c7712d096e0645cc6ea885220ff2c633f05a0896f3d8d12acda19e8",
+ "generated": "2026-12-10T14:01:08+00:00"
 }
