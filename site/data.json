@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": -0.0136,
+   "funding_pct": -0.0152,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001158,
-   "last_ts": "2026-12-10T16:35:21+00:00",
-   "move_pct": 1.03,
+   "last": 0.001159,
+   "last_ts": "2026-12-10T16:40:25+00:00",
+   "move_pct": 0.94,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3151,
-   "last_ts": "2026-12-10T16:35:21+00:00",
-   "move_pct": 2.08,
+   "last": 0.314,
+   "last_ts": "2026-12-10T16:40:25+00:00",
+   "move_pct": 2.42,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.062,
-   "last_ts": "2026-12-10T16:35:21+00:00",
-   "move_pct": -1.34,
+   "last": 0.06201,
+   "last_ts": "2026-12-10T16:40:25+00:00",
+   "move_pct": -1.32,
    "closed": false,
    "rsi": 61.3,
    "trade_on": "Spot",
@@ -172,9 +172,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1307,
-   "last_ts": "2026-12-10T16:35:21+00:00",
-   "move_pct": -3.11,
+   "last": 0.1311,
+   "last_ts": "2026-12-10T16:40:25+00:00",
+   "move_pct": -2.82,
    "closed": false,
    "rsi": 63.2,
    "trade_on": "Spot",
@@ -208,7 +208,7 @@
     0.1185392984639471
    ],
    "lev": 1,
-   "funding_pct": -0.0155,
+   "funding_pct": -0.0169,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T14:00:00+00:00",
@@ -216,16 +216,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09676,
-   "last_ts": "2026-12-10T16:35:21+00:00",
-   "move_pct": -2.15,
+   "last": 0.09655,
+   "last_ts": "2026-12-10T16:40:25+00:00",
+   "move_pct": -2.37,
    "closed": false,
    "rsi": 60.4,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/ESP-PERP-1796907600.png",
    "setup": "BREAKOUT20"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "JTO-SPOT-1796914800",
    "kind": "TA",
@@ -253,25 +255,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-10T16:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.1701,
-   "last_ts": "2026-12-10T16:35:21+00:00",
+   "closed_at": "2026-12-10T16:40:25+00:00",
+   "exit_price": 0.1674267780670485,
+   "result_r": -1.0,
+   "result_pct": -3.0,
+   "last": 0.1675,
+   "last_ts": "2026-12-10T16:40:25+00:00",
    "move_pct": -1.45,
-   "closed": false,
+   "closed": true,
    "rsi": 78.4,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/JTO-SPOT-1796914800.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "FARTCOIN-PERP-1796724000",
    "kind": "TA",
@@ -1988,7 +1988,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
-   "chart": "charts/XCH-SPOT-HOT-20793.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2816,71 +2816,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "SHIB-PERP-1796162400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 1.3x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next support 3.475e-06 (2.3R away, 4h swing/swing)",
-    "Stop 3.7039e-06 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 2.6% over 7d",
-    "OI +5% 24h with breakout",
-    "Sector: Meme Token +6.3% 7d (leading, #2 of 20)",
-    "Track record: +2.0R on SHIB in the last 45 days (backtest)"
-   ],
-   "coin": "SHIB",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 3.634e-06,
-   "sl0": 3.7038869880062033e-06,
-   "sl": 3.634e-06,
-   "tps": [
-    3.480241524100465e-06,
-    3.392241524100465e-06,
-    3.3223545360942616e-06
-   ],
-   "lev": 1,
-   "funding_pct": 0.0057,
-   "status": "tp3",
-   "hits": 3,
-   "opened": "2026-12-01T23:00:00+00:00",
-   "closed_at": "2026-12-03T12:10:23+00:00",
-   "exit_price": 3.3223545360942616e-06,
-   "result_r": 3.644,
-   "result_pct": 7.01,
-   "last": 3.322e-06,
-   "last_ts": "2026-12-03T12:10:23+00:00",
-   "move_pct": 6.55,
-   "closed": true,
-   "rsi": 36.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 465,
+   "trades": 466,
    "wins": 213,
-   "losses": 252,
-   "win_rate": 45.8,
-   "total_r": 42.44,
-   "avg_r": 0.091,
-   "total_pct": 153.47
+   "losses": 253,
+   "win_rate": 45.7,
+   "total_r": 41.44,
+   "avg_r": 0.089,
+   "total_pct": 150.47
   },
   "SPOT": {
-   "trades": 139,
+   "trades": 140,
    "wins": 48,
-   "losses": 91,
-   "win_rate": 34.5,
-   "total_r": -31.03,
-   "avg_r": -0.223,
-   "total_pct": -61.41
+   "losses": 92,
+   "win_rate": 34.3,
+   "total_r": -32.03,
+   "avg_r": -0.229,
+   "total_pct": -64.41
   },
   "PERP": {
    "trades": 302,
@@ -2920,13 +2875,13 @@
     "total_pct": 19.18
    },
    "TA": {
-    "trades": 309,
+    "trades": 310,
     "wins": 133,
-    "losses": 176,
-    "win_rate": 43.0,
-    "total_r": 39.73,
-    "avg_r": 0.129,
-    "total_pct": 147.62
+    "losses": 177,
+    "win_rate": 42.9,
+    "total_r": 38.73,
+    "avg_r": 0.125,
+    "total_pct": 144.62
    }
   },
   "coins": {
@@ -3849,13 +3804,13 @@
     "total_pct": -5.47
    },
    "JTO": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "win_rate": 0.0,
-    "total_r": -1.0,
+    "total_r": -2.0,
     "avg_r": -1.0,
-    "total_pct": -1.47
+    "total_pct": -4.47
    },
    "KAITO": {
     "trades": 1,
@@ -4857,7 +4812,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8754,6 +8709,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9e537fca2b3f0f64a6f66d1a4347384ac1fb4644f60eb9e211c54580db271fc7",
- "generated": "2026-12-10T16:35:25+00:00"
+ "digest": "8c316835b92024ad9f9e30aa7e119f276421474b7cdb8a5ce9f3fc39dcd07ec8",
+ "generated": "2026-12-10T16:40:29+00:00"
 }
