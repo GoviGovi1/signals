@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": -0.0216,
+   "funding_pct": -0.02,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001157,
-   "last_ts": "2026-12-10T17:00:32+00:00",
-   "move_pct": 1.11,
+   "last": 0.001161,
+   "last_ts": "2026-12-10T17:06:32+00:00",
+   "move_pct": 0.77,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3148,
-   "last_ts": "2026-12-10T17:00:32+00:00",
-   "move_pct": 2.18,
+   "last": 0.3157,
+   "last_ts": "2026-12-10T17:06:32+00:00",
+   "move_pct": 1.9,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06198,
-   "last_ts": "2026-12-10T17:00:32+00:00",
-   "move_pct": -1.37,
+   "last": 0.06215,
+   "last_ts": "2026-12-10T17:06:32+00:00",
+   "move_pct": -1.1,
    "closed": false,
    "rsi": 61.3,
    "trade_on": "Spot",
@@ -173,7 +173,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.1306,
-   "last_ts": "2026-12-10T17:00:32+00:00",
+   "last_ts": "2026-12-10T17:06:32+00:00",
    "move_pct": -3.19,
    "closed": false,
    "rsi": 63.2,
@@ -208,7 +208,7 @@
     0.1185392984639471
    ],
    "lev": 1,
-   "funding_pct": -0.0103,
+   "funding_pct": -0.0129,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T14:00:00+00:00",
@@ -216,9 +216,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.09645,
-   "last_ts": "2026-12-10T17:00:32+00:00",
-   "move_pct": -2.47,
+   "last": 0.09612,
+   "last_ts": "2026-12-10T17:06:32+00:00",
+   "move_pct": -2.8,
    "closed": false,
    "rsi": 60.4,
    "trade_on": "Perps 1x",
@@ -8068,44 +8068,44 @@
   "onchain": [
    {
     "chain": "BSC",
-    "symbol": "POWER",
-    "name": "Power",
-    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-    "price": 0.0640843581779544,
-    "liq": 405019,
-    "vol24h": 11622225,
-    "age_d": 371.2,
-    "chg24h": -25.581,
-    "chg7d": 24.3,
-    "mcap": 13425942.4803,
+    "symbol": "SKYAI",
+    "name": "SKYAI",
+    "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+    "price": 0.0478049778179105,
+    "liq": 4963825,
+    "vol24h": 10760336,
+    "age_d": 599.6,
+    "chg24h": 2.234,
+    "chg7d": 61.8,
+    "mcap": 47314364.454751,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 41.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
+    "trend_up": true,
+    "rsi": 57.4,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
    },
    {
     "chain": "Base",
     "symbol": "AERO",
     "name": "Aero",
     "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.31751641134823,
-    "liq": 868886,
-    "vol24h": 9688743,
-    "age_d": 49.5,
-    "chg24h": -6.916,
-    "chg7d": -15.1,
-    "mcap": 253118219.066265,
+    "price": 0.318934106320704,
+    "liq": 859353,
+    "vol24h": 8463733,
+    "age_d": 49.6,
+    "chg24h": -5.588,
+    "chg7d": -14.2,
+    "mcap": 253585413.919463,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 40.1,
+    "rsi": 39.4,
     "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    }
   ],
-  "onchain_checked": 82,
+  "onchain_checked": 81,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8355,28 +8355,6 @@
     ]
    },
    {
-    "id": "exchange-based-tokens",
-    "name": "Exchange Based Tokens",
-    "chg7d": -6.25,
-    "top": [
-     "BNB",
-     "HYPE",
-     "LEO",
-     "WBT",
-     "UNI"
-    ],
-    "tracked": [
-     "BNB",
-     "HYPE",
-     "UNI",
-     "PUMP",
-     "OKB",
-     "AERO",
-     "CRV",
-     "ASTER"
-    ]
-   },
-   {
     "id": "decentralized-perpetuals",
     "name": "Decentralized Perpetuals",
     "chg7d": -6.34,
@@ -8501,6 +8479,28 @@
      "FIL",
      "AR",
      "WAL"
+    ]
+   },
+   {
+    "id": "exchange-based-tokens",
+    "name": "Exchange Based Tokens",
+    "chg7d": -10.1,
+    "top": [
+     "BNB",
+     "HYPE",
+     "LEO",
+     "WBT",
+     "UNI"
+    ],
+    "tracked": [
+     "BNB",
+     "HYPE",
+     "UNI",
+     "PUMP",
+     "OKB",
+     "AERO",
+     "CRV",
+     "ASTER"
     ]
    },
    {
@@ -8669,8 +8669,8 @@
   ],
   "updated": {
    "unlocks": 1796904034,
-   "onchain": 1796918729,
-   "sectors": 1796921423,
+   "onchain": 1796922325,
+   "sectors": 1796922325,
    "listings": 1796921723,
    "fundamentals": 1796904034
   }
@@ -8709,6 +8709,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6f553c7658b2737972530575de0ddce0e94daf19538f67700fa622f4665088df",
- "generated": "2026-12-10T17:00:59+00:00"
+ "digest": "f459388d9f8fd5d3f2dff780aa7c5903abecd8870f2b4651109676db6fb1df8f",
+ "generated": "2026-12-10T17:06:36+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "checked": 82,
+ "checked": 81,
  "errors": [],
  "rejected": [
   {
@@ -50,6 +50,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "STONK"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "PUNCH"
@@ -60,13 +67,6 @@
     "liquidity under $250k"
    ],
    "symbol": "PINO"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "STONK"
   },
   {
    "chain": "Solana",
@@ -83,22 +83,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "FARTCOIN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "CUPSEY"
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "USELESS"
+   "symbol": "FARTCOIN"
   },
   {
    "chain": "Solana",
@@ -106,14 +98,6 @@
     "liquidity under $250k"
    ],
    "symbol": "MIHAO"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "LDR"
   },
   {
    "chain": "Solana",
@@ -142,16 +126,31 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "LDR"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "FUNNY"
+   "symbol": "ANSEM"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ANSEM"
+   "symbol": "CATE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "FUNNY"
   },
   {
    "chain": "Base",
@@ -165,14 +164,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "NVDAC"
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SNDKC"
+   "symbol": "NVDAC"
   },
   {
    "chain": "Base",
@@ -226,9 +225,9 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "ANTC"
+   "symbol": "TIBBIR"
   },
   {
    "chain": "Base",
@@ -240,9 +239,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "TIBBIR"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -252,27 +251,12 @@
    "symbol": "KTA"
   },
   {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "OWB"
-  },
-  {
    "chain": "BSC",
    "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "RATS"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "EVAA"
   },
   {
    "chain": "BSC",
@@ -291,61 +275,75 @@
   {
    "chain": "BSC",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "EVAA"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "hidden owner"
+   ],
+   "symbol": "PIEVERSE"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
     "no DEX candles"
    ],
-   "symbol": "SKYAI"
+   "symbol": "RIVER"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796918729,
+ "updated": 1796922325,
  "watchlist": [
   {
-   "age_d": 371.2,
-   "atr": 0.011281767557140462,
-   "bar_ts": 1796914800000,
+   "age_d": 599.6,
+   "atr": 0.0035607027677167368,
+   "bar_ts": 1796918400000,
    "chain": "BSC",
-   "chg24h": -25.581,
-   "chg7d": 24.3,
-   "close": 0.07099574817462069,
-   "ema20": 0.07963776519310194,
-   "ema50": 0.09217536671272122,
+   "chg24h": 2.234,
+   "chg7d": 61.8,
+   "close": 0.0477874580871843,
+   "ema20": 0.04507573366877451,
+   "ema50": 0.04239808580953946,
    "fails": [],
-   "gecko_id": "power-protocol",
-   "liq": 405019,
-   "mcap": 13425942.4803,
-   "name": "Power",
+   "gecko_id": "skyai",
+   "liq": 4963825,
+   "mcap": 47314364.454751,
+   "name": "SKYAI",
    "net": "bsc",
-   "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "price": 0.0640843581779544,
-   "rsi": 41.6,
+   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "price": 0.0478049778179105,
+   "rsi": 57.4,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "POWER",
-   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-   "trend_up": false,
+   "symbol": "SKYAI",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "vol24h": 11622225
+   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "vol24h": 10760336
   },
   {
-   "age_d": 49.5,
-   "atr": 0.007250084557008524,
-   "bar_ts": 1796914800000,
+   "age_d": 49.6,
+   "atr": 0.007165451023003374,
+   "bar_ts": 1796918400000,
    "chain": "Base",
-   "chg24h": -6.916,
-   "chg7d": -15.1,
-   "close": 0.318958654537644,
-   "ema20": 0.32694619041502226,
-   "ema50": 0.32311615929229953,
+   "chg24h": -5.588,
+   "chg7d": -14.2,
+   "close": 0.318258452111161,
+   "ema20": 0.3261187867893952,
+   "ema50": 0.3229257611847394,
    "fails": [],
    "gecko_id": "aero",
-   "liq": 868886,
-   "mcap": 253118219.066265,
+   "liq": 859353,
+   "mcap": 253585413.919463,
    "name": "Aero",
    "net": "base",
    "pool": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "price": 0.31751641134823,
-   "rsi": 40.1,
+   "price": 0.318934106320704,
+   "rsi": 39.4,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "AERO",
@@ -353,7 +351,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "vol24h": 9688743
+   "vol24h": 8463733
   }
  ]
 }
