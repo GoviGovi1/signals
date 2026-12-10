@@ -1,5 +1,5 @@
 {
- "checked": 83,
+ "checked": 81,
  "errors": [],
  "rejected": [
   {
@@ -23,7 +23,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "RUMORS"
+   "symbol": "LDR"
   },
   {
    "chain": "Solana",
@@ -31,7 +31,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "LDR"
+   "symbol": "RUMORS"
   },
   {
    "chain": "Solana",
@@ -59,14 +59,21 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SI"
+   "symbol": "STONK"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "STONK"
+   "symbol": "SI"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "PUNCH"
   },
   {
    "chain": "Solana",
@@ -78,9 +85,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "PUNCH"
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -95,7 +102,15 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "USELESS"
+   "symbol": "FARTCOIN"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "JOSE"
   },
   {
    "chain": "Solana",
@@ -110,7 +125,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "JOSE"
+   "symbol": "CAT"
   },
   {
    "chain": "Solana",
@@ -122,27 +137,12 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "FARTCOIN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "mint authority on",
     "freeze authority on",
     "closable",
     "balances can be changed"
    ],
    "symbol": "CASH"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "CAT"
   },
   {
    "chain": "Solana",
@@ -185,6 +185,13 @@
     "no DEX candles"
    ],
    "symbol": "NVDAC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "VVV"
   },
   {
    "chain": "Base",
@@ -275,13 +282,6 @@
   {
    "chain": "BSC",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "$BANANA"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -296,55 +296,85 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796868321,
+ "updated": 1796871924,
  "watchlist": [
   {
-   "age_d": 49.0,
-   "atr": 0.5333628540179269,
-   "bar_ts": 1796864400000,
-   "chain": "Base",
-   "chg24h": 8.313,
-   "chg7d": 5.1,
-   "close": 24.4355292543592,
-   "ema20": 23.86013409494348,
-   "ema50": 23.539536940306153,
+   "age_d": 599.0,
+   "atr": 0.0021761606146540736,
+   "bar_ts": 1796868000000,
+   "chain": "BSC",
+   "chg24h": 24.272,
+   "chg7d": 47.7,
+   "close": 0.0468080052307011,
+   "ema20": 0.04382819992394827,
+   "ema50": 0.04033926398999213,
    "fails": [],
-   "gecko_id": "venice-token",
-   "liq": 6576259,
-   "mcap": 1217113095.86352,
-   "name": "Venice Token",
-   "net": "base",
-   "pool": "0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "price": 24.6299896579352,
-   "rsi": 59.4,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "VVV",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "gecko_id": "skyai",
+   "liq": 4934925,
+   "mcap": 46850597.1885051,
+   "name": "SKYAI",
+   "net": "bsc",
+   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "price": 0.0469264255288637,
+   "rsi": 63.4,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "SKYAI",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "vol24h": 5570476
+   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "vol24h": 7863412
   },
   {
-   "age_d": 413.5,
-   "atr": 31.732027581040928,
-   "bar_ts": 1796864400000,
+   "age_d": 751.8,
+   "atr": 0.00013098850500369605,
+   "bar_ts": 1796868000000,
+   "chain": "BSC",
+   "chg24h": 10.463,
+   "chg7d": 3.7,
+   "close": 0.00501231417295004,
+   "ema20": 0.0049702038538798265,
+   "ema50": 0.004735455330417605,
+   "fails": [],
+   "gecko_id": "banana-for-scale-2",
+   "liq": 2627000,
+   "mcap": 49989224.09,
+   "name": "Banana For Scale",
+   "net": "bsc",
+   "pool": "0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
+   "price": 0.00500054701130564,
+   "rsi": 55.4,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "$BANANA",
+   "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
+   "vol24h": 4819253
+  },
+  {
+   "age_d": 413.6,
+   "atr": 31.732302510496,
+   "bar_ts": 1796868000000,
    "chain": "Ethereum",
-   "chg24h": 0.818,
-   "chg7d": 3.3,
-   "close": 3754.1328428276497,
-   "ema20": 3770.482305962593,
-   "ema50": 3759.1021301287,
+   "chg24h": -0.011,
+   "chg7d": 2.6,
+   "close": 3757.6016196310197,
+   "ema20": 3769.255573863916,
+   "ema50": 3759.0407818736144,
    "fails": [],
    "gecko_id": "pax-gold",
-   "liq": 6042441,
-   "mcap": 1656970524.01648,
+   "liq": 6037404,
+   "mcap": 1649877105.47822,
    "name": "Paxos Gold",
    "net": "eth",
    "pool": "0xc756bba710d45647715079ce50aa16aab36ded42",
-   "price": 3754.13284282765,
-   "rsi": 47.0,
+   "price": 3738.06156387827,
+   "rsi": 47.9,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "PAXG",
@@ -352,7 +382,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42",
-   "vol24h": 4755087
+   "vol24h": 4723327
   }
  ]
 }
