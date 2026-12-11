@@ -27,7 +27,7 @@
     0.0009451106217782592
    ],
    "lev": 1,
-   "funding_pct": -0.014,
+   "funding_pct": -0.0138,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-09T01:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00114,
-   "last_ts": "2026-12-10T23:55:21+00:00",
-   "move_pct": 2.56,
+   "last": 0.001141,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 2.48,
    "closed": false,
    "rsi": 27.8,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3122,
-   "last_ts": "2026-12-10T23:55:21+00:00",
-   "move_pct": 2.98,
+   "last": 0.3124,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 2.92,
    "closed": false,
    "rsi": 42.0,
    "trade_on": "Perps 1x",
@@ -123,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 114.8,
-   "last_ts": "2026-12-10T23:55:21+00:00",
-   "move_pct": 1.96,
+   "last": 114.6,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 2.13,
    "closed": false,
    "rsi": 42.2,
    "trade_on": "Perps 1x",
@@ -164,7 +164,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.0866,
+   "funding_pct": -0.0865,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -172,9 +172,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1495,
-   "last_ts": "2026-12-10T23:55:21+00:00",
-   "move_pct": 1.14,
+   "last": 1.1519,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 0.94,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -209,7 +209,7 @@
     2.7034499185544947e-06
    ],
    "lev": 1,
-   "funding_pct": 0.0013,
+   "funding_pct": 0.0009,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -217,15 +217,95 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.222e-06,
-   "last_ts": "2026-12-10T23:55:21+00:00",
-   "move_pct": 0.68,
+   "last": 3.224e-06,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 0.62,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/SHIB-PERP-1796932800.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "SHELL-PERP-HOT-20798",
+   "kind": "HOT",
+   "score": 2494.43,
+   "reasons": [
+    "24h hot mover +56% with volume spike (20x+ the prior 3 days)",
+    "24h volume $25.6M on the OKX perp book, listed 652 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.034289 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "SHELL",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.03878,
+   "sl0": 0.0342892934030782,
+   "sl": 0.0342892934030782,
+   "tps": [
+    0.0432707065969218,
+    0.0477614131938436,
+    0.052252119790765404
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-11T00:00:34+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.03871,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": -0.18,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/SHELL-PERP-HOT-20798.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "UMA-SPOT-HOT-20798",
+   "kind": "HOT",
+   "score": 1082.99,
+   "reasons": [
+    "24h hot mover +29% with volume spike (20x+ the prior 3 days)",
+    "24h volume $1.6M on the OKX spot book, listed 2142 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.22009 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "UMA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.2501,
+   "sl0": 0.220088,
+   "sl": 0.220088,
+   "tps": [
+    0.28011199999999997,
+    0.31012399999999996,
+    0.340136
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-11T00:00:34+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.2501,
+   "last_ts": "2026-12-11T00:00:34+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/UMA-SPOT-HOT-20798.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -4816,7 +4896,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7429,35 +7509,6 @@
   "unlocks": [
    {
     "big": false,
-    "coin": "W",
-    "insider_pct": 100,
-    "pct": 0.73,
-    "tokens": 50411392,
-    "tracked": true,
-    "ts": 1796947200,
-    "usd": 364633,
-    "who": [
-     "Ecosystem & Incubation",
-     "Strategic Network Participants",
-     "Core Contributors"
-    ]
-   },
-   {
-    "big": false,
-    "coin": "RESOLV",
-    "insider_pct": 0,
-    "pct": 0.34,
-    "tokens": 1941766,
-    "tracked": true,
-    "ts": 1796947200,
-    "usd": 19725,
-    "who": [
-     "Ecosystem & Community",
-     "Treasury"
-    ]
-   },
-   {
-    "big": false,
     "coin": "APT",
     "insider_pct": 0,
     "pct": 0.51,
@@ -8679,6 +8730,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "2eb549ecc7e872a858b1f462bc6d9f7e63af389043abbf9b653a1cb23a87a676",
- "generated": "2026-12-10T23:55:25+00:00"
+ "digest": "4c17ef61477f9aab880d34d8992c05e0663a28e32239be46247d0b9a04887517",
+ "generated": "2026-12-11T00:01:11+00:00"
 }
