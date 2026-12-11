@@ -159,16 +159,16 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "SAPIEN"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "DRB"
+   "symbol": "SAPIEN"
   },
   {
    "chain": "Base",
@@ -217,6 +217,13 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "SPCXC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "SNDKC"
   },
   {
@@ -224,7 +231,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SPCXC"
+   "symbol": "MUC"
   },
   {
    "chain": "Base",
@@ -243,32 +250,16 @@
   {
    "chain": "Base",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "GOOGLC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "NOCK"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "MUC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "FLOWER"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "RATS"
   },
   {
    "chain": "BSC",
@@ -282,45 +273,53 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "$BANANA"
+   "symbol": "POWER"
   },
   {
    "chain": "BSC",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "POWER"
+   "symbol": "$BANANA"
   },
   {
    "chain": "BSC",
    "fails": [
+    "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "STRN"
+   "symbol": "RATS"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ARK"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796983524,
+ "updated": 1796987121,
  "watchlist": [
   {
-   "age_d": 309.0,
-   "atr": 0.0007512860756147323,
-   "bar_ts": 1796979600000,
+   "age_d": 309.1,
+   "atr": 0.000789569892170137,
+   "bar_ts": 1796983200000,
    "chain": "Solana",
-   "chg24h": 1055.702,
-   "chg7d": 2361.0,
-   "close": 0.004983428010285621,
-   "ema20": 0.0013304014368757916,
-   "ema50": 0.0007727709341904111,
+   "chg24h": 740.352,
+   "chg7d": 2414.8,
+   "close": 0.005131724454609236,
+   "ema20": 0.001692432200445842,
+   "ema50": 0.0009437100475931516,
    "fails": [],
    "gecko_id": "punch-2",
-   "liq": 478435,
-   "mcap": 5154463.51772366,
+   "liq": 456591,
+   "mcap": 4750723.28607027,
    "name": "\u30d1\u30f3\u30c1",
    "net": "solana",
    "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "price": 0.005124057800839827,
-   "rsi": 88.8,
+   "price": 0.0047372351948888215,
+   "rsi": 89.1,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "PUNCH",
@@ -328,35 +327,35 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "vol24h": 7575143
+   "vol24h": 8478708
   },
   {
-   "age_d": 472.0,
-   "atr": 0.10348278947222193,
-   "bar_ts": 1796979600000,
+   "age_d": 574.9,
+   "atr": 0.001587891259410124,
+   "bar_ts": 1796983200000,
    "chain": "BSC",
-   "chg24h": 0.565,
-   "chg7d": 0.3,
-   "close": 6.3894692898109495,
-   "ema20": 6.335394709781073,
-   "ema50": 6.326708502048513,
+   "chg24h": -20.616,
+   "chg7d": -5.5,
+   "close": 0.0262993297767537,
+   "ema20": 0.031559446740710415,
+   "ema50": 0.03351071947136607,
    "fails": [],
-   "gecko_id": "ark-3",
-   "liq": 58486463,
+   "gecko_id": "alaya-ai",
+   "liq": 1360291,
    "mcap": 0.0,
-   "name": "ARK",
+   "name": "Alaya Governance Token",
    "net": "bsc",
-   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "price": 6.40496638529271,
-   "rsi": 57.4,
+   "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "price": 0.0262256254054764,
+   "rsi": 24.3,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "ARK",
-   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-   "trend_up": true,
+   "symbol": "AGT",
+   "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+   "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "vol24h": 7006941
+   "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "vol24h": 7095337
   }
  ]
 }
