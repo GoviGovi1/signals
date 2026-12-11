@@ -1,5 +1,5 @@
 {
- "checked": 83,
+ "checked": 82,
  "errors": [],
  "rejected": [
   {
@@ -16,7 +16,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "QEPE"
+   "symbol": "BOB"
   },
   {
    "chain": "Solana",
@@ -24,7 +24,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "BOB"
+   "symbol": "QEPE"
   },
   {
    "chain": "Solana",
@@ -39,7 +39,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "PINO"
+   "symbol": "ETCHY"
   },
   {
    "chain": "Solana",
@@ -47,13 +47,6 @@
     "no DEX candles"
    ],
    "symbol": "CLAUDIA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "ETCHY"
   },
   {
    "chain": "Solana",
@@ -69,6 +62,21 @@
     "pool younger than 7 days"
    ],
    "symbol": "POPPY"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "MOONCAT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "PINO"
   },
   {
    "chain": "Solana",
@@ -101,15 +109,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "TRIPLET"
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "24h volume under $250k"
    ],
-   "symbol": "MOONCAT"
+   "symbol": "TRIPLET"
   },
   {
    "chain": "Solana",
@@ -117,21 +124,6 @@
     "24h volume under $250k"
    ],
    "symbol": "SI"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "USELESS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "SHRINCS"
   },
   {
    "chain": "Solana",
@@ -144,9 +136,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "$WIF"
+   "symbol": "SHRINCS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "mint authority on"
+   ],
+   "symbol": "ZEC"
   },
   {
    "chain": "Base",
@@ -160,14 +160,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SAPIEN"
+   "symbol": "VVV"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "VVV"
+   "symbol": "SAPIEN"
   },
   {
    "chain": "Base",
@@ -179,16 +179,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "DRB"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
@@ -223,13 +223,6 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SPCXC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
    "symbol": "GOOGLC"
   },
   {
@@ -237,7 +230,7 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "BNKR"
+   "symbol": "NOCK"
   },
   {
    "chain": "Base",
@@ -249,16 +242,9 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "MUC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "NOCK"
+   "symbol": "BNKR"
   },
   {
    "chain": "BSC",
@@ -295,66 +281,80 @@
     "liquidity under $250k"
    ],
    "symbol": "EVAA"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ARK"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SKYAI"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1796965522,
+ "updated": 1796969128,
  "watchlist": [
   {
-   "age_d": 574.7,
-   "atr": 0.001499097839838169,
-   "bar_ts": 1796961600000,
-   "chain": "BSC",
-   "chg24h": -16.075,
-   "chg7d": 11.1,
-   "close": 0.0309335661736116,
-   "ema20": 0.03363879688435046,
-   "ema50": 0.0346807044090141,
+   "age_d": 50.1,
+   "atr": 2.573783990302132,
+   "bar_ts": 1796965200000,
+   "chain": "Base",
+   "chg24h": -0.949,
+   "chg7d": 0.8,
+   "close": 135.933655172746,
+   "ema20": 137.1129963388096,
+   "ema50": 136.44907849561076,
    "fails": [],
-   "gecko_id": "alaya-ai",
-   "liq": 1473867,
-   "mcap": 0.0,
-   "name": "Alaya Governance Token",
-   "net": "bsc",
-   "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "price": 0.0312663687011152,
-   "rsi": 33.5,
+   "gecko_id": "spacex-coinbase-tokenized-stock",
+   "liq": 1064793,
+   "mcap": 4665946.18328236,
+   "name": "Space Exploration Technologies Corp.",
+   "net": "base",
+   "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "price": 135.70522323012,
+   "rsi": 45.0,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "AGT",
-   "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+   "symbol": "SPCXC",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
-   "vol24h": 8155549
+   "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "vol24h": 10334104
   },
   {
-   "age_d": 471.7,
-   "atr": 0.09842779015837282,
-   "bar_ts": 1796961600000,
-   "chain": "BSC",
-   "chg24h": 0.525,
+   "age_d": 50.1,
+   "atr": 17.105517348904,
+   "bar_ts": 1796965200000,
+   "chain": "Base",
+   "chg24h": -3.066,
    "chg7d": -1.7,
-   "close": 6.30492892402702,
-   "ema20": 6.32009710088103,
-   "ema50": 6.3198865254008725,
+   "close": 700.120218828113,
+   "ema20": 711.6449223267412,
+   "ema50": 709.4561240891763,
    "fails": [],
-   "gecko_id": "ark-3",
-   "liq": 58443533,
-   "mcap": 0.0,
-   "name": "ARK",
-   "net": "bsc",
-   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "price": 6.37607751604539,
-   "rsi": 47.4,
+   "gecko_id": "micron-technology-inc-coinbase-tokenized-stock",
+   "liq": 534152,
+   "mcap": 1142356.29164103,
+   "name": "Micron Technology Inc.",
+   "net": "base",
+   "pool": "0x41e21950362b1014bc629252ecfff8fca5f1646c",
+   "price": 698.925688851415,
+   "rsi": 43.6,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "ARK",
-   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+   "symbol": "MUC",
+   "token": "0xb200000000000000000000fd2f87532b90095211",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "vol24h": 6026650
+   "url": "https://www.geckoterminal.com/base/pools/0x41e21950362b1014bc629252ecfff8fca5f1646c",
+   "vol24h": 6956045
   }
  ]
 }
