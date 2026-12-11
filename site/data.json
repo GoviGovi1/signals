@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 112.1,
-   "last_ts": "2026-12-11T07:00:39+00:00",
-   "move_pct": 4.27,
+   "last": 111.8,
+   "last_ts": "2026-12-11T07:06:24+00:00",
+   "move_pct": 4.53,
    "closed": false,
    "rsi": 42.2,
    "trade_on": "Perps 1x",
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.1022,
+   "funding_pct": -0.1037,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1514,
-   "last_ts": "2026-12-11T07:00:39+00:00",
-   "move_pct": 0.98,
+   "last": 1.1506,
+   "last_ts": "2026-12-11T07:06:24+00:00",
+   "move_pct": 1.05,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -128,9 +128,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.23e-06,
-   "last_ts": "2026-12-11T07:00:39+00:00",
-   "move_pct": 0.43,
+   "last": 3.225e-06,
+   "last_ts": "2026-12-11T07:06:24+00:00",
+   "move_pct": 0.59,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
@@ -169,7 +169,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.2252,
-   "last_ts": "2026-12-11T07:00:39+00:00",
+   "last_ts": "2026-12-11T07:06:24+00:00",
    "move_pct": -9.96,
    "closed": false,
    "rsi": null,
@@ -204,7 +204,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0156,
+   "funding_pct": -0.017,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -212,9 +212,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03897,
-   "last_ts": "2026-12-11T07:00:39+00:00",
-   "move_pct": -0.03,
+   "last": 0.03903,
+   "last_ts": "2026-12-11T07:06:24+00:00",
+   "move_pct": -0.18,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -8032,45 +8032,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "SPCXC",
-    "name": "Space Exploration Technologies Corp.",
-    "token": "0xb2000000000000000000007b9fcbd005511acbd5",
-    "price": 135.70522323012,
-    "liq": 1064793,
-    "vol24h": 10334104,
-    "age_d": 50.1,
-    "chg24h": -0.949,
-    "chg7d": 0.8,
-    "mcap": 4665946.18328236,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "BSC",
+    "symbol": "SKYAI",
+    "name": "SKYAI",
+    "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+    "price": 0.0477807471316235,
+    "liq": 4945167,
+    "vol24h": 7790034,
+    "age_d": 600.1,
+    "chg24h": 20.128,
+    "chg7d": 65.9,
+    "mcap": 47710082.4896219,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 45.0,
-    "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe"
+    "trend_up": true,
+    "rsi": 56.8,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
    },
    {
-    "chain": "Base",
-    "symbol": "MUC",
-    "name": "Micron Technology Inc.",
-    "token": "0xb200000000000000000000fd2f87532b90095211",
-    "price": 698.925688851415,
-    "liq": 534152,
-    "vol24h": 6956045,
-    "age_d": 50.1,
-    "chg24h": -3.066,
-    "chg7d": -1.7,
-    "mcap": 1142356.29164103,
+    "chain": "Arbitrum",
+    "symbol": "USDG",
+    "name": "Global Dollar",
+    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+    "price": 0.998414730571458,
+    "liq": 1031276,
+    "vol24h": 5518895,
+    "age_d": 46.2,
+    "chg24h": -0.106,
+    "chg7d": -0.1,
+    "mcap": 2510602025.58287,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 43.6,
-    "url": "https://www.geckoterminal.com/base/pools/0x41e21950362b1014bc629252ecfff8fca5f1646c"
+    "rsi": 44.2,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
    }
   ],
-  "onchain_checked": 82,
+  "onchain_checked": 83,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8146,6 +8148,28 @@
     ]
    },
    {
+    "id": "depin",
+    "name": "DePIN",
+    "chg7d": -6.04,
+    "top": [
+     "TAO",
+     "RENDER",
+     "BDX",
+     "BTT",
+     "FIL"
+    ],
+    "tracked": [
+     "FIL",
+     "TAO",
+     "GRASS",
+     "RENDER",
+     "AR",
+     "SPACE",
+     "LPT",
+     "IOTA"
+    ]
+   },
+   {
     "id": "lending-borrowing",
     "name": "Lending Borrowing",
     "chg7d": -7.29,
@@ -8185,28 +8209,6 @@
      "GALA",
      "YGG",
      "IMX"
-    ]
-   },
-   {
-    "id": "depin",
-    "name": "DePIN",
-    "chg7d": -8.26,
-    "top": [
-     "TAO",
-     "RENDER",
-     "BDX",
-     "FIL",
-     "BTT"
-    ],
-    "tracked": [
-     "FIL",
-     "TAO",
-     "GRASS",
-     "RENDER",
-     "AR",
-     "SPACE",
-     "LPT",
-     "IOTA"
     ]
    },
    {
@@ -8634,8 +8636,8 @@
   ],
   "updated": {
    "unlocks": 1796969723,
-   "onchain": 1796969128,
-   "sectors": 1796971826,
+   "onchain": 1796972722,
+   "sectors": 1796972722,
    "listings": 1796971225,
    "fundamentals": 1796969724
   }
@@ -8674,6 +8676,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a134d35e90204d3854b8df1aff62f0c3c10c86cc745487f249f8e7bdca501178",
- "generated": "2026-12-11T07:01:22+00:00"
+ "digest": "ba276fbf1b4a152817918556f0a112fc13625b8736a07a47eff5ae3408895a15",
+ "generated": "2026-12-11T07:06:27+00:00"
 }
