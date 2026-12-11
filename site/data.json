@@ -35,7 +35,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 113.5,
-   "last_ts": "2026-12-11T09:10:25+00:00",
+   "last_ts": "2026-12-11T09:15:28+00:00",
    "move_pct": 3.07,
    "closed": false,
    "rsi": 42.2,
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.0855,
+   "funding_pct": -0.0857,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1407,
-   "last_ts": "2026-12-11T09:10:25+00:00",
-   "move_pct": 1.9,
+   "last": 1.1432,
+   "last_ts": "2026-12-11T09:15:28+00:00",
+   "move_pct": 1.69,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -128,55 +128,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.214e-06,
-   "last_ts": "2026-12-11T09:10:25+00:00",
-   "move_pct": 0.92,
+   "last": 3.218e-06,
+   "last_ts": "2026-12-11T09:15:28+00:00",
+   "move_pct": 0.8,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/SHIB-PERP-1796932800.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "UMA-SPOT-HOT-20798",
-   "kind": "HOT",
-   "score": 1082.99,
-   "reasons": [
-    "24h hot mover +29% with volume spike (20x+ the prior 3 days)",
-    "24h volume $1.6M on the OKX spot book, listed 2142 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.22009 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "UMA",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.2501,
-   "sl0": 0.220088,
-   "sl": 0.220088,
-   "tps": [
-    0.28011199999999997,
-    0.31012399999999996,
-    0.340136
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-11T00:00:34+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.2206,
-   "last_ts": "2026-12-11T09:10:25+00:00",
-   "move_pct": -11.8,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/UMA-SPOT-HOT-20798.png",
-   "setup": "HOT24"
   },
   {
    "id": "ZAMA-PERP-1796968800",
@@ -204,7 +164,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0122,
+   "funding_pct": -0.0118,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -212,9 +172,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0383,
-   "last_ts": "2026-12-11T09:10:25+00:00",
-   "move_pct": 1.69,
+   "last": 0.03828,
+   "last_ts": "2026-12-11T09:15:28+00:00",
+   "move_pct": 1.75,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -224,6 +184,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "UMA-SPOT-HOT-20798",
+   "kind": "HOT",
+   "score": 1082.99,
+   "reasons": [
+    "24h hot mover +29% with volume spike (20x+ the prior 3 days)",
+    "24h volume $1.6M on the OKX spot book, listed 2142 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.22009 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "UMA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.2501,
+   "sl0": 0.220088,
+   "sl": 0.220088,
+   "tps": [
+    0.28011199999999997,
+    0.31012399999999996,
+    0.340136
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-11T00:00:34+00:00",
+   "closed_at": "2026-12-11T09:15:28+00:00",
+   "exit_price": 0.220088,
+   "result_r": -1.0,
+   "result_pct": -12.0,
+   "last": 0.2197,
+   "last_ts": "2026-12-11T09:15:28+00:00",
+   "move_pct": -11.8,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/UMA-SPOT-HOT-20798.png",
+   "setup": "HOT24"
+  },
   {
    "id": "SHELL-PERP-HOT-20798",
    "kind": "HOT",
@@ -1953,7 +1953,7 @@
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/AZTEC-PERP-HOT-20794.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2764,72 +2764,26 @@
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "POL-PERP-1796338800",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Retest of the 0.06891 breakoutdown level held (5h after the break)",
-    "News (neutral, Decrypt, 10h ago): Polygon Brings Its Cross-Border Payments Stack to Coinbase\u2019s Base https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "No support below in the last 50 days",
-    "Stop 0.069689 (above the breakdown level); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Stronger than BTC by 0.9% over 7d",
-    "OI +11% 24h with breakout",
-    "Sector: Zero Knowledge ZK -4.6% 7d (middle, #8 of 20)",
-    "Track record: +2.8R on POL in the last 45 days (backtest)"
-   ],
-   "coin": "POL",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.06823,
-   "sl0": 0.06968924124603272,
-   "sl": 0.06823,
-   "tps": [
-    0.06677075875396728,
-    0.06531151750793456,
-    0.06385227626190183
-   ],
-   "lev": 1,
-   "funding_pct": -0.0067,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-04T00:00:00+00:00",
-   "closed_at": "2026-12-04T12:25:23+00:00",
-   "exit_price": 0.06823,
-   "result_r": 0.25,
-   "result_pct": 0.53,
-   "last": 0.06809,
-   "last_ts": "2026-12-04T12:25:23+00:00",
-   "move_pct": 0.48,
-   "closed": true,
-   "rsi": 30.9,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "RETEST"
   }
  ],
  "stats": {
   "all": {
-   "trades": 473,
+   "trades": 474,
    "wins": 216,
-   "losses": 257,
-   "win_rate": 45.7,
-   "total_r": 40.48,
-   "avg_r": 0.086,
-   "total_pct": 135.59
+   "losses": 258,
+   "win_rate": 45.6,
+   "total_r": 39.48,
+   "avg_r": 0.083,
+   "total_pct": 123.59
   },
   "SPOT": {
-   "trades": 143,
+   "trades": 144,
    "wins": 49,
-   "losses": 94,
-   "win_rate": 34.3,
-   "total_r": -33.78,
-   "avg_r": -0.236,
-   "total_pct": -69.45
+   "losses": 95,
+   "win_rate": 34.0,
+   "total_r": -34.78,
+   "avg_r": -0.242,
+   "total_pct": -81.45
   },
   "PERP": {
    "trades": 306,
@@ -2851,13 +2805,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 134,
+    "trades": 135,
     "wins": 69,
-    "losses": 65,
-    "win_rate": 51.5,
-    "total_r": 4.19,
-    "avg_r": 0.031,
-    "total_pct": -23.12
+    "losses": 66,
+    "win_rate": 51.1,
+    "total_r": 3.19,
+    "avg_r": 0.024,
+    "total_pct": -35.12
    },
    "ONCHAIN": {
     "trades": 24,
@@ -4571,6 +4525,15 @@
     "avg_r": -0.125,
     "total_pct": 4.79
    },
+   "UMA": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -12.0
+   },
    "UNI": {
     "trades": 3,
     "wins": 1,
@@ -4815,7 +4778,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8674,6 +8637,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "0ca2f745cdb7ab996b63e9412318a65e91467aa93474d88b01a630cf35279bbf",
- "generated": "2026-12-11T09:10:29+00:00"
+ "digest": "b1de4f04b06cc480c4f9077f28f71d5c0122e4e45220c7e562f19c41518b5995",
+ "generated": "2026-12-11T09:15:32+00:00"
 }
