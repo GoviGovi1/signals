@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 116.7,
-   "last_ts": "2026-12-11T11:55:21+00:00",
-   "move_pct": 0.34,
+   "last": 116.5,
+   "last_ts": "2026-12-11T12:00:34+00:00",
+   "move_pct": 0.51,
    "closed": false,
    "rsi": 42.2,
    "trade_on": "Perps 1x",
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.07,
+   "funding_pct": -0.0699,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1496,
-   "last_ts": "2026-12-11T11:55:21+00:00",
-   "move_pct": 1.14,
+   "last": 1.15,
+   "last_ts": "2026-12-11T12:00:34+00:00",
+   "move_pct": 1.1,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -128,9 +128,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.229e-06,
-   "last_ts": "2026-12-11T11:55:21+00:00",
-   "move_pct": 0.46,
+   "last": 3.232e-06,
+   "last_ts": "2026-12-11T12:00:34+00:00",
+   "move_pct": 0.37,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
@@ -164,7 +164,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0069,
+   "funding_pct": -0.0073,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -172,15 +172,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.038,
-   "last_ts": "2026-12-11T11:55:21+00:00",
-   "move_pct": 2.46,
+   "last": 0.03798,
+   "last_ts": "2026-12-11T12:00:34+00:00",
+   "move_pct": 2.52,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ZAMA-PERP-1796968800.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "AEVO-SPOT-1796986800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 4-day range at 0.01518 (range 0.01405\u20130.01518) on 2.4x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 0.015804 (2.5R away, 4h swing/swing)",
+    "Stop 0.015054 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 10.3% over 7d",
+    "OI +3% 24h",
+    "Sector: Layer 2 -7.5% 7d (middle, #10 of 20)",
+    "Track record: +2.2R on AEVO in the last 45 days (backtest)"
+   ],
+   "coin": "AEVO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.0153,
+   "sl0": 0.015083459873798312,
+   "sl": 0.015083459873798312,
+   "tps": [
+    0.01580380679812413,
+    0.016240314870217754,
+    0.01645685499641944
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-11T12:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.0153,
+   "last_ts": "2026-12-11T12:00:34+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": 74.6,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/AEVO-SPOT-1796986800.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4778,7 +4823,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8599,7 +8644,7 @@
    "unlocks": 1796969723,
    "onchain": 1796987121,
    "sectors": 1796989829,
-   "listings": 1796986833,
+   "listings": 1796990434,
    "fundamentals": 1796969724
   }
  },
@@ -8637,6 +8682,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6c0a8e52b6bc6653d5a4c20f32b2b7dbe3cdb4d90d158c325b6a7b5212bbff32",
- "generated": "2026-12-11T11:55:26+00:00"
+ "digest": "f72591f1a218f70f1307a42f170c2b22ea78e83a2be7b1254e6e1ed67ccd67df",
+ "generated": "2026-12-11T12:01:11+00:00"
 }
