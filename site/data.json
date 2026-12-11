@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 114.3,
-   "last_ts": "2026-12-11T10:00:30+00:00",
-   "move_pct": 2.39,
+   "last": 114.8,
+   "last_ts": "2026-12-11T10:06:26+00:00",
+   "move_pct": 1.96,
    "closed": false,
    "rsi": 42.2,
    "trade_on": "Perps 1x",
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.0731,
+   "funding_pct": -0.0723,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1502,
-   "last_ts": "2026-12-11T10:00:30+00:00",
-   "move_pct": 1.08,
+   "last": 1.1516,
+   "last_ts": "2026-12-11T10:06:26+00:00",
+   "move_pct": 0.96,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -129,7 +129,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 3.23e-06,
-   "last_ts": "2026-12-11T10:00:30+00:00",
+   "last_ts": "2026-12-11T10:06:26+00:00",
    "move_pct": 0.43,
    "closed": false,
    "rsi": 37.7,
@@ -164,7 +164,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0089,
+   "funding_pct": -0.0081,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -172,9 +172,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03835,
-   "last_ts": "2026-12-11T10:00:30+00:00",
-   "move_pct": 1.57,
+   "last": 0.03837,
+   "last_ts": "2026-12-11T10:06:26+00:00",
+   "move_pct": 1.51,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -7995,45 +7995,45 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "TAG",
-    "name": "Tagger",
-    "token": "0x208bf3e7da9639f1eaefa2de78c23396b0682025",
-    "price": 0.000708317603961923,
-    "liq": 1385172,
-    "vol24h": 6654694,
-    "age_d": 714.5,
-    "chg24h": 21.52,
-    "chg7d": 22.9,
-    "mcap": 77548281.4845095,
+    "chain": "Solana",
+    "symbol": "PUNCH",
+    "name": "\u30d1\u30f3\u30c1",
+    "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "price": 0.005124057800839827,
+    "liq": 478435,
+    "vol24h": 7575143,
+    "age_d": 309.0,
+    "chg24h": 1055.702,
+    "chg7d": 2361.0,
+    "mcap": 5154463.51772366,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 65.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xf0750c373ebbb3baeef7e03d8300caad1983d67c"
+    "rsi": 88.8,
+    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
    },
    {
     "chain": "BSC",
-    "symbol": "AGT",
-    "name": "Alaya Governance Token",
-    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0296435949307976,
-    "liq": 1432100,
-    "vol24h": 8034334,
-    "age_d": 574.8,
-    "chg24h": -17.65,
-    "chg7d": 4.1,
+    "symbol": "ARK",
+    "name": "ARK",
+    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+    "price": 6.40496638529271,
+    "liq": 58486463,
+    "vol24h": 7006941,
+    "age_d": 472.0,
+    "chg24h": 0.565,
+    "chg7d": 0.3,
     "mcap": 0.0,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 34.7,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+    "trend_up": true,
+    "rsi": 57.4,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
    }
   ],
-  "onchain_checked": 84,
+  "onchain_checked": 83,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8151,6 +8151,28 @@
     ]
    },
    {
+    "id": "decentralized-finance-defi",
+    "name": "Decentralized Finance DeFi",
+    "chg7d": -6.73,
+    "top": [
+     "HYPE",
+     "STETH",
+     "WSTETH",
+     "LINK",
+     "DAI"
+    ],
+    "tracked": [
+     "LINK",
+     "HYPE",
+     "BTW",
+     "ENA",
+     "UNI",
+     "AAVE",
+     "PUMP",
+     "LIT"
+    ]
+   },
+   {
     "id": "storage",
     "name": "Storage",
     "chg7d": -7.05,
@@ -8209,28 +8231,6 @@
      "GALA",
      "YGG",
      "IMX"
-    ]
-   },
-   {
-    "id": "decentralized-finance-defi",
-    "name": "Decentralized Finance DeFi",
-    "chg7d": -8.41,
-    "top": [
-     "HYPE",
-     "STETH",
-     "WSTETH",
-     "LINK",
-     "DAI"
-    ],
-    "tracked": [
-     "LINK",
-     "HYPE",
-     "BTW",
-     "ENA",
-     "UNI",
-     "AAVE",
-     "PUMP",
-     "LIT"
     ]
    },
    {
@@ -8597,8 +8597,8 @@
   ],
   "updated": {
    "unlocks": 1796969723,
-   "onchain": 1796979923,
-   "sectors": 1796982628,
+   "onchain": 1796983524,
+   "sectors": 1796983524,
    "listings": 1796982925,
    "fundamentals": 1796969724
   }
@@ -8637,6 +8637,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3c9dd248cac4ad8789e7c24be75f09aef4e9cd4154e30efcc17e0ee6977d1b42",
- "generated": "2026-12-11T10:01:04+00:00"
+ "digest": "012d11e5a662aeded03c2c5792773e288feceeed17140367e1c2e20a0fe86c7e",
+ "generated": "2026-12-11T10:06:30+00:00"
 }
