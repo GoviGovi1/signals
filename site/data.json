@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 115.9,
-   "last_ts": "2026-12-11T12:35:18+00:00",
-   "move_pct": 1.02,
+   "last": 116.1,
+   "last_ts": "2026-12-11T12:40:24+00:00",
+   "move_pct": 0.85,
    "closed": false,
    "rsi": 42.2,
    "trade_on": "Perps 1x",
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.0652,
+   "funding_pct": -0.0631,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1454,
-   "last_ts": "2026-12-11T12:35:18+00:00",
-   "move_pct": 1.5,
+   "last": 1.1476,
+   "last_ts": "2026-12-11T12:40:24+00:00",
+   "move_pct": 1.31,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -128,9 +128,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.224e-06,
-   "last_ts": "2026-12-11T12:35:18+00:00",
-   "move_pct": 0.62,
+   "last": 3.228e-06,
+   "last_ts": "2026-12-11T12:40:24+00:00",
+   "move_pct": 0.49,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
@@ -164,7 +164,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0091,
+   "funding_pct": -0.0096,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -172,16 +172,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03819,
-   "last_ts": "2026-12-11T12:35:18+00:00",
-   "move_pct": 1.98,
+   "last": 0.03815,
+   "last_ts": "2026-12-11T12:40:24+00:00",
+   "move_pct": 2.08,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ZAMA-PERP-1796968800.png",
    "setup": "BREAKOUT20"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "AEVO-SPOT-1796986800",
    "kind": "TA",
@@ -210,25 +212,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-11T12:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.01509,
-   "last_ts": "2026-12-11T12:35:18+00:00",
+   "closed_at": "2026-12-11T12:40:24+00:00",
+   "exit_price": 0.015083459873798312,
+   "result_r": -1.0,
+   "result_pct": -1.42,
+   "last": 0.01508,
+   "last_ts": "2026-12-11T12:40:24+00:00",
    "move_pct": -1.37,
-   "closed": false,
+   "closed": true,
    "rsi": 74.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/AEVO-SPOT-1796986800.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "UMA-SPOT-HOT-20798",
    "kind": "HOT",
@@ -1958,7 +1958,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ZETA-SPOT-HOT-20795.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2769,66 +2769,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "ALGO-SPOT-HOT-20791",
-   "kind": "HOT",
-   "score": 873.18,
-   "reasons": [
-    "24h hot mover +20% with volume spike (20x+ the prior 3 days)",
-    "24h volume $17.1M on the OKX spot book, listed 2135 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.08733 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ALGO",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.09599,
-   "sl0": 0.08733047935979345,
-   "sl": 0.09599,
-   "tps": [
-    0.10464952064020656,
-    0.11330904128041314,
-    0.1219685619206197
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-04T00:40:26+00:00",
-   "closed_at": "2026-12-04T16:35:28+00:00",
-   "exit_price": 0.09599,
-   "result_r": 0.25,
-   "result_pct": 2.26,
-   "last": 0.09616,
-   "last_ts": "2026-12-04T16:35:28+00:00",
-   "move_pct": 0.64,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 474,
+   "trades": 475,
    "wins": 216,
-   "losses": 258,
-   "win_rate": 45.6,
-   "total_r": 39.48,
-   "avg_r": 0.083,
-   "total_pct": 123.59
+   "losses": 259,
+   "win_rate": 45.5,
+   "total_r": 38.48,
+   "avg_r": 0.081,
+   "total_pct": 122.17
   },
   "SPOT": {
-   "trades": 144,
+   "trades": 145,
    "wins": 49,
-   "losses": 95,
-   "win_rate": 34.0,
-   "total_r": -34.78,
-   "avg_r": -0.242,
-   "total_pct": -81.45
+   "losses": 96,
+   "win_rate": 33.8,
+   "total_r": -35.78,
+   "avg_r": -0.247,
+   "total_pct": -82.87
   },
   "PERP": {
    "trades": 306,
@@ -2868,13 +2828,13 @@
     "total_pct": 19.18
    },
    "TA": {
-    "trades": 315,
+    "trades": 316,
     "wins": 135,
-    "losses": 180,
-    "win_rate": 42.9,
-    "total_r": 38.53,
-    "avg_r": 0.122,
-    "total_pct": 139.53
+    "losses": 181,
+    "win_rate": 42.7,
+    "total_r": 37.53,
+    "avg_r": 0.119,
+    "total_pct": 138.11
    }
   },
   "coins": {
@@ -2967,6 +2927,15 @@
     "total_r": 1.07,
     "avg_r": 0.214,
     "total_pct": 2.36
+   },
+   "AEVO": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -1.42
    },
    "AGLD": {
     "trades": 2,
@@ -4823,7 +4792,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8682,6 +8651,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "8e5fa6f97ae01c2b1cb4be31fc0c9295137f9e9ed21f5cb958874cdac4a24536",
- "generated": "2026-12-11T12:35:23+00:00"
+ "digest": "18e7807a735677d707b8d451ca6ba626da68f7196764093b8114ed7b378679df",
+ "generated": "2026-12-11T12:40:28+00:00"
 }
