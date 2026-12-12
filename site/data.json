@@ -35,7 +35,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 114.0,
-   "last_ts": "2026-12-12T04:20:26+00:00",
+   "last_ts": "2026-12-12T04:25:22+00:00",
    "move_pct": 2.65,
    "closed": false,
    "rsi": 42.2,
@@ -75,7 +75,7 @@
     0.9453283783148032
    ],
    "lev": 1,
-   "funding_pct": -0.0198,
+   "funding_pct": -0.0205,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -83,9 +83,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.1461,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": 1.44,
+   "last": 1.1452,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": 1.51,
    "closed": false,
    "rsi": 37.6,
    "trade_on": "Perps 1x",
@@ -120,7 +120,7 @@
     2.7034499185544947e-06
    ],
    "lev": 1,
-   "funding_pct": 0.0028,
+   "funding_pct": 0.0035,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-10T21:00:00+00:00",
@@ -129,7 +129,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 3.236e-06,
-   "last_ts": "2026-12-12T04:20:26+00:00",
+   "last_ts": "2026-12-12T04:25:22+00:00",
    "move_pct": 0.25,
    "closed": false,
    "rsi": 37.7,
@@ -164,7 +164,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0094,
+   "funding_pct": -0.01,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -172,9 +172,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03846,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": 1.28,
+   "last": 0.03834,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": 1.59,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -204,7 +204,7 @@
     0.20444879999999999
    ],
    "lev": 1,
-   "funding_pct": -0.0258,
+   "funding_pct": -0.0268,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T00:00:32+00:00",
@@ -212,9 +212,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15207,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": 1.16,
+   "last": 0.15244,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": 1.4,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -252,9 +252,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07309,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": -4.37,
+   "last": 0.07212,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": -5.64,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -288,7 +288,7 @@
     0.0018759749916806828
    ],
    "lev": 1,
-   "funding_pct": 0.028,
+   "funding_pct": 0.0256,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T01:00:00+00:00",
@@ -296,9 +296,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00204,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": 1.59,
+   "last": 0.002057,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": 0.77,
    "closed": false,
    "rsi": 25.8,
    "trade_on": "Perps 1x",
@@ -340,9 +340,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.132,
-   "last_ts": "2026-12-12T04:20:26+00:00",
-   "move_pct": -0.75,
+   "last": 0.1316,
+   "last_ts": "2026-12-12T04:25:22+00:00",
+   "move_pct": -1.05,
    "closed": false,
    "rsi": 71.8,
    "trade_on": "Spot",
@@ -8199,6 +8199,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": 8.56,
+    "top": [
+     "TRUMP",
+     "PENGU",
+     "BONK",
+     "WIF",
+     "USELESS"
+    ],
+    "tracked": [
+     "TRUMP",
+     "ACT",
+     "PENGU",
+     "USELESS",
+     "WIF",
+     "PNUT",
+     "FARTCOIN",
+     "BOME"
+    ]
+   },
+   {
     "id": "depin",
     "name": "DePIN",
     "chg7d": 8.26,
@@ -8549,28 +8571,6 @@
     ]
    },
    {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": -0.91,
-    "top": [
-     "TRUMP",
-     "PENGU",
-     "BONK",
-     "WIF",
-     "USELESS"
-    ],
-    "tracked": [
-     "TRUMP",
-     "ACT",
-     "PENGU",
-     "USELESS",
-     "WIF",
-     "PNUT",
-     "FARTCOIN",
-     "BOME"
-    ]
-   },
-   {
     "id": "bitcoin-ecosystem",
     "name": "Bitcoin Ecosystem",
     "chg7d": -1.24,
@@ -8761,7 +8761,7 @@
   "updated": {
    "unlocks": 1797035121,
    "onchain": 1797048624,
-   "sectors": 1797048624,
+   "sectors": 1797049522,
    "listings": 1797046824,
    "fundamentals": 1797035122
   }
@@ -8800,6 +8800,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "98d05a353c5fe3bfeaf24673ff78f31a41c3daa15bacb12f2d6a1d785628da29",
- "generated": "2026-12-12T04:20:31+00:00"
+ "digest": "c4952f73873876afef53330471d344f2e14db77cc0b62936d65a01c39efe2e58",
+ "generated": "2026-12-12T04:25:26+00:00"
 }
