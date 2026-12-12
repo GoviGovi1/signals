@@ -83,6 +83,14 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "ALIENS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "PONKE"
@@ -91,9 +99,9 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "24h volume under $250k"
+    "pool younger than 7 days"
    ],
-   "symbol": "ALIENS"
+   "symbol": "TA"
   },
   {
    "chain": "Solana",
@@ -127,13 +135,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "ETCHY"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -142,10 +143,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "liquidity under $250k"
    ],
-   "symbol": "FIONA"
+   "symbol": "ETCHY"
   },
   {
    "chain": "Base",
@@ -171,13 +171,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "VVV"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "AERO"
@@ -199,6 +192,20 @@
   {
    "chain": "Base",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "VVV"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "PROS"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "NOCK"
@@ -208,14 +215,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "AERO"
+   "symbol": "METAC"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "METAC"
+   "symbol": "GOOGLC"
   },
   {
    "chain": "Base",
@@ -230,13 +237,6 @@
     "no DEX candles"
    ],
    "symbol": "SNDKC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "REI"
   },
   {
    "chain": "Base",
@@ -258,6 +258,13 @@
     "24h volume under $250k"
    ],
    "symbol": "TIBBIR"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "REI"
   },
   {
    "chain": "BSC",
@@ -286,73 +293,66 @@
     "no DEX candles"
    ],
    "symbol": "$BANANA"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "AKE"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797045022,
+ "updated": 1797048624,
  "watchlist": [
   {
-   "age_d": 9.4,
-   "atr": 0.03891720504707179,
-   "bar_ts": 1797040800000,
-   "chain": "Base",
-   "chg24h": 19.325,
-   "chg7d": 36.0,
-   "close": 0.7280949475625009,
-   "ema20": 0.7292870830699021,
-   "ema50": 0.6902105227465422,
+   "age_d": 445.9,
+   "atr": 0.06319582384959861,
+   "bar_ts": 1797044400000,
+   "chain": "BSC",
+   "chg24h": 48.439,
+   "chg7d": 95.6,
+   "close": 0.9505234256685899,
+   "ema20": 0.8923108137025914,
+   "ema50": 0.7954834677696657,
    "fails": [],
-   "gecko_id": "wrapped-pros",
-   "liq": 911339,
-   "mcap": 2755238.45386596,
-   "name": "Wrapped PROS",
-   "net": "base",
-   "pool": "0x0a35305d4fe87fccbcc087df5c324347dc47607a",
-   "price": 0.731924789407729,
-   "rsi": 52.1,
+   "gecko_id": "river",
+   "liq": 604899,
+   "mcap": 39624086.5431182,
+   "name": "River",
+   "net": "bsc",
+   "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "price": 0.959872888886145,
+   "rsi": 62.4,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "PROS",
-   "token": "0x8b7dde054be9d180c1be7fae0874697374a49832",
+   "symbol": "RIVER",
+   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x0a35305d4fe87fccbcc087df5c324347dc47607a",
-   "vol24h": 6377701
+   "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "vol24h": 9594650
   },
   {
    "age_d": 51.0,
-   "atr": 4.130493289010917,
-   "bar_ts": 1797040800000,
+   "atr": 0.006925198713887969,
+   "bar_ts": 1797044400000,
    "chain": "Base",
-   "chg24h": 0.313,
-   "chg7d": -4.7,
-   "close": 269.186032019389,
-   "ema20": 269.2467550411331,
-   "ema50": 272.216957465317,
+   "chg24h": 1.98,
+   "chg7d": 9.3,
+   "close": 0.3341430302115109,
+   "ema20": 0.33089236497194663,
+   "ema50": 0.327662167693658,
    "fails": [],
-   "gecko_id": "alphabet-coinbase-tokenized-stock",
-   "liq": 1801235,
-   "mcap": 11409987.9816717,
-   "name": "Alphabet Inc.",
+   "gecko_id": "aero",
+   "liq": 710104,
+   "mcap": 268228617.589244,
+   "name": "Aero",
    "net": "base",
-   "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
-   "price": 269.33615307773,
-   "rsi": 48.7,
+   "pool": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+   "price": 0.336388504583919,
+   "rsi": 54.9,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "GOOGLC",
-   "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
-   "trend_up": false,
+   "symbol": "AERO",
+   "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
-   "vol24h": 9115966
+   "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+   "vol24h": 6948745
   }
  ]
 }
