@@ -1,5 +1,5 @@
 {
- "checked": 83,
+ "checked": 81,
  "errors": [],
  "rejected": [
   {
@@ -46,7 +46,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "\u30d1\u30f3\u30c1"
+   "symbol": "CALYPSO"
   },
   {
    "chain": "Solana",
@@ -54,7 +54,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "CALYPSO"
+   "symbol": "\u30d1\u30f3\u30c1"
   },
   {
    "chain": "Solana",
@@ -98,6 +98,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "ETCHY"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "CLAUDIA"
@@ -108,14 +115,6 @@
     "no DEX candles"
    ],
    "symbol": "CATE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "POPPY"
   },
   {
    "chain": "Solana",
@@ -171,13 +170,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SPCXC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "AERO"
@@ -188,6 +180,13 @@
     "no DEX candles"
    ],
    "symbol": "VVV"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SPCXC"
   },
   {
    "chain": "Base",
@@ -208,7 +207,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "PROS"
+   "symbol": "GOOGLC"
   },
   {
    "chain": "Base",
@@ -234,6 +233,13 @@
   {
    "chain": "Base",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "ETHR"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "SNDKC"
@@ -244,13 +250,6 @@
     "no DEX candles"
    ],
    "symbol": "REI"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "ETHR"
   },
   {
    "chain": "Base",
@@ -296,63 +295,63 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797034223,
+ "updated": 1797037822,
  "watchlist": [
   {
-   "age_d": 600.9,
-   "atr": 0.0027487310340186285,
-   "bar_ts": 1797030000000,
+   "age_d": 472.6,
+   "atr": 0.10082801389411558,
+   "bar_ts": 1797033600000,
    "chain": "BSC",
-   "chg24h": 30.941,
-   "chg7d": 177.2,
-   "close": 0.0615832424400002,
-   "ema20": 0.0553533742295752,
-   "ema50": 0.050198761386074923,
+   "chg24h": 0.708,
+   "chg7d": 0.4,
+   "close": 6.379679476182099,
+   "ema20": 6.363541226731566,
+   "ema50": 6.348519683979088,
    "fails": [],
-   "gecko_id": "skyai",
-   "liq": 5676766,
-   "mcap": 61857111.357142,
-   "name": "SKYAI",
+   "gecko_id": "ark-3",
+   "liq": 58334066,
+   "mcap": 0.0,
+   "name": "ARK",
    "net": "bsc",
-   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "price": 0.0619572279473736,
-   "rsi": 74.5,
+   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "price": 6.36503481708644,
+   "rsi": 53.1,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "SKYAI",
-   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "symbol": "ARK",
+   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
-   "vol24h": 7220934
+   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "vol24h": 8421203
   },
   {
-   "age_d": 50.9,
-   "atr": 4.251573722370612,
-   "bar_ts": 1797030000000,
+   "age_d": 9.3,
+   "atr": 0.03956541506574713,
+   "bar_ts": 1797033600000,
    "chain": "Base",
-   "chg24h": -0.454,
-   "chg7d": -3.9,
-   "close": 271.432793422824,
-   "ema20": 268.98845827994603,
-   "ema50": 272.5018559927334,
+   "chg24h": 18.366,
+   "chg7d": 38.2,
+   "close": 0.735680446864643,
+   "ema20": 0.7303576579441464,
+   "ema50": 0.6873662657417582,
    "fails": [],
-   "gecko_id": "alphabet-coinbase-tokenized-stock",
-   "liq": 1766567,
-   "mcap": 11409071.9943251,
-   "name": "Alphabet Inc.",
+   "gecko_id": "wrapped-pros",
+   "liq": 918576,
+   "mcap": 2787689.62068909,
+   "name": "Wrapped PROS",
    "net": "base",
-   "pool": "0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
-   "price": 269.257349391942,
-   "rsi": 54.3,
+   "pool": "0x0a35305d4fe87fccbcc087df5c324347dc47607a",
+   "price": 0.739905719361766,
+   "rsi": 53.8,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "GOOGLC",
-   "token": "0xb2000000000000000000002d0ba3164cc74f58b7",
-   "trend_up": false,
+   "symbol": "PROS",
+   "token": "0x8b7dde054be9d180c1be7fae0874697374a49832",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x16c70f04c3080a127486cdf5a4c33c066bbf47c3",
-   "vol24h": 9283645
+   "url": "https://www.geckoterminal.com/base/pools/0x0a35305d4fe87fccbcc087df5c324347dc47607a",
+   "vol24h": 6268207
   }
  ]
 }
