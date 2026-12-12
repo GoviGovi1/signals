@@ -26,7 +26,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0092,
+   "funding_pct": -0.0117,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03754,
-   "last_ts": "2026-12-12T22:05:23+00:00",
-   "move_pct": 3.64,
+   "last": 0.03758,
+   "last_ts": "2026-12-12T22:11:22+00:00",
+   "move_pct": 3.54,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14924,
-   "last_ts": "2026-12-12T22:05:23+00:00",
-   "move_pct": -0.73,
+   "last": 0.14886,
+   "last_ts": "2026-12-12T22:11:22+00:00",
+   "move_pct": -0.98,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -112,7 +112,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0054,
+   "funding_pct": -0.0061,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0928,
-   "last_ts": "2026-12-12T22:05:23+00:00",
-   "move_pct": 0.22,
+   "last": 0.0929,
+   "last_ts": "2026-12-12T22:11:22+00:00",
+   "move_pct": 0.11,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006275,
-   "last_ts": "2026-12-12T22:05:23+00:00",
-   "move_pct": 9.61,
+   "last": 0.006203,
+   "last_ts": "2026-12-12T22:11:22+00:00",
+   "move_pct": 8.35,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -200,7 +200,7 @@
     0.0250943621123007
    ],
    "lev": 1,
-   "funding_pct": 0.0043,
+   "funding_pct": 0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T13:00:00+00:00",
@@ -209,7 +209,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.02739,
-   "last_ts": "2026-12-12T22:05:23+00:00",
+   "last_ts": "2026-12-12T22:11:22+00:00",
    "move_pct": 0.36,
    "closed": false,
    "rsi": 41.8,
@@ -8064,44 +8064,42 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.32377893534364,
-    "liq": 58292342,
-    "vol24h": 5760927,
-    "age_d": 473.4,
-    "chg24h": -0.297,
-    "chg7d": 0.7,
-    "mcap": 0.0,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 49.7,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
-   },
-   {
-    "chain": "Solana",
-    "symbol": "PUNCH",
-    "name": "\u30d1\u30f3\u30c1",
-    "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-    "price": 0.0023732284980959428,
-    "liq": 335659,
-    "vol24h": 2515751,
-    "age_d": 310.5,
-    "chg24h": -16.128,
-    "chg7d": 1220.9,
-    "mcap": 2371142.80673526,
+    "chain": "Base",
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.34280699444567,
+    "liq": 723200,
+    "vol24h": 5350870,
+    "age_d": 51.8,
+    "chg24h": 4.16,
+    "chg7d": 9.7,
+    "mcap": 273420737.41992,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 44.5,
-    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    "trend_up": true,
+    "rsi": 57.3,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
+   },
+   {
+    "chain": "Ethereum",
+    "symbol": "CIRBTC",
+    "name": "Circle Wrapped Bitcoin",
+    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+    "price": 48026.995036172,
+    "liq": 17990500,
+    "vol24h": 1736278,
+    "age_d": 87.9,
+    "chg24h": 3.145,
+    "chg7d": 10.4,
+    "mcap": 189004575.881881,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 61.8,
+    "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b"
    }
   ],
   "onchain_checked": 86,
@@ -8327,21 +8325,6 @@
     ]
    },
    {
-    "id": "privacy-coins",
-    "name": "Privacy Coins",
-    "chg7d": 6.28,
-    "top": [
-     "ZEC",
-     "XMR",
-     "DCR",
-     "MWC",
-     "ARRR"
-    ],
-    "tracked": [
-     "ZEC"
-    ]
-   },
-   {
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "chg7d": 5.91,
@@ -8400,6 +8383,21 @@
      "WOO",
      "MMT",
      "CRV"
+    ]
+   },
+   {
+    "id": "privacy-coins",
+    "name": "Privacy Coins",
+    "chg7d": 5.52,
+    "top": [
+     "ZEC",
+     "XMR",
+     "DCR",
+     "MWC",
+     "ARRR"
+    ],
+    "tracked": [
+     "ZEC"
     ]
    },
    {
@@ -8669,8 +8667,8 @@
   ],
   "updated": {
    "unlocks": 1797100523,
-   "onchain": 1797109823,
-   "sectors": 1797112521,
+   "onchain": 1797113422,
+   "sectors": 1797113422,
    "listings": 1797111624,
    "fundamentals": 1797100524
   }
@@ -8709,6 +8707,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "d2bdc366a75213651b42fbade1ccb9724021c80ae4e7fe10c6c085641bc47b58",
- "generated": "2026-12-12T22:05:26+00:00"
+ "digest": "69a8ed868267820fd767223afb429ecd1e809cbbf2b025200ff519f23a752d15",
+ "generated": "2026-12-12T22:11:26+00:00"
 }
