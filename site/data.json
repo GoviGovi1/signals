@@ -28,7 +28,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": 0.0043,
+   "funding_pct": 0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0934,
-   "last_ts": "2026-12-13T09:20:22+00:00",
-   "move_pct": -0.43,
+   "last": 0.0933,
+   "last_ts": "2026-12-13T09:25:23+00:00",
+   "move_pct": -0.32,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0025,
+   "funding_pct": -0.0029,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,16 +76,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14903,
-   "last_ts": "2026-12-13T09:20:22+00:00",
-   "move_pct": -0.11,
+   "last": 0.14933,
+   "last_ts": "2026-12-13T09:25:23+00:00",
+   "move_pct": 0.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/PONS-PERP-HOT-20800.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "DYDX-SPOT-1797138000",
    "kind": "TA",
@@ -114,25 +116,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-13T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.05546,
-   "last_ts": "2026-12-13T09:20:22+00:00",
+   "closed_at": "2026-12-13T09:25:23+00:00",
+   "exit_price": 0.0551982711566703,
+   "result_r": -1.0,
+   "result_pct": -1.75,
+   "last": 0.05517,
+   "last_ts": "2026-12-13T09:25:23+00:00",
    "move_pct": -1.28,
-   "closed": false,
+   "closed": true,
    "rsi": 72.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/DYDX-SPOT-1797138000.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "CORE-SPOT-1797062400",
    "kind": "TA",
@@ -2695,66 +2695,26 @@
    "market_reason": "the perp book is where the 24h move and volume are; thin perp market, so 1x",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ZETA-SPOT-HOT-20795",
-   "kind": "HOT",
-   "score": 1127.54,
-   "reasons": [
-    "24h hot mover +27% with volume spike (11.1x the prior 3 days)",
-    "24h volume $11.5M on the OKX spot book, listed 1041 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.037013 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ZETA",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.04206,
-   "sl0": 0.0370128,
-   "sl": 0.04206,
-   "tps": [
-    0.0471072,
-    0.052154400000000004,
-    0.0572016
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp3",
-   "hits": 3,
-   "opened": "2026-12-08T00:06:24+00:00",
-   "closed_at": "2026-12-08T03:40:20+00:00",
-   "exit_price": 0.0572016,
-   "result_r": 2.25,
-   "result_pct": 27.0,
-   "last": 0.05683,
-   "last_ts": "2026-12-08T03:40:20+00:00",
-   "move_pct": 24.51,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 494,
+   "trades": 495,
    "wins": 223,
-   "losses": 271,
+   "losses": 272,
    "win_rate": 45.1,
-   "total_r": 33.82,
-   "avg_r": 0.068,
-   "total_pct": 107.22
+   "total_r": 32.82,
+   "avg_r": 0.066,
+   "total_pct": 105.47
   },
   "SPOT": {
-   "trades": 152,
+   "trades": 153,
    "wins": 52,
-   "losses": 100,
-   "win_rate": 34.2,
-   "total_r": -35.81,
-   "avg_r": -0.236,
-   "total_pct": -59.03
+   "losses": 101,
+   "win_rate": 34.0,
+   "total_r": -36.81,
+   "avg_r": -0.241,
+   "total_pct": -60.78
   },
   "PERP": {
    "trades": 317,
@@ -2794,13 +2754,13 @@
     "total_pct": 16.74
    },
    "TA": {
-    "trades": 329,
+    "trades": 330,
     "wins": 141,
-    "losses": 188,
-    "win_rate": 42.9,
-    "total_r": 35.62,
-    "avg_r": 0.108,
-    "total_pct": 139.16
+    "losses": 189,
+    "win_rate": 42.7,
+    "total_r": 34.62,
+    "avg_r": 0.105,
+    "total_pct": 137.41
    }
   },
   "coins": {
@@ -3444,13 +3404,13 @@
     "total_pct": 27.0
    },
    "DYDX": {
-    "trades": 3,
+    "trades": 4,
     "wins": 1,
-    "losses": 2,
-    "win_rate": 33.3,
-    "total_r": -1.43,
-    "avg_r": -0.477,
-    "total_pct": -3.61
+    "losses": 3,
+    "win_rate": 25.0,
+    "total_r": -2.43,
+    "avg_r": -0.608,
+    "total_pct": -5.36
    },
    "EDEN": {
     "trades": 1,
@@ -4767,7 +4727,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 2
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8402,6 +8362,21 @@
     ]
    },
    {
+    "id": "interoperability",
+    "name": "Interoperability",
+    "chg7d": 0.97,
+    "top": [
+     "TRAC",
+     "CKB",
+     "W",
+     "AXL",
+     "PHA"
+    ],
+    "tracked": [
+     "W"
+    ]
+   },
+   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.05,
@@ -8419,21 +8394,6 @@
      "ONDO",
      "INJ",
      "ZBCN"
-    ]
-   },
-   {
-    "id": "interoperability",
-    "name": "Interoperability",
-    "chg7d": -0.74,
-    "top": [
-     "TRAC",
-     "CKB",
-     "W",
-     "AXL",
-     "PHA"
-    ],
-    "tracked": [
-     "W"
     ]
    }
   ],
@@ -8588,7 +8548,7 @@
   "updated": {
    "unlocks": 1797144023,
    "onchain": 1797153025,
-   "sectors": 1797153025,
+   "sectors": 1797153922,
    "listings": 1797153025,
    "fundamentals": 1797144024
   }
@@ -8627,6 +8587,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "109f178379bf199f6cd53eea99468eb23d347bb9d8b784815dfe14bb5f6bf3e7",
- "generated": "2026-12-13T09:20:25+00:00"
+ "digest": "b28ddd2566f74422a7860043c28385b9a627e998d7517f493bed9ae04706c824",
+ "generated": "2026-12-13T09:25:25+00:00"
 }
