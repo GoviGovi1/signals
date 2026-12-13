@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0926,
-   "last_ts": "2026-12-13T12:35:19+00:00",
-   "move_pct": 0.43,
+   "last": 0.093,
+   "last_ts": "2026-12-13T12:40:22+00:00",
+   "move_pct": -0.0,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0035,
+   "funding_pct": -0.0041,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15205,
-   "last_ts": "2026-12-13T12:35:19+00:00",
-   "move_pct": 1.91,
+   "last": 0.15172,
+   "last_ts": "2026-12-13T12:40:22+00:00",
+   "move_pct": 1.69,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0066,
+   "funding_pct": -0.0064,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07741,
-   "last_ts": "2026-12-13T12:35:19+00:00",
-   "move_pct": -0.42,
+   "last": 0.07755,
+   "last_ts": "2026-12-13T12:40:22+00:00",
+   "move_pct": -0.6,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -165,9 +165,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.027642140771429,
-   "last_ts": "2026-12-13T12:35:19+00:00",
-   "move_pct": -4.75,
+   "last": 0.027532574011780695,
+   "last_ts": "2026-12-13T12:40:22+00:00",
+   "move_pct": -5.13,
    "closed": false,
    "rsi": 72.9,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -8083,28 +8083,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "decentralized-perpetuals",
-    "name": "Decentralized Perpetuals",
-    "chg7d": 7.81,
-    "top": [
-     "HYPE",
-     "ASTER",
-     "JUP",
-     "LIT",
-     "CAKE"
-    ],
-    "tracked": [
-     "HYPE",
-     "LIT",
-     "WOO",
-     "ASTER",
-     "GRVT",
-     "BASED",
-     "RAY",
-     "AEVO"
-    ]
-   },
-   {
     "id": "oracle",
     "name": "Oracle",
     "chg7d": 7.32,
@@ -8253,6 +8231,28 @@
      "PNUT",
      "MEW",
      "BOME"
+    ]
+   },
+   {
+    "id": "decentralized-perpetuals",
+    "name": "Decentralized Perpetuals",
+    "chg7d": 3.97,
+    "top": [
+     "HYPE",
+     "ASTER",
+     "JUP",
+     "LIT",
+     "CAKE"
+    ],
+    "tracked": [
+     "HYPE",
+     "LIT",
+     "WOO",
+     "ASTER",
+     "GRVT",
+     "BASED",
+     "RAY",
+     "AEVO"
     ]
    },
    {
@@ -8645,7 +8645,7 @@
   "updated": {
    "unlocks": 1797144023,
    "onchain": 1797163828,
-   "sectors": 1797164722,
+   "sectors": 1797165622,
    "listings": 1797164427,
    "fundamentals": 1797144024
   }
@@ -8684,6 +8684,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6268e08be87d3639eca3094b65900e511d8f826d727d146e747b766f0f2db1df",
- "generated": "2026-12-13T12:35:24+00:00"
+ "digest": "d2322a9fa64fdeb4c969b0b4b86190a4de9c27d6637c34715980c90b95683c45",
+ "generated": "2026-12-13T12:40:27+00:00"
 }
