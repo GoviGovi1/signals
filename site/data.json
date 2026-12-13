@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0933,
-   "last_ts": "2026-12-13T13:35:20+00:00",
-   "move_pct": -0.32,
+   "last": 0.0937,
+   "last_ts": "2026-12-13T13:40:25+00:00",
+   "move_pct": -0.75,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0031,
+   "funding_pct": -0.0018,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14932,
-   "last_ts": "2026-12-13T13:35:20+00:00",
-   "move_pct": 0.08,
+   "last": 0.1502,
+   "last_ts": "2026-12-13T13:40:25+00:00",
+   "move_pct": 0.67,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0026,
+   "funding_pct": -0.0013,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07763,
-   "last_ts": "2026-12-13T13:35:20+00:00",
-   "move_pct": -0.7,
+   "last": 0.07769,
+   "last_ts": "2026-12-13T13:40:25+00:00",
+   "move_pct": -0.78,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8389,
-   "last_ts": "2026-12-13T13:35:20+00:00",
-   "move_pct": -0.05,
+   "last": 0.8403,
+   "last_ts": "2026-12-13T13:40:25+00:00",
+   "move_pct": -0.21,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -8077,27 +8077,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "oracle",
-    "name": "Oracle",
-    "chg7d": 7.32,
-    "top": [
-     "LINK",
-     "PYTH",
-     "WIN",
-     "RED",
-     "TRB"
-    ],
-    "tracked": [
-     "LINK",
-     "AT",
-     "UMA",
-     "API3",
-     "TRB",
-     "PYTH",
-     "WIN"
-    ]
-   },
-   {
     "id": "depin",
     "name": "DePIN",
     "chg7d": 5.86,
@@ -8117,6 +8096,27 @@
      "THETA",
      "IOTA",
      "ATH"
+    ]
+   },
+   {
+    "id": "oracle",
+    "name": "Oracle",
+    "chg7d": 5.35,
+    "top": [
+     "LINK",
+     "PYTH",
+     "WIN",
+     "RED",
+     "TRB"
+    ],
+    "tracked": [
+     "LINK",
+     "AT",
+     "UMA",
+     "API3",
+     "TRB",
+     "PYTH",
+     "WIN"
     ]
    },
    {
@@ -8639,7 +8639,7 @@
   "updated": {
    "unlocks": 1797165922,
    "onchain": 1797167425,
-   "sectors": 1797168320,
+   "sectors": 1797169225,
    "listings": 1797168320,
    "fundamentals": 1797165923
   }
@@ -8678,6 +8678,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "79039d888bc93d9cbbe57e9ea6b1b66ea450ef1def0c013c0afee2ea0a8be011",
- "generated": "2026-12-13T13:35:26+00:00"
+ "digest": "96c6b5cf3fedacd567b2010583669f8eb2fc21e9e47b846831f3325a6d52a97a",
+ "generated": "2026-12-13T13:40:28+00:00"
 }
