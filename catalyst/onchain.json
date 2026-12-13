@@ -66,6 +66,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "LAURA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days",
     "24h volume under $250k"
@@ -75,24 +82,17 @@
   {
    "chain": "Solana",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "MIHAO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "TA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "LAURA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "MIHAO"
   },
   {
    "chain": "Solana",
@@ -147,9 +147,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
-   "symbol": "DOOD"
+   "symbol": "XMAS"
   },
   {
    "chain": "Base",
@@ -253,13 +254,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ELSA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "AERO"
@@ -267,8 +261,14 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
+   ],
+   "symbol": "ELSA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
    ],
    "symbol": "WOO"
   },
@@ -296,55 +296,27 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797142222,
+ "updated": 1797145823,
  "watchlist": [
   {
-   "age_d": 1809.7,
-   "atr": 1.1409388331014516,
-   "bar_ts": 1797138000000,
-   "chain": "Ethereum",
-   "chg24h": 6.768,
-   "chg7d": 19.9,
-   "close": 93.40819003285799,
-   "ema20": 89.61294449341787,
-   "ema50": 89.25895206060602,
-   "fails": [],
-   "gecko_id": "aave",
-   "liq": 4259586,
-   "mcap": 1435210711.93441,
-   "name": "Aave Token",
-   "net": "eth",
-   "pool": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
-   "price": 92.9268287888586,
-   "rsi": 67.5,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "AAVE",
-   "token": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-   "trend_up": true,
-   "trigger": true,
-   "url": "https://www.geckoterminal.com/eth/pools/0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
-   "vol24h": 1762743
-  },
-  {
-   "age_d": 23.6,
-   "atr": 1.7130861215123936,
-   "bar_ts": 1797138000000,
+   "age_d": 23.7,
+   "atr": 1.6952311184595914,
+   "bar_ts": 1797141600000,
    "chain": "Base",
-   "chg24h": -0.923,
-   "chg7d": -5.2,
-   "close": 120.11286713869299,
-   "ema20": 120.18650520322265,
-   "ema50": 119.63326622756686,
+   "chg24h": -0.88,
+   "chg7d": -5.0,
+   "close": 120.79206290696699,
+   "ema20": 120.24417736690161,
+   "ema50": 119.67881978751164,
    "fails": [],
    "gecko_id": "anthropic-pbc-coinbase-tokenized-stock",
-   "liq": 813728,
-   "mcap": 1594230.86463755,
+   "liq": 872486,
+   "mcap": 1603744.65257967,
    "name": "Anthropic, PBC",
    "net": "base",
    "pool": "0x599c4225fe90214795a0be228d20d7680f8ced15",
-   "price": 120.327944262933,
-   "rsi": 50.2,
+   "price": 121.161267421548,
+   "rsi": 57.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "ANTC",
@@ -352,7 +324,35 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0x599c4225fe90214795a0be228d20d7680f8ced15",
-   "vol24h": 4810029
+   "vol24h": 5208548
+  },
+  {
+   "age_d": 1809.8,
+   "atr": 1.151955616102629,
+   "bar_ts": 1797141600000,
+   "chain": "Ethereum",
+   "chg24h": 5.477,
+   "chg7d": 18.4,
+   "close": 92.11568761484719,
+   "ema20": 89.85130098019708,
+   "ema50": 89.3707039336172,
+   "fails": [],
+   "gecko_id": "aave",
+   "liq": 4233496,
+   "mcap": 1417106924.61661,
+   "name": "Aave Token",
+   "net": "eth",
+   "pool": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
+   "price": 91.7439488176778,
+   "rsi": 60.6,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "AAVE",
+   "token": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb",
+   "vol24h": 1827644
   }
  ]
 }
