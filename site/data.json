@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0939,
-   "last_ts": "2026-12-13T09:55:18+00:00",
-   "move_pct": -0.97,
+   "last": 0.0937,
+   "last_ts": "2026-12-13T10:00:29+00:00",
+   "move_pct": -0.75,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0053,
+   "funding_pct": -0.0062,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,15 +76,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14913,
-   "last_ts": "2026-12-13T09:55:18+00:00",
-   "move_pct": -0.05,
+   "last": 0.14902,
+   "last_ts": "2026-12-13T10:00:29+00:00",
+   "move_pct": -0.12,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/PONS-PERP-HOT-20800.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "ZAMA-PERP-1797152400",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke down from a 2-day range at 0.03692 (range 0.03692\u20130.0389) on 5.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "No support below in the last 50 days",
+    "Stop 0.037224 (above the breakdown level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 28.9% over 7d",
+    "OI +2% 24h",
+    "Track record: +1.5R on ZAMA in the last 45 days (backtest)"
+   ],
+   "coin": "ZAMA",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.03664,
+   "sl0": 0.03722448970657486,
+   "sl": 0.03722448970657486,
+   "tps": [
+    0.03605551029342514,
+    0.035471020586850276,
+    0.034886530880275414
+   ],
+   "lev": 1,
+   "funding_pct": -0.0163,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-13T10:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.03662,
+   "last_ts": "2026-12-13T10:00:29+00:00",
+   "move_pct": 0.05,
+   "closed": false,
+   "rsi": 37.4,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/ZAMA-PERP-1797152400.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4727,7 +4771,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 2
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8587,6 +8631,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3850b1b8494da0f658aad192a0f22165fe93a0f01fa883042907f65c09def495",
- "generated": "2026-12-13T09:55:20+00:00"
+ "digest": "c9a12f4667026bc691fc64c02ee098269face575576bfd6c50b0f39c364f6e9d",
+ "generated": "2026-12-13T10:00:58+00:00"
 }
