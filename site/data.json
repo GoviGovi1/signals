@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0926,
-   "last_ts": "2026-12-13T19:05:21+00:00",
+   "last_ts": "2026-12-13T19:11:31+00:00",
    "move_pct": 0.43,
    "closed": false,
    "rsi": 35.8,
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": 0.0039,
+   "funding_pct": 0.0036,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14935,
-   "last_ts": "2026-12-13T19:05:21+00:00",
-   "move_pct": 0.1,
+   "last": 0.14886,
+   "last_ts": "2026-12-13T19:11:31+00:00",
+   "move_pct": -0.23,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0779,
-   "last_ts": "2026-12-13T19:05:21+00:00",
-   "move_pct": -1.05,
+   "last": 0.07797,
+   "last_ts": "2026-12-13T19:11:31+00:00",
+   "move_pct": -1.14,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8318,
-   "last_ts": "2026-12-13T19:05:21+00:00",
-   "move_pct": 0.8,
+   "last": 0.8317,
+   "last_ts": "2026-12-13T19:11:31+00:00",
+   "move_pct": 0.81,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -211,9 +211,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04357,
-   "last_ts": "2026-12-13T19:05:21+00:00",
-   "move_pct": 0.97,
+   "last": 0.04354,
+   "last_ts": "2026-12-13T19:11:31+00:00",
+   "move_pct": 0.9,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -8080,44 +8080,63 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
+    "chain": "BSC",
+    "symbol": "FIGHT",
+    "name": "FIGHT",
+    "token": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+    "price": 0.0373016726692825,
+    "liq": 1777579,
+    "vol24h": 10366807,
+    "age_d": 325.6,
+    "chg24h": 22.742,
+    "chg7d": 70.0,
+    "mcap": 76502226.3805,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 67.6,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c"
+   },
+   {
     "chain": "Base",
-    "symbol": "SPCXC",
-    "name": "Space Exploration Technologies Corp.",
-    "token": "0xb2000000000000000000007b9fcbd005511acbd5",
-    "price": 144.394257298978,
-    "liq": 1244696,
-    "vol24h": 5030348,
-    "age_d": 52.6,
-    "chg24h": -0.372,
-    "chg7d": 8.2,
-    "mcap": 4987159.91073136,
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.340946751122641,
+    "liq": 715897,
+    "vol24h": 4699723,
+    "age_d": 52.7,
+    "chg24h": 0.834,
+    "chg7d": 6.0,
+    "mcap": 271903548.789795,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 48.6,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
+   },
+   {
+    "chain": "Ethereum",
+    "symbol": "PAXG",
+    "name": "Paxos Gold",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "price": 3704.3401239218,
+    "liq": 5975675,
+    "vol24h": 3127502,
+    "age_d": 417.2,
+    "chg24h": 0.132,
+    "chg7d": -1.4,
+    "mcap": 1620105694.17031,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
     "trend_up": true,
-    "rsi": 52.3,
-    "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe"
-   },
-   {
-    "chain": "Ethereum",
-    "symbol": "CIRBTC",
-    "name": "Circle Wrapped Bitcoin",
-    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-    "price": 47911.0649551614,
-    "liq": 17955442,
-    "vol24h": 3491488,
-    "age_d": 88.7,
-    "chg24h": 0.112,
-    "chg7d": 2.9,
-    "mcap": 189434553.722729,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 51.0,
-    "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b"
+    "rsi": 50.6,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
    }
   ],
   "onchain_checked": 87,
@@ -8226,28 +8245,6 @@
     ]
    },
    {
-    "id": "depin",
-    "name": "DePIN",
-    "chg7d": 0.4,
-    "top": [
-     "TAO",
-     "RENDER",
-     "BDX",
-     "BTT",
-     "FIL"
-    ],
-    "tracked": [
-     "FIL",
-     "TAO",
-     "GRASS",
-     "RENDER",
-     "SPACE",
-     "THETA",
-     "IOTA",
-     "ATH"
-    ]
-   },
-   {
     "id": "layer-2",
     "name": "Layer 2",
     "chg7d": 0.11,
@@ -8348,6 +8345,28 @@
      "AAVE",
      "UNI",
      "LIT"
+    ]
+   },
+   {
+    "id": "depin",
+    "name": "DePIN",
+    "chg7d": -0.3,
+    "top": [
+     "TAO",
+     "RENDER",
+     "BDX",
+     "BTT",
+     "FIL"
+    ],
+    "tracked": [
+     "FIL",
+     "TAO",
+     "GRASS",
+     "RENDER",
+     "SPACE",
+     "THETA",
+     "IOTA",
+     "ATH"
     ]
    },
    {
@@ -8685,8 +8704,8 @@
   ],
   "updated": {
    "unlocks": 1797187822,
-   "onchain": 1797185424,
-   "sectors": 1797188120,
+   "onchain": 1797189033,
+   "sectors": 1797189033,
    "listings": 1797187521,
    "fundamentals": 1797187823
   }
@@ -8725,6 +8744,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "de67d0e482563abad895589f17dca75c2cc055c44ee0c7031b8fca7515e94061",
- "generated": "2026-12-13T19:05:25+00:00"
+ "digest": "3f60134a5dee63a8f885f1567471fb3fd062b08f5383bec2d3e5111f25da4a5a",
+ "generated": "2026-12-13T19:11:34+00:00"
 }
