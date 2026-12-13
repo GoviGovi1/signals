@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0919,
-   "last_ts": "2026-12-13T16:05:19+00:00",
+   "last_ts": "2026-12-13T16:11:23+00:00",
    "move_pct": 1.18,
    "closed": false,
    "rsi": 35.8,
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14852,
-   "last_ts": "2026-12-13T16:05:19+00:00",
-   "move_pct": -0.46,
+   "last": 0.14823,
+   "last_ts": "2026-12-13T16:11:23+00:00",
+   "move_pct": -0.65,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0244,
+   "funding_pct": -0.0232,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07802,
-   "last_ts": "2026-12-13T16:05:19+00:00",
-   "move_pct": -1.21,
+   "last": 0.07772,
+   "last_ts": "2026-12-13T16:11:23+00:00",
+   "move_pct": -0.82,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -167,7 +167,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.8362,
-   "last_ts": "2026-12-13T16:05:19+00:00",
+   "last_ts": "2026-12-13T16:11:23+00:00",
    "move_pct": 0.27,
    "closed": false,
    "rsi": 33.5,
@@ -8035,45 +8035,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "ANTC",
-    "name": "Anthropic, PBC",
-    "token": "0xb20000000000000000000016e38fd364d271ba28",
-    "price": 120.183807097396,
-    "liq": 867297,
-    "vol24h": 6805409,
-    "age_d": 24.0,
-    "chg24h": -0.671,
-    "chg7d": -6.0,
-    "mcap": 1592638.82225538,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "BSC",
+    "symbol": "ARK",
+    "name": "ARK",
+    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+    "price": 6.33917254140864,
+    "liq": 58406396,
+    "vol24h": 6157902,
+    "age_d": 474.2,
+    "chg24h": -0.076,
+    "chg7d": 0.0,
+    "mcap": 0.0,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 49.2,
-    "url": "https://www.geckoterminal.com/base/pools/0x599c4225fe90214795a0be228d20d7680f8ced15"
+    "trend_up": false,
+    "rsi": 45.5,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
    },
    {
-    "chain": "Ethereum",
-    "symbol": "PAXG",
-    "name": "Paxos Gold",
-    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-    "price": 3704.5369294288,
-    "liq": 5981977,
-    "vol24h": 3497644,
-    "age_d": 417.1,
-    "chg24h": 0.172,
-    "chg7d": -1.7,
-    "mcap": 1620191767.72507,
+    "chain": "BSC",
+    "symbol": "FXION",
+    "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+    "token": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+    "price": 31.6739590063054,
+    "liq": 1232991,
+    "vol24h": 3545288,
+    "age_d": 96.5,
+    "chg24h": -0.391,
+    "chg7d": 1.2,
+    "mcap": 3801192.91122925,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 49.2,
-    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
+    "rsi": 47.4,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x8768c8969e177575e37435b8295afa2dfb231c86"
    }
   ],
-  "onchain_checked": 86,
+  "onchain_checked": 87,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8138,28 +8140,6 @@
      "GRVT",
      "BASED",
      "RAY",
-     "AEVO"
-    ]
-   },
-   {
-    "id": "layer-2",
-    "name": "Layer 2",
-    "chg7d": 3.71,
-    "top": [
-     "OKB",
-     "MNT",
-     "ARB",
-     "POL",
-     "STX"
-    ],
-    "tracked": [
-     "STRK",
-     "OKB",
-     "ARB",
-     "OP",
-     "KAT",
-     "MERL",
-     "STX",
      "AEVO"
     ]
    },
@@ -8352,6 +8332,28 @@
      "AAVE",
      "UNI",
      "LIT"
+    ]
+   },
+   {
+    "id": "layer-2",
+    "name": "Layer 2",
+    "chg7d": 0.11,
+    "top": [
+     "OKB",
+     "MNT",
+     "ARB",
+     "POL",
+     "STX"
+    ],
+    "tracked": [
+     "STRK",
+     "OKB",
+     "ARB",
+     "OP",
+     "KAT",
+     "MERL",
+     "STX",
+     "AEVO"
     ]
    },
    {
@@ -8638,8 +8640,8 @@
   ],
   "updated": {
    "unlocks": 1797165922,
-   "onchain": 1797174626,
-   "sectors": 1797177320,
+   "onchain": 1797178224,
+   "sectors": 1797178224,
    "listings": 1797175833,
    "fundamentals": 1797165923
   }
@@ -8678,6 +8680,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "31fe83688774a2a9dffeb22bb705103028e367663f4f3ff4442a26fc29b166e1",
- "generated": "2026-12-13T16:05:22+00:00"
+ "digest": "8c5e122a378e1f9858feaded1e5c4bbb3c102dc01d89c0be768c6dc1c3b32dd9",
+ "generated": "2026-12-13T16:11:25+00:00"
 }
