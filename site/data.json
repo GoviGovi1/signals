@@ -28,7 +28,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0055,
+   "funding_pct": -0.0045,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0936,
-   "last_ts": "2026-12-13T08:05:18+00:00",
-   "move_pct": -0.65,
+   "last": 0.0935,
+   "last_ts": "2026-12-13T08:11:22+00:00",
+   "move_pct": -0.54,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005813,
-   "last_ts": "2026-12-13T08:05:18+00:00",
-   "move_pct": 1.54,
+   "last": 0.005832,
+   "last_ts": "2026-12-13T08:11:22+00:00",
+   "move_pct": 1.87,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -112,7 +112,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0023,
+   "funding_pct": -0.0027,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -120,54 +120,14 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14618,
-   "last_ts": "2026-12-13T08:05:18+00:00",
-   "move_pct": -2.02,
+   "last": 0.14473,
+   "last_ts": "2026-12-13T08:11:22+00:00",
+   "move_pct": -3.0,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/PONS-PERP-HOT-20800.png",
-   "setup": "HOT24"
-  },
-  {
-   "id": "BTW-PERP-HOT-20800",
-   "kind": "HOT",
-   "score": 467.66,
-   "reasons": [
-    "24h hot mover +21% with volume spike (2.6x the prior 3 days)",
-    "24h volume $472.6M on the OKX perp book, listed 52 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 3.7840 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "BTW",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 4.3,
-   "sl0": 3.784,
-   "sl": 3.784,
-   "tps": [
-    4.816,
-    5.332,
-    5.848
-   ],
-   "lev": 1,
-   "funding_pct": -0.2933,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-13T04:11:40+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 3.8535,
-   "last_ts": "2026-12-13T08:05:18+00:00",
-   "move_pct": -10.38,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/BTW-PERP-HOT-20800.png",
    "setup": "HOT24"
   },
   {
@@ -205,9 +165,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05577,
-   "last_ts": "2026-12-13T08:05:18+00:00",
-   "move_pct": -0.73,
+   "last": 0.05561,
+   "last_ts": "2026-12-13T08:11:22+00:00",
+   "move_pct": -1.01,
    "closed": false,
    "rsi": 72.7,
    "trade_on": "Spot",
@@ -217,6 +177,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "BTW-PERP-HOT-20800",
+   "kind": "HOT",
+   "score": 467.66,
+   "reasons": [
+    "24h hot mover +21% with volume spike (2.6x the prior 3 days)",
+    "24h volume $472.6M on the OKX perp book, listed 52 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 3.7840 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "BTW",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 4.3,
+   "sl0": 3.784,
+   "sl": 3.784,
+   "tps": [
+    4.816,
+    5.332,
+    5.848
+   ],
+   "lev": 1,
+   "funding_pct": -0.2933,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-13T04:11:40+00:00",
+   "closed_at": "2026-12-13T08:11:22+00:00",
+   "exit_price": 3.784,
+   "result_r": -1.0,
+   "result_pct": -12.0,
+   "last": 3.866,
+   "last_ts": "2026-12-13T08:11:22+00:00",
+   "move_pct": -10.38,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/BTW-PERP-HOT-20800.png",
+   "setup": "HOT24"
+  },
   {
    "id": "AAVE-DEX-eth-0x7fc66500-1797138000",
    "kind": "ONCHAIN",
@@ -1957,7 +1957,7 @@
    "rsi": 37.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/VANA-PERP-1796792400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2775,57 +2775,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ARX-PERP-HOT-20793",
-   "kind": "HOT",
-   "score": 1194.87,
-   "reasons": [
-    "24h hot mover +30% with volume spike (7.3x the prior 3 days)",
-    "24h volume $4.9M on the OKX perp book, listed 166 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.16029 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ARX",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.1753,
-   "sl0": 0.16029052347985323,
-   "sl": 0.1753,
-   "tps": [
-    0.1903094765201468,
-    0.20531895304029357,
-    0.22032842956044035
-   ],
-   "lev": 1,
-   "funding_pct": 0.0492,
-   "status": "expired",
-   "hits": 1,
-   "opened": "2026-12-06T00:00:39+00:00",
-   "closed_at": "2026-12-08T00:06:24+00:00",
-   "exit_price": 0.1826,
-   "result_r": 0.615,
-   "result_pct": 5.26,
-   "last": 0.1826,
-   "last_ts": "2026-12-08T00:06:24+00:00",
-   "move_pct": 4.39,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 492,
+   "trades": 493,
    "wins": 222,
-   "losses": 270,
-   "win_rate": 45.1,
-   "total_r": 34.31,
-   "avg_r": 0.07,
-   "total_pct": 117.61
+   "losses": 271,
+   "win_rate": 45.0,
+   "total_r": 33.31,
+   "avg_r": 0.068,
+   "total_pct": 105.61
   },
   "SPOT": {
    "trades": 151,
@@ -2837,13 +2797,13 @@
    "total_pct": -60.64
   },
   "PERP": {
-   "trades": 316,
+   "trades": 317,
    "wins": 159,
-   "losses": 157,
-   "win_rate": 50.3,
-   "total_r": 73.87,
-   "avg_r": 0.234,
-   "total_pct": 161.51
+   "losses": 158,
+   "win_rate": 50.2,
+   "total_r": 72.87,
+   "avg_r": 0.23,
+   "total_pct": 149.51
   },
   "DEX": {
    "trades": 25,
@@ -2856,13 +2816,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 139,
+    "trades": 140,
     "wins": 70,
-    "losses": 69,
-    "win_rate": 50.4,
-    "total_r": 2.44,
-    "avg_r": 0.018,
-    "total_pct": -36.68
+    "losses": 70,
+    "win_rate": 50.0,
+    "total_r": 1.44,
+    "avg_r": 0.01,
+    "total_pct": -48.68
    },
    "ONCHAIN": {
     "trades": 25,
@@ -3344,13 +3304,13 @@
     "total_pct": -1.86
    },
    "BTW": {
-    "trades": 4,
+    "trades": 5,
     "wins": 2,
-    "losses": 2,
-    "win_rate": 50.0,
-    "total_r": 0.5,
-    "avg_r": 0.125,
-    "total_pct": 5.95
+    "losses": 3,
+    "win_rate": 40.0,
+    "total_r": -0.5,
+    "avg_r": -0.1,
+    "total_pct": -6.05
    },
    "CAP": {
     "trades": 4,
@@ -4847,7 +4807,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8066,41 +8026,43 @@
     "symbol": "ANTC",
     "name": "Anthropic, PBC",
     "token": "0xb20000000000000000000016e38fd364d271ba28",
-    "price": 121.161267421548,
-    "liq": 872486,
-    "vol24h": 5208548,
+    "price": 120.612103372756,
+    "liq": 870870,
+    "vol24h": 5429246,
     "age_d": 23.7,
-    "chg24h": -0.88,
-    "chg7d": -5.0,
-    "mcap": 1603744.65257967,
-    "safety": "ok",
-    "safety_notes": [],
+    "chg24h": -0.148,
+    "chg7d": -4.6,
+    "mcap": 1598314.47267871,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": true,
-    "rsi": 57.7,
+    "rsi": 63.8,
     "url": "https://www.geckoterminal.com/base/pools/0x599c4225fe90214795a0be228d20d7680f8ced15"
    },
    {
-    "chain": "Ethereum",
-    "symbol": "AAVE",
-    "name": "Aave Token",
-    "token": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-    "price": 91.7439488176778,
-    "liq": 4233496,
-    "vol24h": 1827644,
-    "age_d": 1809.8,
-    "chg24h": 5.477,
-    "chg7d": 18.4,
-    "mcap": 1417106924.61661,
+    "chain": "Arbitrum",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "price": 0.100375971424167,
+    "liq": 1490866,
+    "vol24h": 2541938,
+    "age_d": 1367.3,
+    "chg24h": 0.244,
+    "chg7d": -0.9,
+    "mcap": 702397962.732515,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 60.6,
-    "url": "https://www.geckoterminal.com/eth/pools/0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb"
+    "rsi": 58.8,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
    }
   ],
-  "onchain_checked": 88,
+  "onchain_checked": 87,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8426,6 +8388,21 @@
     ]
    },
    {
+    "id": "privacy-coins",
+    "name": "Privacy Coins",
+    "chg7d": 2.17,
+    "top": [
+     "ZEC",
+     "XMR",
+     "DCR",
+     "MWC",
+     "ARRR"
+    ],
+    "tracked": [
+     "ZEC"
+    ]
+   },
+   {
     "id": "storage",
     "name": "Storage",
     "chg7d": 2.01,
@@ -8461,21 +8438,6 @@
      "SUI",
      "BNB",
      "AVAX",
-     "ZEC"
-    ]
-   },
-   {
-    "id": "privacy-coins",
-    "name": "Privacy Coins",
-    "chg7d": 0.94,
-    "top": [
-     "ZEC",
-     "XMR",
-     "DCR",
-     "MWC",
-     "ARRR"
-    ],
-    "tracked": [
      "ZEC"
     ]
    },
@@ -8665,9 +8627,9 @@
   ],
   "updated": {
    "unlocks": 1797144023,
-   "onchain": 1797145823,
-   "sectors": 1797148518,
-   "listings": 1797145523,
+   "onchain": 1797149424,
+   "sectors": 1797149424,
+   "listings": 1797149424,
    "fundamentals": 1797144024
   }
  },
@@ -8705,6 +8667,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "5f20fa4965ddd3ae77aef107d4f5d31824b821e5ce5e24c68361b2581b1fb40a",
- "generated": "2026-12-13T08:05:21+00:00"
+ "digest": "1e4e5ea63a7b9119d68c225bdf8bc43a72831f431584bdbe2b17eef8e43e1e99",
+ "generated": "2026-12-13T08:11:25+00:00"
 }
