@@ -28,7 +28,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0066,
+   "funding_pct": -0.0061,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0935,
-   "last_ts": "2026-12-13T07:55:18+00:00",
-   "move_pct": -0.54,
+   "last": 0.0934,
+   "last_ts": "2026-12-13T08:00:26+00:00",
+   "move_pct": -0.43,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005841,
-   "last_ts": "2026-12-13T07:55:18+00:00",
-   "move_pct": 2.03,
+   "last": 0.005842,
+   "last_ts": "2026-12-13T08:00:26+00:00",
+   "move_pct": 2.04,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -112,7 +112,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0014,
+   "funding_pct": -0.0022,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14738,
-   "last_ts": "2026-12-13T07:55:18+00:00",
-   "move_pct": -1.22,
+   "last": 0.14657,
+   "last_ts": "2026-12-13T08:00:26+00:00",
+   "move_pct": -1.76,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -152,7 +152,7 @@
     5.848
    ],
    "lev": 1,
-   "funding_pct": -0.2642,
+   "funding_pct": -0.2705,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T04:11:40+00:00",
@@ -160,9 +160,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 4.1929,
-   "last_ts": "2026-12-13T07:55:18+00:00",
-   "move_pct": -2.49,
+   "last": 4.1191,
+   "last_ts": "2026-12-13T08:00:26+00:00",
+   "move_pct": -4.21,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -205,16 +205,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05601,
-   "last_ts": "2026-12-13T07:55:18+00:00",
-   "move_pct": -0.3,
+   "last": 0.05593,
+   "last_ts": "2026-12-13T08:00:26+00:00",
+   "move_pct": -0.44,
    "closed": false,
    "rsi": 72.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/DYDX-SPOT-1797138000.png",
    "setup": "RANGE_BREAK"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "AAVE-DEX-eth-0x7fc66500-1797138000",
    "kind": "ONCHAIN",
@@ -242,25 +244,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-13T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 91.2289251106462,
-   "last_ts": "2026-12-13T07:55:18+00:00",
+   "closed_at": "2026-12-13T08:00:26+00:00",
+   "exit_price": 91.12631236665509,
+   "result_r": -1.0,
+   "result_pct": -2.44,
+   "last": 91.11952056694228,
+   "last_ts": "2026-12-13T08:00:26+00:00",
    "move_pct": -2.33,
-   "closed": false,
+   "closed": true,
    "rsi": 67.5,
    "trade_on": "On-chain spot (Ethereum DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
    "chart": "charts/AAVE-DEX-eth-0x7fc66500-1797138000.png",
    "setup": null
-  }
- ],
- "closed": [
+  },
   {
    "id": "AT-PERP-HOT-20799",
    "kind": "HOT",
@@ -2002,7 +2002,7 @@
    "rsi": 36.8,
    "trade_on": "Perps 3x",
    "market_reason": "shorts need perps; 3x keeps liquidation 3x+ further away than the stop",
-   "chart": "charts/LINK-PERP-1796738400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2815,62 +2815,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "DYDX-PERP-1796644800",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 1.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next support 0.048045 (3.1R away, 4h swing/swing)",
-    "Stop 0.052864 (structure); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.2% over 7d",
-    "OI +2% 24h",
-    "Sector: Decentralized Exchange -11.8% 7d (middle, #13 of 20)",
-    "Track record: +1.1R on DYDX in the last 45 days (backtest)"
-   ],
-   "coin": "DYDX",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.05168,
-   "sl0": 0.052863766855673434,
-   "sl": 0.052863766855673434,
-   "tps": [
-    0.04817995842783672,
-    0.04699619157216328,
-    0.045812424716489844
-   ],
-   "lev": 1,
-   "funding_pct": 0.01,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-07T13:00:00+00:00",
-   "closed_at": "2026-12-07T15:15:24+00:00",
-   "exit_price": 0.052863766855673434,
-   "result_r": -1.0,
-   "result_pct": -2.29,
-   "last": 0.05304,
-   "last_ts": "2026-12-07T15:15:24+00:00",
-   "move_pct": -1.92,
-   "closed": true,
-   "rsi": 37.5,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 491,
+   "trades": 492,
    "wins": 222,
-   "losses": 269,
-   "win_rate": 45.2,
-   "total_r": 35.31,
-   "avg_r": 0.072,
-   "total_pct": 120.05
+   "losses": 270,
+   "win_rate": 45.1,
+   "total_r": 34.31,
+   "avg_r": 0.07,
+   "total_pct": 117.61
   },
   "SPOT": {
    "trades": 151,
@@ -2891,13 +2846,13 @@
    "total_pct": 161.51
   },
   "DEX": {
-   "trades": 24,
+   "trades": 25,
    "wins": 12,
-   "losses": 12,
-   "win_rate": 50.0,
-   "total_r": -2.24,
-   "avg_r": -0.093,
-   "total_pct": 19.18
+   "losses": 13,
+   "win_rate": 48.0,
+   "total_r": -3.24,
+   "avg_r": -0.13,
+   "total_pct": 16.74
   },
   "kinds": {
    "HOT": {
@@ -2910,13 +2865,13 @@
     "total_pct": -36.68
    },
    "ONCHAIN": {
-    "trades": 24,
+    "trades": 25,
     "wins": 12,
-    "losses": 12,
-    "win_rate": 50.0,
-    "total_r": -2.24,
-    "avg_r": -0.093,
-    "total_pct": 19.18
+    "losses": 13,
+    "win_rate": 48.0,
+    "total_r": -3.24,
+    "avg_r": -0.13,
+    "total_pct": 16.74
    },
    "TA": {
     "trades": 328,
@@ -2966,13 +2921,13 @@
     "total_pct": -0.93
    },
    "AAVE": {
-    "trades": 2,
+    "trades": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_rate": 0.0,
-    "total_r": -2.0,
+    "total_r": -3.0,
     "avg_r": -1.0,
-    "total_pct": -3.62
+    "total_pct": -6.06
    },
    "ACE": {
     "trades": 1,
@@ -4892,7 +4847,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8750,6 +8705,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "91aba80504946802b6631cc15ed1fc01c59bbec9fb0862d72adcb6cf0a0e8c1d",
- "generated": "2026-12-13T07:55:24+00:00"
+ "digest": "1861dbe4ddbbfcd4d6d0fc979133b4a7a623fd1f39d97968a0835f029c85891f",
+ "generated": "2026-12-13T08:00:57+00:00"
 }
