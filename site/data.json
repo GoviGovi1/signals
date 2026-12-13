@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0932,
-   "last_ts": "2026-12-13T13:05:21+00:00",
+   "last_ts": "2026-12-13T13:11:24+00:00",
    "move_pct": -0.22,
    "closed": false,
    "rsi": 35.8,
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0038,
+   "funding_pct": -0.0041,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15051,
-   "last_ts": "2026-12-13T13:05:21+00:00",
-   "move_pct": 0.88,
+   "last": 0.15009,
+   "last_ts": "2026-12-13T13:11:24+00:00",
+   "move_pct": 0.6,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0082,
+   "funding_pct": -0.0071,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07744,
-   "last_ts": "2026-12-13T13:05:21+00:00",
-   "move_pct": -0.45,
+   "last": 0.07738,
+   "last_ts": "2026-12-13T13:11:24+00:00",
+   "move_pct": -0.38,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -165,9 +165,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.027358474380793297,
-   "last_ts": "2026-12-13T13:05:21+00:00",
-   "move_pct": -5.73,
+   "last": 0.027647150991926196,
+   "last_ts": "2026-12-13T13:11:24+00:00",
+   "move_pct": -4.73,
    "closed": false,
    "rsi": 72.9,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -210,9 +210,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8384,
-   "last_ts": "2026-12-13T13:05:21+00:00",
-   "move_pct": 0.01,
+   "last": 0.8365,
+   "last_ts": "2026-12-13T13:11:24+00:00",
+   "move_pct": 0.24,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -8066,66 +8066,45 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "IDOL",
-    "name": "MEET48 Token",
-    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-    "price": 0.0286554371745519,
-    "liq": 1092354,
-    "vol24h": 8636423,
-    "age_d": 550.9,
-    "chg24h": 16.832,
-    "chg7d": 25.0,
-    "mcap": 65425796.6891378,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": true,
-    "trend_up": true,
-    "rsi": 72.9,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "RIVER",
-    "name": "River",
-    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
-    "price": 1.12042669571216,
-    "liq": 626286,
-    "vol24h": 4985179,
-    "age_d": 447.2,
-    "chg24h": -12.057,
-    "chg7d": 121.4,
-    "mcap": 46005059.6371258,
+    "chain": "Base",
+    "symbol": "SPCXC",
+    "name": "Space Exploration Technologies Corp.",
+    "token": "0xb2000000000000000000007b9fcbd005511acbd5",
+    "price": 145.200184751658,
+    "liq": 1259291,
+    "vol24h": 6321236,
+    "age_d": 52.4,
+    "chg24h": -0.248,
+    "chg7d": 8.7,
+    "mcap": 5014995.42966575,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 55.7,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679"
+    "rsi": 50.2,
+    "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe"
    },
    {
-    "chain": "Arbitrum",
-    "symbol": "ARB",
-    "name": "Arbitrum",
-    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "price": 0.0992200355450743,
-    "liq": 1470844,
-    "vol24h": 2693294,
-    "age_d": 1367.4,
-    "chg24h": 0.9,
-    "chg7d": -11.7,
-    "mcap": 694309104.664542,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
+    "chain": "BSC",
+    "symbol": "FXION",
+    "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
+    "token": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
+    "price": 31.7584532495907,
+    "liq": 1284435,
+    "vol24h": 3645300,
+    "age_d": 96.4,
+    "chg24h": -0.089,
+    "chg7d": 1.3,
+    "mcap": 3811356.91096087,
+    "safety": "ok",
+    "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 52.9,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+    "rsi": 54.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x8768c8969e177575e37435b8295afa2dfb231c86"
    }
   ],
-  "onchain_checked": 87,
+  "onchain_checked": 86,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8385,21 +8364,6 @@
     ]
    },
    {
-    "id": "privacy-coins",
-    "name": "Privacy Coins",
-    "chg7d": 2.17,
-    "top": [
-     "ZEC",
-     "XMR",
-     "DCR",
-     "MWC",
-     "ARRR"
-    ],
-    "tracked": [
-     "ZEC"
-    ]
-   },
-   {
     "id": "meme-token",
     "name": "Meme Token",
     "chg7d": 1.88,
@@ -8537,6 +8501,21 @@
      "ONDO",
      "INJ",
      "ZBCN"
+    ]
+   },
+   {
+    "id": "privacy-coins",
+    "name": "Privacy Coins",
+    "chg7d": -0.24,
+    "top": [
+     "ZEC",
+     "XMR",
+     "DCR",
+     "MWC",
+     "ARRR"
+    ],
+    "tracked": [
+     "ZEC"
     ]
    }
   ],
@@ -8690,8 +8669,8 @@
   ],
   "updated": {
    "unlocks": 1797165922,
-   "onchain": 1797163828,
-   "sectors": 1797166524,
+   "onchain": 1797167425,
+   "sectors": 1797167425,
    "listings": 1797164427,
    "fundamentals": 1797165923
   }
@@ -8730,6 +8709,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "c30f22844766056a4aa1dce95ba208ac3d064184bf370eefa555eb713f6d247d",
- "generated": "2026-12-13T13:05:26+00:00"
+ "digest": "4cd6979e6b52a2823d16c4d57e9387b2b5d8e86c518eb0469130bbdd3a9739e9",
+ "generated": "2026-12-13T13:11:29+00:00"
 }
