@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0933,
-   "last_ts": "2026-12-13T12:05:19+00:00",
+   "last_ts": "2026-12-13T12:11:27+00:00",
    "move_pct": -0.32,
    "closed": false,
    "rsi": 35.8,
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0028,
+   "funding_pct": -0.003,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15064,
-   "last_ts": "2026-12-13T12:05:19+00:00",
-   "move_pct": 0.97,
+   "last": 0.15037,
+   "last_ts": "2026-12-13T12:11:27+00:00",
+   "move_pct": 0.78,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0103,
+   "funding_pct": -0.0085,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,15 +121,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07729,
-   "last_ts": "2026-12-13T12:05:19+00:00",
-   "move_pct": -0.26,
+   "last": 0.07743,
+   "last_ts": "2026-12-13T12:11:27+00:00",
+   "move_pct": -0.44,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/0G-PERP-1797159600.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "IDOL-DEX-bsc-0x3b4de3c7-1797159600",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on BSC (GeckoTerminal), $8.6M volume 24h",
+    "Liquidity $1.1M, pool 551 days old",
+    "Safety: GoPlus OK",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 73",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "BSC",
+   "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+   "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+   "coin": "IDOL",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 0.0290206321664136,
+   "sl0": 0.027257393164014706,
+   "sl": 0.027257393164014706,
+   "tps": [
+    0.030783871168812493,
+    0.03254711017121138,
+    0.034310349173610276
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-13T12:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.0286554371745519,
+   "last_ts": "2026-12-13T12:11:27+00:00",
+   "move_pct": -1.26,
+   "closed": false,
+   "rsi": 72.9,
+   "trade_on": "On-chain spot (BSC DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": null,
+   "setup": null
   }
  ],
  "closed": [
@@ -4776,7 +4820,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7977,41 +8021,62 @@
   "onchain": [
    {
     "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.35739001681162,
-    "liq": 58616353,
-    "vol24h": 6098242,
-    "age_d": 474.0,
-    "chg24h": -0.367,
-    "chg7d": 0.1,
-    "mcap": 0.0,
+    "symbol": "IDOL",
+    "name": "MEET48 Token",
+    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+    "price": 0.0286554371745519,
+    "liq": 1092354,
+    "vol24h": 8636423,
+    "age_d": 550.9,
+    "chg24h": 16.832,
+    "chg7d": 25.0,
+    "mcap": 65425796.6891378,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": true,
+    "trend_up": true,
+    "rsi": 72.9,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "RIVER",
+    "name": "River",
+    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+    "price": 1.12042669571216,
+    "liq": 626286,
+    "vol24h": 4985179,
+    "age_d": 447.2,
+    "chg24h": -12.057,
+    "chg7d": 121.4,
+    "mcap": 46005059.6371258,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 54.1,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 55.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679"
    },
    {
     "chain": "Arbitrum",
-    "symbol": "USDG",
-    "name": "Global Dollar",
-    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-    "price": 0.999751464443054,
-    "liq": 999588,
-    "vol24h": 3679220,
-    "age_d": 48.3,
-    "chg24h": -0.075,
-    "chg7d": -0.1,
-    "mcap": 2537230650.73288,
-    "safety": "ok",
-    "safety_notes": [],
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "price": 0.0992200355450743,
+    "liq": 1470844,
+    "vol24h": 2693294,
+    "age_d": 1367.4,
+    "chg24h": 0.9,
+    "chg7d": -11.7,
+    "mcap": 694309104.664542,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 47.5,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
+    "trend_up": true,
+    "rsi": 52.9,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
    }
   ],
   "onchain_checked": 87,
@@ -8235,28 +8300,6 @@
     ]
    },
    {
-    "id": "decentralized-finance-defi",
-    "name": "Decentralized Finance DeFi",
-    "chg7d": 3.79,
-    "top": [
-     "HYPE",
-     "STETH",
-     "WSTETH",
-     "LINK",
-     "DAI"
-    ],
-    "tracked": [
-     "LINK",
-     "BTW",
-     "HYPE",
-     "ENA",
-     "PUMP",
-     "AAVE",
-     "UNI",
-     "LIT"
-    ]
-   },
-   {
     "id": "layer-2",
     "name": "Layer 2",
     "chg7d": 3.71,
@@ -8406,6 +8449,28 @@
      "KITE",
      "TAO",
      "UB"
+    ]
+   },
+   {
+    "id": "decentralized-finance-defi",
+    "name": "Decentralized Finance DeFi",
+    "chg7d": 0.27,
+    "top": [
+     "HYPE",
+     "STETH",
+     "WSTETH",
+     "LINK",
+     "DAI"
+    ],
+    "tracked": [
+     "LINK",
+     "BTW",
+     "HYPE",
+     "ENA",
+     "PUMP",
+     "AAVE",
+     "UNI",
+     "LIT"
     ]
    },
    {
@@ -8579,8 +8644,8 @@
   ],
   "updated": {
    "unlocks": 1797144023,
-   "onchain": 1797160224,
-   "sectors": 1797162925,
+   "onchain": 1797163828,
+   "sectors": 1797163828,
    "listings": 1797160819,
    "fundamentals": 1797144024
   }
@@ -8619,6 +8684,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b21fc3eb55ae3043cfb3677a27b7242d71a8848db442e060e010d33c9191441f",
- "generated": "2026-12-13T12:05:22+00:00"
+ "digest": "e5d6702f1e90c7ef7434476a0e1cae3b41a74abdfc415288dcf8cf369b4ba465",
+ "generated": "2026-12-13T12:11:35+00:00"
 }
