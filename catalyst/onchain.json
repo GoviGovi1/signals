@@ -46,6 +46,14 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
+   "symbol": "BRUME"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
    "symbol": "CALYPSO"
   },
   {
@@ -54,14 +62,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "BRUME"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "LAURA"
+   "symbol": "ZK256"
   },
   {
    "chain": "Solana",
@@ -69,7 +70,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "ZK256"
+   "symbol": "TWO"
   },
   {
    "chain": "Solana",
@@ -84,15 +85,14 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "TWO"
+   "symbol": "PUNCH"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "PUNCH"
+   "symbol": "JOB"
   },
   {
    "chain": "Solana",
@@ -115,13 +115,6 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "JOB"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
    "symbol": "MIHAO"
   },
   {
@@ -134,17 +127,16 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "ADAM"
+   "symbol": "LAURA"
   },
   {
    "chain": "Solana",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "TRIPLET"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
@@ -152,6 +144,14 @@
     "24h volume under $250k"
    ],
    "symbol": "SI"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "ADAM"
   },
   {
    "chain": "Base",
@@ -177,9 +177,17 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
    "symbol": "LFI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "REPPO"
   },
   {
    "chain": "Base",
@@ -207,6 +215,13 @@
    "fails": [
     "24h volume under $250k"
    ],
+   "symbol": "SOGNI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
    "symbol": "NOCK"
   },
   {
@@ -219,16 +234,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "SOGNI"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "SURPLUS"
   },
   {
    "chain": "Base",
@@ -244,20 +259,6 @@
     "24h volume under $250k"
    ],
    "symbol": "FLOWER"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "REPPO"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "SURPLUS"
   },
   {
    "chain": "Base",
@@ -285,78 +286,80 @@
   {
    "chain": "BSC",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days",
+    "24h volume under $250k"
    ],
-   "symbol": "BTW"
+   "symbol": "RATS"
   },
   {
    "chain": "BSC",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "$BANANA"
+   "symbol": "BTW"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797178224,
+ "updated": 1797181823,
  "watchlist": [
   {
    "age_d": 474.2,
-   "atr": 0.09241541249979536,
-   "bar_ts": 1797174000000,
+   "atr": 0.09526156570582305,
+   "bar_ts": 1797177600000,
    "chain": "BSC",
-   "chg24h": -0.076,
-   "chg7d": 0.0,
-   "close": 6.32144882294901,
-   "ema20": 6.355491352486532,
-   "ema50": 6.352205522454302,
+   "chg24h": 1.251,
+   "chg7d": 0.7,
+   "close": 6.360540585454349,
+   "ema20": 6.355972231832415,
+   "ema50": 6.352533721262174,
    "fails": [],
    "gecko_id": "ark-3",
-   "liq": 58406396,
+   "liq": 58637644,
    "mcap": 0.0,
    "name": "ARK",
    "net": "bsc",
    "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "price": 6.33917254140864,
-   "rsi": 45.5,
+   "price": 6.39403107919626,
+   "rsi": 50.7,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
    "symbol": "ARK",
    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-   "trend_up": false,
+   "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "vol24h": 6157902
+   "vol24h": 6077524
   },
   {
    "age_d": 96.5,
-   "atr": 0.4359289605568198,
-   "bar_ts": 1797174000000,
+   "atr": 0.45335238507552494,
+   "bar_ts": 1797177600000,
    "chain": "BSC",
-   "chg24h": -0.391,
-   "chg7d": 1.2,
-   "close": 31.602306893362098,
-   "ema20": 31.68212316647337,
-   "ema50": 31.616996730081976,
+   "chg24h": 0.292,
+   "chg7d": 1.5,
+   "close": 31.780956349574595,
+   "ema20": 31.691535850548984,
+   "ema50": 31.623426047354528,
    "fails": [],
    "gecko_id": "ishares-china-large-cap-etf-ondo-tokenized",
-   "liq": 1232991,
-   "mcap": 3801192.91122925,
+   "liq": 1132772,
+   "mcap": 3835007.31156339,
    "name": "iShares China Large-Cap ETF (Ondo Tokenized)",
    "net": "bsc",
    "pool": "0x8768c8969e177575e37435b8295afa2dfb231c86",
-   "price": 31.6739590063054,
-   "rsi": 47.4,
+   "price": 31.9555222094296,
+   "rsi": 53.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "FXION",
    "token": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-   "trend_up": false,
+   "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x8768c8969e177575e37435b8295afa2dfb231c86",
-   "vol24h": 3545288
+   "vol24h": 3603513
   }
  ]
 }
