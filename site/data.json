@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0928,
-   "last_ts": "2026-12-13T21:05:20+00:00",
+   "last_ts": "2026-12-13T21:11:21+00:00",
    "move_pct": 0.22,
    "closed": false,
    "rsi": 35.8,
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15033,
-   "last_ts": "2026-12-13T21:05:20+00:00",
-   "move_pct": 0.76,
+   "last": 0.14982,
+   "last_ts": "2026-12-13T21:11:21+00:00",
+   "move_pct": 0.42,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8263,
-   "last_ts": "2026-12-13T21:05:20+00:00",
-   "move_pct": 1.45,
+   "last": 0.8266,
+   "last_ts": "2026-12-13T21:11:21+00:00",
+   "move_pct": 1.42,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04353,
-   "last_ts": "2026-12-13T21:05:20+00:00",
-   "move_pct": 0.88,
+   "last": 0.04351,
+   "last_ts": "2026-12-13T21:11:21+00:00",
+   "move_pct": 0.83,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -8025,42 +8025,44 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Ethereum",
-    "symbol": "CIRBTC",
-    "name": "Circle Wrapped Bitcoin",
-    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-    "price": 47851.3620154795,
-    "liq": 17945605,
-    "vol24h": 3357690,
-    "age_d": 88.8,
-    "chg24h": 0.222,
-    "chg7d": 2.8,
-    "mcap": 189198495.523122,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "Base",
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.344369175567723,
+    "liq": 717440,
+    "vol24h": 4582946,
+    "age_d": 52.7,
+    "chg24h": 0.855,
+    "chg7d": 5.0,
+    "mcap": 274613782.411428,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": true,
-    "rsi": 51.0,
-    "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b"
+    "rsi": 53.4,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    },
    {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.31532302911466,
-    "liq": 58212480,
-    "vol24h": 6138898,
-    "age_d": 474.4,
-    "chg24h": -0.5,
-    "chg7d": 1.2,
-    "mcap": 0.0,
+    "chain": "Ethereum",
+    "symbol": "PAXG",
+    "name": "Paxos Gold",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "price": 3698.60104093494,
+    "liq": 5976641,
+    "vol24h": 3044130,
+    "age_d": 417.3,
+    "chg24h": -0.357,
+    "chg7d": -1.4,
+    "mcap": 1617845344.76717,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 49.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 48.7,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
    }
   ],
   "onchain_checked": 87,
@@ -8148,28 +8150,6 @@
      "SPK",
      "COMP",
      "MORPHO"
-    ]
-   },
-   {
-    "id": "layer-2",
-    "name": "Layer 2",
-    "chg7d": 0.11,
-    "top": [
-     "OKB",
-     "MNT",
-     "ARB",
-     "POL",
-     "STX"
-    ],
-    "tracked": [
-     "STRK",
-     "OKB",
-     "ARB",
-     "OP",
-     "KAT",
-     "POL",
-     "STX",
-     "ZK"
     ]
    },
    {
@@ -8273,6 +8253,28 @@
      "RENDER",
      "LPT",
      "AR"
+    ]
+   },
+   {
+    "id": "layer-2",
+    "name": "Layer 2",
+    "chg7d": -0.32,
+    "top": [
+     "OKB",
+     "MNT",
+     "ARB",
+     "POL",
+     "STX"
+    ],
+    "tracked": [
+     "STRK",
+     "OKB",
+     "ARB",
+     "OP",
+     "KAT",
+     "POL",
+     "STX",
+     "ZK"
     ]
    },
    {
@@ -8627,8 +8629,8 @@
   ],
   "updated": {
    "unlocks": 1797187822,
-   "onchain": 1797192625,
-   "sectors": 1797195322,
+   "onchain": 1797196222,
+   "sectors": 1797196222,
    "listings": 1797194731,
    "fundamentals": 1797187823
   }
@@ -8667,6 +8669,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "c7cf80bbe6fc74db50e8a2df54955c1b280c80af06463d8de643ed8700ccfe82",
- "generated": "2026-12-13T21:05:22+00:00"
+ "digest": "46e94a6b3264b434487790c8bd629ad2518afb7ae1ea01c14154ac94637bb88b",
+ "generated": "2026-12-13T21:11:24+00:00"
 }
