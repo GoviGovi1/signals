@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0931,
-   "last_ts": "2026-12-13T12:55:24+00:00",
+   "last_ts": "2026-12-13T13:00:30+00:00",
    "move_pct": -0.11,
    "closed": false,
    "rsi": 35.8,
@@ -68,7 +68,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0039,
+   "funding_pct": -0.0037,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1511,
-   "last_ts": "2026-12-13T12:55:24+00:00",
-   "move_pct": 1.27,
+   "last": 0.15093,
+   "last_ts": "2026-12-13T13:00:30+00:00",
+   "move_pct": 1.16,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0083,
+   "funding_pct": -0.009,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07743,
-   "last_ts": "2026-12-13T12:55:24+00:00",
-   "move_pct": -0.44,
+   "last": 0.07736,
+   "last_ts": "2026-12-13T13:00:30+00:00",
+   "move_pct": -0.35,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -165,15 +165,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.027466806972714197,
-   "last_ts": "2026-12-13T12:55:24+00:00",
-   "move_pct": -5.35,
+   "last": 0.0275284556580578,
+   "last_ts": "2026-12-13T13:00:30+00:00",
+   "move_pct": -5.14,
    "closed": false,
    "rsi": 72.9,
    "trade_on": "On-chain spot (BSC DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
    "chart": null,
    "setup": null
+  },
+  {
+   "id": "LPT-PERP-1797163200",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 0.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.792 (3.2R away, 4h swing/swing)",
+    "Stop 0.85285 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.9% over 7d",
+    "OI +0% 24h",
+    "Sector: DePIN +5.9% 7d (leading, #3 of 20)",
+    "Track record: +0.7R on LPT in the last 45 days (backtest)"
+   ],
+   "coin": "LPT",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.8385,
+   "sl0": 0.8528538186211642,
+   "sl": 0.8528538186211642,
+   "tps": [
+    0.7930765363965875,
+    0.7740765363965874,
+    0.7597227177754232
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-13T13:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.8385,
+   "last_ts": "2026-12-13T13:00:30+00:00",
+   "move_pct": -0.0,
+   "closed": false,
+   "rsi": 33.5,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/LPT-PERP-1797163200.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
@@ -4820,7 +4865,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8685,6 +8730,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "5ebc86522c8cf31abd3188c682d64a916fd9f1997c39bc6e697c8ff052383558",
- "generated": "2026-12-13T12:55:29+00:00"
+ "digest": "47872c93ebd45ea9970cfb55ad77f9548b7f63289f93491e0360934913f469fe",
+ "generated": "2026-12-13T13:01:01+00:00"
 }
