@@ -26,7 +26,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0028,
+   "funding_pct": -0.0024,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03765,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": 3.36,
+   "last": 0.03743,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": 3.93,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15155,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": 0.81,
+   "last": 0.15055,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": 0.15,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -112,7 +112,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0011,
+   "funding_pct": -0.0014,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0944,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": -1.51,
+   "last": 0.0942,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": -1.29,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005949,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": 3.91,
+   "last": 0.00591,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": 3.23,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -208,9 +208,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0275,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": -0.04,
+   "last": 0.02753,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": -0.15,
    "closed": false,
    "rsi": 41.8,
    "trade_on": "Perps 1x",
@@ -240,7 +240,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": -0.0004,
+   "funding_pct": -0.0017,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -248,16 +248,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15237,
-   "last_ts": "2026-12-13T02:55:21+00:00",
-   "move_pct": 2.12,
+   "last": 0.14998,
+   "last_ts": "2026-12-13T03:00:36+00:00",
+   "move_pct": 0.52,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/PONS-PERP-HOT-20800.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "DATA-PERP-HOT-20800",
    "kind": "HOT",
@@ -281,25 +283,23 @@
    ],
    "lev": 1,
    "funding_pct": -0.3843,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-13T02:50:29+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06949,
-   "last_ts": "2026-12-13T02:55:21+00:00",
+   "closed_at": "2026-12-13T03:00:36+00:00",
+   "exit_price": 0.0670875287228884,
+   "result_r": -1.0,
+   "result_pct": -4.56,
+   "last": 0.06761,
+   "last_ts": "2026-12-13T03:00:36+00:00",
    "move_pct": -1.14,
-   "closed": false,
+   "closed": true,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; thin perp market, so 1x",
    "chart": "charts/DATA-PERP-HOT-20800.png",
    "setup": "HOT24"
-  }
- ],
- "closed": [
+  },
   {
    "id": "RAY-PERP-1796932800",
    "kind": "TA",
@@ -2049,7 +2049,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/NMR-SPOT-HOT-20796.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2853,61 +2853,17 @@
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ARIA-DEX-bsc-0x5d3a12c4-1796551200",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on BSC (GeckoTerminal), $6.6M volume 24h",
-    "Liquidity $2.1M, pool 474 days old",
-    "Safety: GoPlus had no data, be careful",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 73",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "BSC",
-   "token": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
-   "url": "https://www.geckoterminal.com/bsc/pools/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "coin": "ARIA",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 0.236700697272493,
-   "sl0": 0.22070408576693096,
-   "sl": 0.22070408576693096,
-   "tps": [
-    0.252697308778055,
-    0.26869392028361705,
-    0.2846905317891791
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-06T11:00:00+00:00",
-   "closed_at": "2026-12-06T12:15:23+00:00",
-   "exit_price": 0.22070408576693096,
-   "result_r": -1.0,
-   "result_pct": -6.76,
-   "last": 0.22284585699240297,
-   "last_ts": "2026-12-06T12:15:23+00:00",
-   "move_pct": -5.61,
-   "closed": true,
-   "rsi": 72.6,
-   "trade_on": "On-chain spot (BSC DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 486,
+   "trades": 487,
    "wins": 221,
-   "losses": 265,
-   "win_rate": 45.5,
-   "total_r": 37.73,
-   "avg_r": 0.078,
-   "total_pct": 136.48
+   "losses": 266,
+   "win_rate": 45.4,
+   "total_r": 36.73,
+   "avg_r": 0.075,
+   "total_pct": 131.92
   },
   "SPOT": {
    "trades": 150,
@@ -2919,13 +2875,13 @@
    "total_pct": -58.63
   },
   "PERP": {
-   "trades": 312,
+   "trades": 313,
    "wins": 158,
-   "losses": 154,
-   "win_rate": 50.6,
-   "total_r": 75.3,
-   "avg_r": 0.241,
-   "total_pct": 175.93
+   "losses": 155,
+   "win_rate": 50.5,
+   "total_r": 74.3,
+   "avg_r": 0.237,
+   "total_pct": 171.37
   },
   "DEX": {
    "trades": 24,
@@ -2938,13 +2894,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 137,
+    "trades": 138,
     "wins": 70,
-    "losses": 67,
-    "win_rate": 51.1,
-    "total_r": 4.44,
-    "avg_r": 0.032,
-    "total_pct": -20.12
+    "losses": 68,
+    "win_rate": 50.7,
+    "total_r": 3.44,
+    "avg_r": 0.025,
+    "total_pct": -24.68
    },
    "ONCHAIN": {
     "trades": 24,
@@ -3570,13 +3526,13 @@
     "total_pct": -4.39
    },
    "DATA": {
-    "trades": 7,
+    "trades": 8,
     "wins": 6,
-    "losses": 1,
-    "win_rate": 85.7,
-    "total_r": 8.54,
-    "avg_r": 1.221,
-    "total_pct": 30.47
+    "losses": 2,
+    "win_rate": 75.0,
+    "total_r": 7.54,
+    "avg_r": 0.943,
+    "total_pct": 25.91
    },
    "DGAI": {
     "trades": 4,
@@ -4929,7 +4885,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 7
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8789,6 +8745,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b148cd62ab6a2b6fb118a9a10330676665c2aa522510a5d806f2b385aa1190dd",
- "generated": "2026-12-13T02:55:24+00:00"
+ "digest": "76cb4ea4b0190cc27cc64e2966441da2e9866424392f05ac0f09b5d161ff6a0d",
+ "generated": "2026-12-13T03:01:06+00:00"
 }
