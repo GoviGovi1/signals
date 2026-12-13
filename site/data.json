@@ -26,7 +26,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0109,
+   "funding_pct": -0.0124,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03786,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": 2.82,
+   "last": 0.0376,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": 3.49,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14857,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": -1.17,
+   "last": 0.14762,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": -1.8,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0952,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": -2.37,
+   "last": 0.0947,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": -1.83,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006033,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": 5.38,
+   "last": 0.006,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": 4.8,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -208,9 +208,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02759,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": -0.36,
+   "last": 0.02762,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": -0.47,
    "closed": false,
    "rsi": 41.8,
    "trade_on": "Perps 1x",
@@ -240,7 +240,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": 0.0025,
+   "funding_pct": 0.0028,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -248,9 +248,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14946,
-   "last_ts": "2026-12-13T01:05:21+00:00",
-   "move_pct": 0.17,
+   "last": 0.15055,
+   "last_ts": "2026-12-13T01:11:25+00:00",
+   "move_pct": 0.9,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8104,42 +8104,44 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "AERO",
-    "name": "Aero",
-    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.339700753986819,
-    "liq": 707934,
-    "vol24h": 5349039,
-    "age_d": 51.9,
-    "chg24h": 1.736,
-    "chg7d": 8.8,
-    "mcap": 270941449.233926,
+    "chain": "Ethereum",
+    "symbol": "PAXG",
+    "name": "Paxos Gold",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "price": 3701.76151175467,
+    "liq": 5979547,
+    "vol24h": 3096643,
+    "age_d": 416.5,
+    "chg24h": 0.115,
+    "chg7d": -1.5,
+    "mcap": 1618979927.74591,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 53.5,
-    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
+    "rsi": 50.6,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
    },
    {
-    "chain": "Solana",
-    "symbol": "PUNCH",
-    "name": "\u30d1\u30f3\u30c1",
-    "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-    "price": 0.0023397864590208677,
-    "liq": 334391,
-    "vol24h": 2036802,
-    "age_d": 310.6,
-    "chg24h": -22.795,
-    "chg7d": 1208.8,
-    "mcap": 2339036.56122508,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "Arbitrum",
+    "symbol": "USDG",
+    "name": "Global Dollar",
+    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+    "price": 1.00023445799459,
+    "liq": 910654,
+    "vol24h": 5542667,
+    "age_d": 47.9,
+    "chg24h": -0.068,
+    "chg7d": -0.0,
+    "mcap": 2538456421.5466,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 45.4,
-    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    "rsi": 51.3,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
    }
   ],
   "onchain_checked": 86,
@@ -8231,28 +8233,6 @@
      "WOO",
      "MMT",
      "CRV"
-    ]
-   },
-   {
-    "id": "layer-2",
-    "name": "Layer 2",
-    "chg7d": 8.29,
-    "top": [
-     "OKB",
-     "MNT",
-     "ARB",
-     "POL",
-     "STX"
-    ],
-    "tracked": [
-     "STRK",
-     "OKB",
-     "ARB",
-     "OP",
-     "KAT",
-     "MERL",
-     "STX",
-     "AEVO"
     ]
    },
    {
@@ -8406,6 +8386,28 @@
      "KITE",
      "TAO",
      "UB"
+    ]
+   },
+   {
+    "id": "layer-2",
+    "name": "Layer 2",
+    "chg7d": 5.88,
+    "top": [
+     "OKB",
+     "MNT",
+     "ARB",
+     "POL",
+     "STX"
+    ],
+    "tracked": [
+     "STRK",
+     "OKB",
+     "ARB",
+     "OP",
+     "KAT",
+     "MERL",
+     "STX",
+     "AEVO"
     ]
    },
    {
@@ -8707,8 +8709,8 @@
   ],
   "updated": {
    "unlocks": 1797122423,
-   "onchain": 1797120622,
-   "sectors": 1797123323,
+   "onchain": 1797124225,
+   "sectors": 1797124225,
    "listings": 1797122728,
    "fundamentals": 1797122424
   }
@@ -8747,6 +8749,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3cf0cd6a451688dd761fc2c9263afc5aae96dd2b16c11b142fef3a863fe9a420",
- "generated": "2026-12-13T01:05:24+00:00"
+ "digest": "224bb901a6c8f225e043a11a5c7fb2d6825d3313d3f4cba4d2ffe55ecf270e0a",
+ "generated": "2026-12-13T01:11:28+00:00"
 }
