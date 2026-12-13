@@ -26,7 +26,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0007,
+   "funding_pct": -0.0002,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0373,
-   "last_ts": "2026-12-13T05:05:20+00:00",
-   "move_pct": 4.26,
+   "last": 0.03736,
+   "last_ts": "2026-12-13T05:11:23+00:00",
+   "move_pct": 4.11,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.15133,
-   "last_ts": "2026-12-13T05:05:20+00:00",
-   "move_pct": 0.67,
+   "last": 0.15155,
+   "last_ts": "2026-12-13T05:11:23+00:00",
+   "move_pct": 0.81,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -112,7 +112,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0066,
+   "funding_pct": -0.0044,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -121,7 +121,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0936,
-   "last_ts": "2026-12-13T05:05:20+00:00",
+   "last_ts": "2026-12-13T05:11:23+00:00",
    "move_pct": -0.65,
    "closed": false,
    "rsi": 35.8,
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005905,
-   "last_ts": "2026-12-13T05:05:20+00:00",
-   "move_pct": 3.14,
+   "last": 0.00592,
+   "last_ts": "2026-12-13T05:11:23+00:00",
+   "move_pct": 3.41,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -204,9 +204,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14948,
-   "last_ts": "2026-12-13T05:05:20+00:00",
-   "move_pct": 0.19,
+   "last": 0.15053,
+   "last_ts": "2026-12-13T05:11:23+00:00",
+   "move_pct": 0.89,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -236,7 +236,7 @@
     5.848
    ],
    "lev": 1,
-   "funding_pct": -0.3976,
+   "funding_pct": -0.3952,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T04:11:40+00:00",
@@ -244,9 +244,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 4.2902,
-   "last_ts": "2026-12-13T05:05:20+00:00",
-   "move_pct": -0.23,
+   "last": 4.2397,
+   "last_ts": "2026-12-13T05:11:23+00:00",
+   "move_pct": -1.4,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8100,23 +8100,23 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "AT",
-    "name": "APRO oracle Token",
-    "token": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
-    "price": 0.149176231874418,
-    "liq": 1293266,
-    "vol24h": 14369701,
-    "age_d": 416.1,
-    "chg24h": -1.722,
-    "chg7d": 273.4,
-    "mcap": 47273418.7526149,
+    "chain": "Base",
+    "symbol": "ANTC",
+    "name": "Anthropic, PBC",
+    "token": "0xb20000000000000000000016e38fd364d271ba28",
+    "price": 120.478919464936,
+    "liq": 789639,
+    "vol24h": 4712325,
+    "age_d": 23.6,
+    "chg24h": -0.097,
+    "chg7d": -5.4,
+    "mcap": 1596549.5605217,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 53.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x0022f0dcd574a1e646250eebd086781823434504"
+    "rsi": 50.7,
+    "url": "https://www.geckoterminal.com/base/pools/0x599c4225fe90214795a0be228d20d7680f8ced15"
    },
    {
     "chain": "Arbitrum",
@@ -8178,9 +8178,28 @@
     "trend_up": false,
     "rsi": 57.4,
     "url": "https://www.geckoterminal.com/eth/pools/0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "AKE",
+    "name": "AKE",
+    "token": "0x2c3a8ee94ddd97244a93bc48298f97d2c412f7db",
+    "price": 0.00056847955820103,
+    "liq": 255291,
+    "vol24h": 778512,
+    "age_d": 479.9,
+    "chg24h": -4.347,
+    "chg7d": 28.5,
+    "mcap": 12936595.712109,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 46.3,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x4d3bf29ba30f8bfe4624e7678709afa195689c5d"
    }
   ],
-  "onchain_checked": 87,
+  "onchain_checked": 56,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8268,28 +8287,6 @@
      "PNUT",
      "MEW",
      "BOME"
-    ]
-   },
-   {
-    "id": "exchange-based-tokens",
-    "name": "Exchange Based Tokens",
-    "chg7d": 6.13,
-    "top": [
-     "BNB",
-     "HYPE",
-     "LEO",
-     "WBT",
-     "UNI"
-    ],
-    "tracked": [
-     "BNB",
-     "HYPE",
-     "OKB",
-     "PUMP",
-     "UNI",
-     "WOO",
-     "MMT",
-     "CRV"
     ]
    },
    {
@@ -8400,6 +8397,28 @@
      "THETA",
      "IOTA",
      "ATH"
+    ]
+   },
+   {
+    "id": "exchange-based-tokens",
+    "name": "Exchange Based Tokens",
+    "chg7d": 4.12,
+    "top": [
+     "BNB",
+     "HYPE",
+     "LEO",
+     "WBT",
+     "UNI"
+    ],
+    "tracked": [
+     "BNB",
+     "HYPE",
+     "OKB",
+     "PUMP",
+     "UNI",
+     "WOO",
+     "MMT",
+     "CRV"
     ]
    },
    {
@@ -8745,8 +8764,8 @@
   ],
   "updated": {
    "unlocks": 1797122423,
-   "onchain": 1797135040,
-   "sectors": 1797137722,
+   "onchain": 1797138625,
+   "sectors": 1797138625,
    "listings": 1797137722,
    "fundamentals": 1797122424
   }
@@ -8785,6 +8804,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "7d663d8e746f5557ea47e92d6e7981ce81e16fb987b4fb8f0319886de7c6cbcb",
- "generated": "2026-12-13T05:05:24+00:00"
+ "digest": "c7e5f4a33c75be6e1506567d3e5546637c37c4d1e62414437d97f783f3b14ea7",
+ "generated": "2026-12-13T05:11:25+00:00"
 }
