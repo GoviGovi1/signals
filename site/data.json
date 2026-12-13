@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0923,
-   "last_ts": "2026-12-13T17:55:22+00:00",
-   "move_pct": 0.75,
+   "last": 0.0925,
+   "last_ts": "2026-12-13T18:00:35+00:00",
+   "move_pct": 0.54,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1505,
-   "last_ts": "2026-12-13T17:55:22+00:00",
-   "move_pct": 0.87,
+   "last": 0.15159,
+   "last_ts": "2026-12-13T18:00:35+00:00",
+   "move_pct": 1.6,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -113,7 +113,7 @@
     0.06658606870500901
    ],
    "lev": 1,
-   "funding_pct": -0.0063,
+   "funding_pct": -0.0046,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T12:00:00+00:00",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07779,
-   "last_ts": "2026-12-13T17:55:22+00:00",
-   "move_pct": -0.91,
+   "last": 0.0778,
+   "last_ts": "2026-12-13T18:00:35+00:00",
+   "move_pct": -0.92,
    "closed": false,
    "rsi": 38.6,
    "trade_on": "Perps 1x",
@@ -166,15 +166,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8323,
-   "last_ts": "2026-12-13T17:55:22+00:00",
-   "move_pct": 0.74,
+   "last": 0.8328,
+   "last_ts": "2026-12-13T18:00:35+00:00",
+   "move_pct": 0.68,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/LPT-PERP-1797163200.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "SKY-SPOT-1797181200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Retest of the 0.04213 breakout level held (13h after the break)",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next resistance 0.045418 (2.0R away, 4h swing/swing/volume node)",
+    "Stop 0.041951 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.3% over 7d",
+    "OI +8% 24h with breakout",
+    "Sector: Decentralized Finance DeFi -0.3% 7d (middle, #14 of 20)",
+    "Track record: +0.7R on SKY in the last 45 days (backtest)"
+   ],
+   "coin": "SKY",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.04315,
+   "sl0": 0.04200960868738705,
+   "sl": 0.04200960868738705,
+   "tps": [
+    0.045395900645237824,
+    0.04795536353487047,
+    0.049275106529948084
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-13T18:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.04318,
+   "last_ts": "2026-12-13T18:00:35+00:00",
+   "move_pct": 0.07,
+   "closed": false,
+   "rsi": 60.6,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/SKY-SPOT-1797181200.png",
+   "setup": "RETEST"
   }
  ],
  "closed": [
@@ -4834,7 +4879,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8680,6 +8725,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "737b0130e4b8f028d35a0a65e46981633ed8a45ad5891ea7dc6e23977d45fcfd",
- "generated": "2026-12-13T17:55:25+00:00"
+ "digest": "e0cacd94bbe73ab1e95fc4989d57074daa53813a1fd966852399014595611bd4",
+ "generated": "2026-12-13T18:01:12+00:00"
 }
