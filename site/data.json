@@ -26,7 +26,7 @@
     0.036291031712772565
    ],
    "lev": 1,
-   "funding_pct": -0.0024,
+   "funding_pct": -0.0022,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-11T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03711,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": 4.75,
+   "last": 0.03706,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": 4.88,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14941,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": -0.61,
+   "last": 0.15028,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": -0.03,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -112,7 +112,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": -0.0195,
+   "funding_pct": -0.0203,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0931,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": -0.11,
+   "last": 0.093,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": -0.0,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005843,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": 2.06,
+   "last": 0.005859,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": 2.34,
    "closed": false,
    "rsi": 60.1,
    "trade_on": "Spot",
@@ -208,9 +208,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02747,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": 0.07,
+   "last": 0.0275,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": -0.04,
    "closed": false,
    "rsi": 41.8,
    "trade_on": "Perps 1x",
@@ -240,7 +240,7 @@
     0.18301950699280006
    ],
    "lev": 1,
-   "funding_pct": 0.0011,
+   "funding_pct": 0.0016,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T00:00:38+00:00",
@@ -248,14 +248,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1461,
-   "last_ts": "2026-12-13T04:05:24+00:00",
-   "move_pct": -2.08,
+   "last": 0.14708,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": -1.42,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/PONS-PERP-HOT-20800.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "BTW-PERP-HOT-20800",
+   "kind": "HOT",
+   "score": 467.66,
+   "reasons": [
+    "24h hot mover +21% with volume spike (2.6x the prior 3 days)",
+    "24h volume $472.6M on the OKX perp book, listed 52 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 3.7840 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "BTW",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 4.3,
+   "sl0": 3.784,
+   "sl": 3.784,
+   "tps": [
+    4.816,
+    5.332,
+    5.848
+   ],
+   "lev": 1,
+   "funding_pct": -0.4022,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-13T04:11:40+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 4.3004,
+   "last_ts": "2026-12-13T04:11:40+00:00",
+   "move_pct": 0.01,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/BTW-PERP-HOT-20800.png",
    "setup": "HOT24"
   }
  ],
@@ -4885,7 +4925,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8100,42 +8140,84 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
+    "chain": "BSC",
+    "symbol": "AT",
+    "name": "APRO oracle Token",
+    "token": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+    "price": 0.149176231874418,
+    "liq": 1293266,
+    "vol24h": 14369701,
+    "age_d": 416.1,
+    "chg24h": -1.722,
+    "chg7d": 273.4,
+    "mcap": 47273418.7526149,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 53.6,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x0022f0dcd574a1e646250eebd086781823434504"
+   },
+   {
     "chain": "Arbitrum",
     "symbol": "USDG",
     "name": "Global Dollar",
     "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-    "price": 1.00054273469203,
-    "liq": 1003697,
-    "vol24h": 5494091,
+    "price": 1.00068464903058,
+    "liq": 1001317,
+    "vol24h": 5451438,
     "age_d": 48.0,
-    "chg24h": 0.154,
-    "chg7d": 0.1,
-    "mcap": 2539095483.30864,
+    "chg24h": -0.039,
+    "chg7d": 0.5,
+    "mcap": 2539598943.90796,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 51.1,
+    "rsi": 53.2,
     "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
    },
    {
-    "chain": "Solana",
-    "symbol": "PUNCH",
-    "name": "\u30d1\u30f3\u30c1",
-    "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-    "price": 0.0023621140359728916,
-    "liq": 334909,
-    "vol24h": 1788702,
-    "age_d": 310.8,
-    "chg24h": -15.286,
-    "chg7d": 1187.8,
-    "mcap": 2360026.08024762,
-    "safety": "ok",
-    "safety_notes": [],
+    "chain": "Arbitrum",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "price": 0.0988040379522372,
+    "liq": 1468055,
+    "vol24h": 3263915,
+    "age_d": 1367.1,
+    "chg24h": -3.461,
+    "chg7d": -2.5,
+    "mcap": 690760891.599053,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 45.5,
-    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    "rsi": 52.6,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+   },
+   {
+    "chain": "Ethereum",
+    "symbol": "MOG",
+    "name": "Mog Coin",
+    "token": "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+    "price": 5.33741689488251e-08,
+    "liq": 2945711,
+    "vol24h": 1523543,
+    "age_d": 1242.0,
+    "chg24h": 13.303,
+    "chg7d": -22.3,
+    "mcap": 20845922.0661814,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 57.4,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
    }
   ],
   "onchain_checked": 87,
@@ -8226,28 +8308,6 @@
      "PNUT",
      "MEW",
      "BOME"
-    ]
-   },
-   {
-    "id": "depin",
-    "name": "DePIN",
-    "chg7d": 6.36,
-    "top": [
-     "TAO",
-     "RENDER",
-     "BDX",
-     "BTT",
-     "FIL"
-    ],
-    "tracked": [
-     "FIL",
-     "TAO",
-     "GRASS",
-     "RENDER",
-     "SPACE",
-     "THETA",
-     "IOTA",
-     "ATH"
     ]
    },
    {
@@ -8358,6 +8418,28 @@
      "GALA",
      "BIGTIME",
      "FLOKI"
+    ]
+   },
+   {
+    "id": "depin",
+    "name": "DePIN",
+    "chg7d": 4.95,
+    "top": [
+     "TAO",
+     "RENDER",
+     "BDX",
+     "BTT",
+     "FIL"
+    ],
+    "tracked": [
+     "FIL",
+     "TAO",
+     "GRASS",
+     "RENDER",
+     "SPACE",
+     "THETA",
+     "IOTA",
+     "ATH"
     ]
    },
    {
@@ -8703,8 +8785,8 @@
   ],
   "updated": {
    "unlocks": 1797122423,
-   "onchain": 1797131426,
-   "sectors": 1797134117,
+   "onchain": 1797135040,
+   "sectors": 1797135040,
    "listings": 1797133830,
    "fundamentals": 1797122424
   }
@@ -8743,6 +8825,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "71791f7672a44f5f7308ff39dd38aa6d487b3beed96a7a8888671a067326ca78",
- "generated": "2026-12-13T04:05:26+00:00"
+ "digest": "48cbe2e25c3bbfc461ee34a1f15dc65befc80e74d60695f0017fa579e0a1f90a",
+ "generated": "2026-12-13T04:11:45+00:00"
 }

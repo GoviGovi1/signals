@@ -29,10 +29,24 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "PUNCH"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "FAUCAT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "HACKED"
   },
   {
    "chain": "Solana",
@@ -56,13 +70,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "TWO"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "HACKED"
   },
   {
    "chain": "Solana",
@@ -153,13 +160,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "NVDAC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "DRB"
@@ -167,7 +167,14 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
+   ],
+   "symbol": "NVDAC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
    ],
    "symbol": "LFI"
   },
@@ -190,6 +197,13 @@
    "fails": [
     "24h volume under $250k"
    ],
+   "symbol": "TIBBIR"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
    "symbol": "SURPLUS"
   },
   {
@@ -198,13 +212,6 @@
     "no DEX candles"
    ],
    "symbol": "VVV"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "TIBBIR"
   },
   {
    "chain": "Base",
@@ -231,9 +238,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "pool younger than 7 days"
    ],
-   "symbol": "AERO"
+   "symbol": "OPENAI"
   },
   {
    "chain": "Base",
@@ -245,9 +252,16 @@
   {
    "chain": "Base",
    "fails": [
-    "pool younger than 7 days"
+    "24h volume under $250k"
    ],
-   "symbol": "OPENAI"
+   "symbol": "AERO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -255,13 +269,6 @@
     "no DEX candles"
    ],
    "symbol": "ELSA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SPCXC"
   },
   {
    "chain": "Base",
@@ -285,37 +292,58 @@
     "liquidity under $250k"
    ],
    "symbol": "EVAA"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "BTW"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797131426,
+ "updated": 1797135040,
  "watchlist": [
   {
+   "age_d": 416.1,
+   "atr": 0.00801884800797359,
+   "bar_ts": 1797130800000,
+   "chain": "BSC",
+   "chg24h": -1.722,
+   "chg7d": 273.4,
+   "close": 0.149277832845646,
+   "ema20": 0.1492244941553167,
+   "ema50": 0.13291641619223593,
+   "fails": [],
+   "gecko_id": "apro",
+   "liq": 1293266,
+   "mcap": 47273418.7526149,
+   "name": "APRO oracle Token",
+   "net": "bsc",
+   "pool": "0x0022f0dcd574a1e646250eebd086781823434504",
+   "price": 0.149176231874418,
+   "rsi": 53.6,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "AT",
+   "token": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0x0022f0dcd574a1e646250eebd086781823434504",
+   "vol24h": 14369701
+  },
+  {
    "age_d": 48.0,
-   "atr": 0.002518456694026987,
-   "bar_ts": 1797127200000,
+   "atr": 0.002448421973504784,
+   "bar_ts": 1797130800000,
    "chain": "Arbitrum",
-   "chg24h": 0.154,
-   "chg7d": 0.1,
-   "close": 1.00054273469203,
-   "ema20": 1.0002397078635008,
-   "ema50": 1.0003615178510663,
+   "chg24h": -0.039,
+   "chg7d": 0.5,
+   "close": 1.0011193244667,
+   "ema20": 1.000323480876536,
+   "ema50": 1.000391271113267,
    "fails": [],
    "gecko_id": "global-dollar",
-   "liq": 1003697,
-   "mcap": 2539095483.30864,
+   "liq": 1001317,
+   "mcap": 2539598943.90796,
    "name": "Global Dollar",
    "net": "arbitrum",
    "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 1.00054273469203,
-   "rsi": 51.1,
+   "price": 1.00068464903058,
+   "rsi": 53.2,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "USDG",
@@ -323,35 +351,67 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 5494091
+   "vol24h": 5451438
   },
   {
-   "age_d": 310.8,
-   "atr": 0.00043360058315360464,
-   "bar_ts": 1797127200000,
-   "chain": "Solana",
-   "chg24h": -15.286,
-   "chg7d": 1187.8,
-   "close": 0.0022933954320709066,
-   "ema20": 0.0024980285939358044,
-   "ema50": 0.002365455812795457,
+   "age_d": 1367.1,
+   "atr": 0.0010832806840009273,
+   "bar_ts": 1797130800000,
+   "chain": "Arbitrum",
+   "chg24h": -3.461,
+   "chg7d": -2.5,
+   "close": 0.0986493722869496,
+   "ema20": 0.0982722085523798,
+   "ema50": 0.09849017632664457,
    "fails": [],
-   "gecko_id": "punch-2",
-   "liq": 334909,
-   "mcap": 2360026.08024762,
-   "name": "\u30d1\u30f3\u30c1",
-   "net": "solana",
-   "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "price": 0.0023621140359728916,
-   "rsi": 45.5,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "PUNCH",
-   "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "gecko_id": "arbitrum",
+   "liq": 1468055,
+   "mcap": 690760891.599053,
+   "name": "Arbitrum",
+   "net": "arbitrum",
+   "pool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+   "price": 0.0988040379522372,
+   "rsi": 52.6,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "ARB",
+   "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-   "vol24h": 1788702
+   "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a",
+   "vol24h": 3263915
+  },
+  {
+   "age_d": 1242.0,
+   "atr": 2.14729401779921e-09,
+   "bar_ts": 1797130800000,
+   "chain": "Ethereum",
+   "chg24h": 13.303,
+   "chg7d": -22.3,
+   "close": 5.128818019011029e-08,
+   "ema20": 4.738209527603715e-08,
+   "ema50": 5.20795867158434e-08,
+   "fails": [],
+   "gecko_id": "mog-coin",
+   "liq": 2945711,
+   "mcap": 20845922.0661814,
+   "name": "Mog Coin",
+   "net": "eth",
+   "pool": "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d",
+   "price": 5.33741689488251e-08,
+   "rsi": 57.4,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "MOG",
+   "token": "0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d",
+   "vol24h": 1523543
   }
  ]
 }
