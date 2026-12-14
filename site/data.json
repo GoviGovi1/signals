@@ -27,7 +27,7 @@
     0.7597227177754232
    ],
    "lev": 1,
-   "funding_pct": -0.0031,
+   "funding_pct": -0.0016,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T13:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8085,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 3.58,
+   "last": 0.8079,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 3.65,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04299,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": -0.37,
+   "last": 0.04298,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": -0.39,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02101,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 2.46,
+   "last": 0.02104,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 2.32,
    "closed": false,
    "rsi": 30.6,
    "trade_on": "Perps 1x",
@@ -160,7 +160,7 @@
     0.028985935452883103
    ],
    "lev": 1,
-   "funding_pct": 0.0002,
+   "funding_pct": -0.0005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -168,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03409,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 0.18,
+   "last": 0.03402,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 0.38,
    "closed": false,
    "rsi": 34.2,
    "trade_on": "Perps 1x",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001082,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 0.92,
+   "last": 0.001081,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 1.01,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -250,7 +250,7 @@
     0.006002251438042985
    ],
    "lev": 1,
-   "funding_pct": 0.0011,
+   "funding_pct": 0.002,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006898,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 0.61,
+   "last": 0.006891,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 0.71,
    "closed": false,
    "rsi": 37.1,
    "trade_on": "Perps 1x",
@@ -295,7 +295,7 @@
     0.05412616851891588
    ],
    "lev": 1,
-   "funding_pct": -0.0035,
+   "funding_pct": -0.0028,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -303,9 +303,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05973,
-   "last_ts": "2026-12-14T19:40:23+00:00",
-   "move_pct": 1.4,
+   "last": 0.05974,
+   "last_ts": "2026-12-14T19:45:24+00:00",
+   "move_pct": 1.39,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
@@ -8176,27 +8176,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "oracle",
-    "name": "Oracle",
-    "chg7d": 2.22,
-    "top": [
-     "LINK",
-     "PYTH",
-     "WIN",
-     "RED",
-     "TRB"
-    ],
-    "tracked": [
-     "LINK",
-     "AT",
-     "TRB",
-     "API3",
-     "PYTH",
-     "UMA",
-     "ZKP"
-    ]
-   },
-   {
     "id": "exchange-based-tokens",
     "name": "Exchange Based Tokens",
     "chg7d": 1.99,
@@ -8216,6 +8195,27 @@
      "CRO",
      "WOO",
      "CRV"
+    ]
+   },
+   {
+    "id": "oracle",
+    "name": "Oracle",
+    "chg7d": 1.13,
+    "top": [
+     "LINK",
+     "PYTH",
+     "WIN",
+     "RED",
+     "TRB"
+    ],
+    "tracked": [
+     "LINK",
+     "AT",
+     "TRB",
+     "API3",
+     "PYTH",
+     "UMA",
+     "ZKP"
     ]
    },
    {
@@ -8739,7 +8739,7 @@
   "updated": {
    "unlocks": 1797274225,
    "onchain": 1797275427,
-   "sectors": 1797276636,
+   "sectors": 1797277524,
    "listings": 1797274833,
    "fundamentals": 1797274227
   }
@@ -8778,6 +8778,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "bf0ca8974e9fd23432f28f82ff170a3b7e8ef1364c3ac53557d67fd21ff5177d",
- "generated": "2026-12-14T19:40:27+00:00"
+ "digest": "135587f077fd5904de55f97bfc8e768a8b731d7110ad7c83a5f0fe79c015eb3c",
+ "generated": "2026-12-14T19:45:29+00:00"
 }
