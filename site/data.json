@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8413,
-   "last_ts": "2026-12-14T07:20:25+00:00",
-   "move_pct": -0.33,
+   "last": 0.8377,
+   "last_ts": "2026-12-14T07:25:20+00:00",
+   "move_pct": 0.1,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,60 +80,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04346,
-   "last_ts": "2026-12-14T07:20:25+00:00",
-   "move_pct": 0.72,
+   "last": 0.04335,
+   "last_ts": "2026-12-14T07:25:20+00:00",
+   "move_pct": 0.46,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/SKY-SPOT-1797181200.png",
    "setup": "RETEST"
-  },
-  {
-   "id": "TIA-SPOT-1797213600",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.2415 (range 0.2297\u20130.2415) on 9.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next resistance 0.25323 (2.6R away, 4h swing/swing/volume node)",
-    "Stop 0.23966 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 7.4% over 7d",
-    "OI +0% 24h",
-    "Sector: Layer 1 -2.6% 7d (lagging, #19 of 20)",
-    "Track record: +0.1R on TIA in the last 45 days (backtest)"
-   ],
-   "coin": "TIA",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.2438,
-   "sl0": 0.24005232317813538,
-   "sl": 0.24005232317813538,
-   "tps": [
-    0.25318953086425317,
-    0.2642732081569003,
-    0.2680208849787649
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-14T03:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.2432,
-   "last_ts": "2026-12-14T07:20:25+00:00",
-   "move_pct": -0.25,
-   "closed": false,
-   "rsi": 70.8,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/TIA-SPOT-1797213600.png",
-   "setup": "RANGE_BREAK"
   },
   {
    "id": "SAPIEN-PERP-HOT-20801",
@@ -157,7 +112,7 @@
     0.051105259771712444
    ],
    "lev": 1,
-   "funding_pct": -0.2735,
+   "funding_pct": -0.3042,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-14T04:00:28+00:00",
@@ -165,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04843,
-   "last_ts": "2026-12-14T07:20:25+00:00",
-   "move_pct": 13.53,
+   "last": 0.05032,
+   "last_ts": "2026-12-14T07:25:20+00:00",
+   "move_pct": 17.96,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -210,7 +165,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 23.516189643623196,
-   "last_ts": "2026-12-14T07:20:25+00:00",
+   "last_ts": "2026-12-14T07:25:20+00:00",
    "move_pct": -0.58,
    "closed": false,
    "rsi": 59.1,
@@ -221,6 +176,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "TIA-SPOT-1797213600",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.2415 (range 0.2297\u20130.2415) on 9.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next resistance 0.25323 (2.6R away, 4h swing/swing/volume node)",
+    "Stop 0.23966 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.4% over 7d",
+    "OI +0% 24h",
+    "Sector: Layer 1 -2.6% 7d (lagging, #19 of 20)",
+    "Track record: +0.1R on TIA in the last 45 days (backtest)"
+   ],
+   "coin": "TIA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.2438,
+   "sl0": 0.24005232317813538,
+   "sl": 0.24005232317813538,
+   "tps": [
+    0.25318953086425317,
+    0.2642732081569003,
+    0.2680208849787649
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-14T03:00:00+00:00",
+   "closed_at": "2026-12-14T07:25:20+00:00",
+   "exit_price": 0.24005232317813538,
+   "result_r": -1.0,
+   "result_pct": -1.54,
+   "last": 0.2372,
+   "last_ts": "2026-12-14T07:25:20+00:00",
+   "move_pct": -0.25,
+   "closed": true,
+   "rsi": 70.8,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/TIA-SPOT-1797213600.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "PROVE-PERP-1797055200",
    "kind": "TA",
@@ -1958,7 +1958,7 @@
    "rsi": 42.9,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/FARTCOIN-PERP-1796724000.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2788,70 +2788,26 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "PROS-SPOT-1796727600",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke the 20-hour high on 4.2x volume",
-    "Timeframes: 1d down, 4h up, 4h structure mixed",
-    "Next resistance 0.67871 (4.4R away, 4h swing/swing/volume node)",
-    "Stop 0.60066 (structure); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 14.4% over 7d",
-    "OI +9% 24h with breakout",
-    "Track record: +1.4R on PROS in the last 45 days (backtest)"
-   ],
-   "coin": "PROS",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.6157,
-   "sl0": 0.6012440762979718,
-   "sl": 0.6012440762979718,
-   "tps": [
-    0.6780724140170719,
-    0.6925283377191002,
-    0.7069842614211284
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-08T12:00:00+00:00",
-   "closed_at": "2026-12-09T03:30:27+00:00",
-   "exit_price": 0.6012440762979718,
-   "result_r": -1.0,
-   "result_pct": -2.35,
-   "last": 0.6019,
-   "last_ts": "2026-12-09T03:30:27+00:00",
-   "move_pct": -1.56,
-   "closed": true,
-   "rsi": 74.0,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 504,
+   "trades": 505,
    "wins": 224,
-   "losses": 280,
+   "losses": 281,
    "win_rate": 44.4,
-   "total_r": 25.41,
-   "avg_r": 0.05,
-   "total_pct": 67.5
+   "total_r": 24.41,
+   "avg_r": 0.048,
+   "total_pct": 65.96
   },
   "SPOT": {
-   "trades": 155,
+   "trades": 156,
    "wins": 52,
-   "losses": 103,
-   "win_rate": 33.5,
-   "total_r": -38.81,
-   "avg_r": -0.25,
-   "total_pct": -76.78
+   "losses": 104,
+   "win_rate": 33.3,
+   "total_r": -39.81,
+   "avg_r": -0.255,
+   "total_pct": -78.32
   },
   "PERP": {
    "trades": 323,
@@ -2891,13 +2847,13 @@
     "total_pct": 10.66
    },
    "TA": {
-    "trades": 335,
+    "trades": 336,
     "wins": 142,
-    "losses": 193,
-    "win_rate": 42.4,
-    "total_r": 31.21,
-    "avg_r": 0.093,
-    "total_pct": 129.08
+    "losses": 194,
+    "win_rate": 42.3,
+    "total_r": 30.21,
+    "avg_r": 0.09,
+    "total_pct": 127.54
    }
   },
   "coins": {
@@ -4594,13 +4550,13 @@
     "total_pct": 2.03
    },
    "TIA": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": 1.25,
-    "avg_r": 0.625,
-    "total_pct": 7.81
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": 0.25,
+    "avg_r": 0.083,
+    "total_pct": 6.27
    },
    "TRB": {
     "trades": 1,
@@ -4891,7 +4847,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8359,6 +8315,28 @@
     ]
    },
    {
+    "id": "meme-token",
+    "name": "Meme Token",
+    "chg7d": -1.5,
+    "top": [
+     "DOGE",
+     "SHIB",
+     "PEPE",
+     "M",
+     "\u5e01\u5b89\u4eba\u751f"
+    ],
+    "tracked": [
+     "DOGE",
+     "PEPE",
+     "TRUMP",
+     "FARTCOIN",
+     "PENGU",
+     "SHIB",
+     "CASHCAT",
+     "USELESS"
+    ]
+   },
+   {
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "chg7d": -1.55,
@@ -8400,28 +8378,6 @@
      "BOME",
      "WIF",
      "PNUT"
-    ]
-   },
-   {
-    "id": "meme-token",
-    "name": "Meme Token",
-    "chg7d": -2.15,
-    "top": [
-     "DOGE",
-     "SHIB",
-     "PEPE",
-     "M",
-     "\u5e01\u5b89\u4eba\u751f"
-    ],
-    "tracked": [
-     "DOGE",
-     "PEPE",
-     "TRUMP",
-     "FARTCOIN",
-     "PENGU",
-     "SHIB",
-     "CASHCAT",
-     "USELESS"
     ]
    },
    {
@@ -8646,7 +8602,7 @@
   "updated": {
    "unlocks": 1797231023,
    "onchain": 1797232224,
-   "sectors": 1797232224,
+   "sectors": 1797233120,
    "listings": 1797232825,
    "fundamentals": 1797231025
   }
@@ -8685,6 +8641,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "aecbd93d71e30f3db231a61fefcc7976c604994fd349aae6607b8123fd07125f",
- "generated": "2026-12-14T07:20:30+00:00"
+ "digest": "ca29f2a015d6b48c9e042411059134f539d9939e307aee1f262373ad2cdfa973",
+ "generated": "2026-12-14T07:25:26+00:00"
 }
