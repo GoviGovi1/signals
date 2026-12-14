@@ -37,7 +37,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0929,
-   "last_ts": "2026-12-14T01:55:22+00:00",
+   "last_ts": "2026-12-14T02:00:34+00:00",
    "move_pct": 0.11,
    "closed": false,
    "rsi": 35.8,
@@ -45,46 +45,6 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/PROVE-PERP-1797055200.png",
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "PONS-PERP-HOT-20800",
-   "kind": "HOT",
-   "score": 454.57,
-   "reasons": [
-    "24h hot mover +25% with volume spike (2.3x the prior 3 days)",
-    "24h volume $83.4M on the OKX perp book, listed 99 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.13793 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "PONS",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.1492,
-   "sl0": 0.13792683100239997,
-   "sl": 0.13792683100239997,
-   "tps": [
-    0.16047316899760003,
-    0.17174633799520003,
-    0.18301950699280006
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-13T00:00:38+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.14104,
-   "last_ts": "2026-12-14T01:55:22+00:00",
-   "move_pct": -5.47,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
-   "chart": "charts/PONS-PERP-HOT-20800.png",
-   "setup": "HOT24"
   },
   {
    "id": "LPT-PERP-1797163200",
@@ -121,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8268,
-   "last_ts": "2026-12-14T01:55:22+00:00",
-   "move_pct": 1.4,
+   "last": 0.8241,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": 1.72,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -166,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04336,
-   "last_ts": "2026-12-14T01:55:22+00:00",
-   "move_pct": 0.49,
+   "last": 0.04332,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": 0.39,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -203,7 +163,7 @@
     0.006699807182760207
    ],
    "lev": 1,
-   "funding_pct": 0.005,
+   "funding_pct": 0.003,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T23:00:00+00:00",
@@ -211,9 +171,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007014,
-   "last_ts": "2026-12-14T01:55:22+00:00",
-   "move_pct": -0.27,
+   "last": 0.006996,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": -0.01,
    "closed": false,
    "rsi": 39.2,
    "trade_on": "Perps 1x",
@@ -251,18 +211,103 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01091,
-   "last_ts": "2026-12-14T01:55:22+00:00",
-   "move_pct": 4.2,
+   "last": 0.01066,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": 1.81,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
    "chart": "charts/PROMPT-SPOT-HOT-20801.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "BNB-PERP-1797210000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 1.3x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next support 435.29 (2.1R away, 4h swing/swing)",
+    "Stop 451.10 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 4.2% over 7d",
+    "OI +4% 24h",
+    "Sector: Exchange Based Tokens -0.3% 7d (middle, #11 of 20)",
+    "Track record: +0.6R on BNB in the last 45 days (backtest)"
+   ],
+   "coin": "BNB",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 445.96,
+   "sl0": 451.10438572504296,
+   "sl": 451.10438572504296,
+   "tps": [
+    435.6740107475601,
+    420.54932892937825,
+    415.40494320433527
+   ],
+   "lev": 3,
+   "funding_pct": -0.0007,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T02:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 446.47,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": -0.11,
+   "closed": false,
+   "rsi": 35.6,
+   "trade_on": "Perps 3x",
+   "market_reason": "shorts need perps; 3x keeps liquidation 3x+ further away than the stop",
+   "chart": "charts/BNB-PERP-1797210000.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
+  {
+   "id": "PONS-PERP-HOT-20800",
+   "kind": "HOT",
+   "score": 454.57,
+   "reasons": [
+    "24h hot mover +25% with volume spike (2.3x the prior 3 days)",
+    "24h volume $83.4M on the OKX perp book, listed 99 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.13793 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "PONS",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.1492,
+   "sl0": 0.13792683100239997,
+   "sl": 0.13792683100239997,
+   "tps": [
+    0.16047316899760003,
+    0.17174633799520003,
+    0.18301950699280006
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-13T00:00:38+00:00",
+   "closed_at": "2026-12-14T02:00:34+00:00",
+   "exit_price": 0.13792683100239997,
+   "result_r": -1.0,
+   "result_pct": -7.56,
+   "last": 0.1371,
+   "last_ts": "2026-12-14T02:00:34+00:00",
+   "move_pct": -5.47,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
+   "chart": "charts/PONS-PERP-HOT-20800.png",
+   "setup": "HOT24"
+  },
   {
    "id": "KAIA-SPOT-HOT-20801",
    "kind": "HOT",
@@ -1998,7 +2043,7 @@
    "rsi": 63.3,
    "trade_on": "On-chain spot (Ethereum DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/CIRBTC-DEX-eth-0x72dfb2e4-1796803200.png",
+   "chart": null,
    "setup": null
   },
   {
@@ -2827,61 +2872,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "ZRO-PERP-1796738400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke down from a 2-day range at 0.6419 (range 0.6419\u20130.7232) on 0.7x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 0.5972 (2.4R away, 4h swing/swing)",
-    "Stop 0.65096 (above the breakdown level); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 21.2% over 7d",
-    "OI +3% 24h",
-    "Track record: +0.2R on ZRO in the last 45 days (backtest)"
-   ],
-   "coin": "ZRO",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.6352,
-   "sl0": 0.6509569734881097,
-   "sl": 0.6509569734881097,
-   "tps": [
-    0.5994642433720274,
-    0.5837072698839177,
-    0.5679502963958081
-   ],
-   "lev": 1,
-   "funding_pct": -0.0084,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-08T15:00:00+00:00",
-   "closed_at": "2026-12-08T16:45:38+00:00",
-   "exit_price": 0.6509569734881097,
-   "result_r": -1.0,
-   "result_pct": -2.48,
-   "last": 0.6502,
-   "last_ts": "2026-12-08T16:45:38+00:00",
-   "move_pct": -1.79,
-   "closed": true,
-   "rsi": 31.0,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 499,
+   "trades": 500,
    "wins": 224,
-   "losses": 275,
-   "win_rate": 44.9,
-   "total_r": 30.07,
-   "avg_r": 0.06,
-   "total_pct": 93.71
+   "losses": 276,
+   "win_rate": 44.8,
+   "total_r": 29.07,
+   "avg_r": 0.058,
+   "total_pct": 86.15
   },
   "SPOT": {
    "trades": 154,
@@ -2893,13 +2894,13 @@
    "total_pct": -64.78
   },
   "PERP": {
-   "trades": 319,
+   "trades": 320,
    "wins": 160,
-   "losses": 159,
-   "win_rate": 50.2,
-   "total_r": 72.12,
-   "avg_r": 0.226,
-   "total_pct": 147.83
+   "losses": 160,
+   "win_rate": 50.0,
+   "total_r": 71.12,
+   "avg_r": 0.222,
+   "total_pct": 140.27
   },
   "DEX": {
    "trades": 26,
@@ -2912,13 +2913,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 141,
+    "trades": 142,
     "wins": 70,
-    "losses": 71,
-    "win_rate": 49.6,
-    "total_r": 0.44,
-    "avg_r": 0.003,
-    "total_pct": -52.68
+    "losses": 72,
+    "win_rate": 49.3,
+    "total_r": -0.56,
+    "avg_r": -0.004,
+    "total_pct": -60.24
    },
    "ONCHAIN": {
     "trades": 26,
@@ -4345,13 +4346,13 @@
     "total_pct": 9.44
    },
    "PONS": {
-    "trades": 4,
+    "trades": 5,
     "wins": 2,
-    "losses": 2,
-    "win_rate": 50.0,
-    "total_r": 2.8,
-    "avg_r": 0.699,
-    "total_pct": 2.38
+    "losses": 3,
+    "win_rate": 40.0,
+    "total_r": 1.8,
+    "avg_r": 0.359,
+    "total_pct": -5.18
    },
    "POR": {
     "trades": 1,
@@ -8659,7 +8660,7 @@
    "unlocks": 1797209423,
    "onchain": 1797210628,
    "sectors": 1797213322,
-   "listings": 1797210033,
+   "listings": 1797213634,
    "fundamentals": 1797209423
   }
  },
@@ -8697,6 +8698,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "100093c70d8905e7347df8a4ebc84157b29234f4fd0acfec8c4d65a4bcf438d4",
- "generated": "2026-12-14T01:55:26+00:00"
+ "digest": "ff8b53bb447d6daa8bf8f39fafa2aaa343b2d133d5764856b76f7f867e9ddefd",
+ "generated": "2026-12-14T02:01:05+00:00"
 }
