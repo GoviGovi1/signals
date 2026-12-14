@@ -27,7 +27,7 @@
     0.7597227177754232
    ],
    "lev": 1,
-   "funding_pct": -0.0181,
+   "funding_pct": -0.0164,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T13:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8084,
-   "last_ts": "2026-12-14T16:55:22+00:00",
-   "move_pct": 3.59,
+   "last": 0.8105,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": 3.34,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04276,
-   "last_ts": "2026-12-14T16:55:22+00:00",
-   "move_pct": -0.9,
+   "last": 0.04283,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": -0.74,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -116,7 +116,7 @@
     0.020308088608943016
    ],
    "lev": 1,
-   "funding_pct": 0.0049,
+   "funding_pct": 0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T11:00:00+00:00",
@@ -124,15 +124,194 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02098,
-   "last_ts": "2026-12-14T16:55:22+00:00",
-   "move_pct": 2.6,
+   "last": 0.02104,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": 2.32,
    "closed": false,
    "rsi": 30.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/SLX-PERP-1797242400.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "ZAMA-PERP-1797264000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 1.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "No support below in the last 50 days",
+    "Stop 0.035871 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 23.9% over 7d",
+    "OI +1% 24h",
+    "Track record: +2.0R on ZAMA in the last 45 days (backtest)"
+   ],
+   "coin": "ZAMA",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.03415,
+   "sl0": 0.035871354849038965,
+   "sl": 0.035871354849038965,
+   "tps": [
+    0.032428645150961034,
+    0.03070729030192207,
+    0.028985935452883103
+   ],
+   "lev": 1,
+   "funding_pct": -0.0035,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.03424,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": -0.26,
+   "closed": false,
+   "rsi": 34.2,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/ZAMA-PERP-1797264000.png",
+   "setup": "BREAKOUT20"
+  },
+  {
+   "id": "GALA-PERP-1797264000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke down from a 4-day range at 0.001096 (range 0.001096\u20130.001164) on 3.7x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 0.001004 (4.1R away, 4h swing/swing)",
+    "Stop 0.0011137 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 8.7% over 7d",
+    "OI +2% 24h",
+    "Sector: Gaming +0.0% 7d (middle, #7 of 20)",
+    "Track record: +1.3R on GALA in the last 45 days (backtest)"
+   ],
+   "coin": "GALA",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.001092,
+   "sl0": 0.0011137090262015815,
+   "sl": 0.0011137090262015815,
+   "tps": [
+    0.0010056281769651185,
+    0.0009856281769651187,
+    0.0009639191507635372
+   ],
+   "lev": 1,
+   "funding_pct": 0.01,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.001092,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": -0.0,
+   "closed": false,
+   "rsi": 29.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/GALA-PERP-1797264000.png",
+   "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "W-PERP-1797264000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 3.2x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 0.00635 (3.3R away, 4h swing/swing)",
+    "Stop 0.0071201 (structure); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.9% over 7d",
+    "OI +2% 24h",
+    "Sector: Interoperability -1.5% 7d (middle, #14 of 20)",
+    "Track record: +1.6R on W in the last 45 days (backtest)"
+   ],
+   "coin": "W",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.00694,
+   "sl0": 0.00712005887737025,
+   "sl": 0.00712005887737025,
+   "tps": [
+    0.006362369192783484,
+    0.0061823103154132345,
+    0.006002251438042985
+   ],
+   "lev": 1,
+   "funding_pct": -0.0076,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.006947,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": -0.1,
+   "closed": false,
+   "rsi": 37.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/W-PERP-1797264000.png",
+   "setup": "BREAKOUT20"
+  },
+  {
+   "id": "POL-PERP-1797264000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed below the last swing low 0.06071, after a lower high",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.05674 (3.3R away, 4h swing/swing)",
+    "Stop 0.061733 (structure); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 1.6% over 7d",
+    "OI +0% 24h",
+    "Sector: Zero Knowledge ZK -0.5% 7d (middle, #11 of 20)",
+    "Track record: +0.8R on POL in the last 45 days (backtest)"
+   ],
+   "coin": "POL",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.06058,
+   "sl0": 0.06173326018439048,
+   "sl": 0.06173326018439048,
+   "tps": [
+    0.05681942870330635,
+    0.055279428703306356,
+    0.05412616851891588
+   ],
+   "lev": 1,
+   "funding_pct": -0.0064,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.0606,
+   "last_ts": "2026-12-14T17:00:41+00:00",
+   "move_pct": -0.03,
+   "closed": false,
+   "rsi": 35.6,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/POL-PERP-1797264000.png",
+   "setup": "BOS"
   }
  ],
  "closed": [
@@ -4820,7 +4999,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8207,6 +8386,28 @@
     ]
    },
    {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": -0.53,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
+     "ZEC"
+    ]
+   },
+   {
     "id": "decentralized-finance-defi",
     "name": "Decentralized Finance DeFi",
     "chg7d": -0.86,
@@ -8285,28 +8486,6 @@
      "POL",
      "STX",
      "ZK"
-    ]
-   },
-   {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": -2.86,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "BTC",
-     "ETH",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
-     "ZEC"
     ]
    },
    {
@@ -8542,7 +8721,7 @@
   "updated": {
    "unlocks": 1797252624,
    "onchain": 1797264624,
-   "sectors": 1797266721,
+   "sectors": 1797267640,
    "listings": 1797267322,
    "fundamentals": 1797252625
   }
@@ -8581,6 +8760,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "45bff3dde320e0f72f135ae61d59af946c1a35cd38a2a6c67941262ada623616",
- "generated": "2026-12-14T16:55:25+00:00"
+ "digest": "0e12523dd5764060e06afa17ee759c9107db3bd543d47e210a96159035dc37fe",
+ "generated": "2026-12-14T17:01:28+00:00"
 }
