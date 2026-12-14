@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8244,
-   "last_ts": "2026-12-14T10:20:28+00:00",
-   "move_pct": 1.68,
+   "last": 0.822,
+   "last_ts": "2026-12-14T10:25:21+00:00",
+   "move_pct": 1.97,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,59 +80,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04286,
-   "last_ts": "2026-12-14T10:20:28+00:00",
-   "move_pct": -0.67,
+   "last": 0.04293,
+   "last_ts": "2026-12-14T10:25:21+00:00",
+   "move_pct": -0.51,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/SKY-SPOT-1797181200.png",
    "setup": "RETEST"
-  },
-  {
-   "id": "VVV-DEX-base-0xacfe6019-1797228000",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Base (GeckoTerminal), $2.7M volume 24h",
-    "Liquidity $3.3M, pool 53 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 59",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Base",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "coin": "VVV",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 23.6542267177986,
-   "sl0": 23.019291813893282,
-   "sl": 23.019291813893282,
-   "tps": [
-    24.28916162170392,
-    24.924096525609233,
-    25.55903142951455
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-14T07:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 23.0577938680211,
-   "last_ts": "2026-12-14T10:20:28+00:00",
-   "move_pct": -2.52,
-   "closed": false,
-   "rsi": 59.1,
-   "trade_on": "On-chain spot (Base DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/VVV-DEX-base-0xacfe6019-1797228000.png",
-   "setup": null
   },
   {
    "id": "MORPHO-SPOT-1797235200",
@@ -170,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.3464,
-   "last_ts": "2026-12-14T10:20:28+00:00",
-   "move_pct": -1.6,
+   "last": 1.3517,
+   "last_ts": "2026-12-14T10:25:21+00:00",
+   "move_pct": -1.21,
    "closed": false,
    "rsi": 70.7,
    "trade_on": "Spot",
@@ -182,6 +138,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "VVV-DEX-base-0xacfe6019-1797228000",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on Base (GeckoTerminal), $2.7M volume 24h",
+    "Liquidity $3.3M, pool 53 days old",
+    "Safety: GoPlus OK",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 59",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "Base",
+   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
+   "coin": "VVV",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 23.6542267177986,
+   "sl0": 23.019291813893282,
+   "sl": 23.019291813893282,
+   "tps": [
+    24.28916162170392,
+    24.924096525609233,
+    25.55903142951455
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-14T07:00:00+00:00",
+   "closed_at": "2026-12-14T10:25:21+00:00",
+   "exit_price": 23.019291813893282,
+   "result_r": -1.0,
+   "result_pct": -2.68,
+   "last": 22.963909501037598,
+   "last_ts": "2026-12-14T10:25:21+00:00",
+   "move_pct": -2.52,
+   "closed": true,
+   "rsi": 59.1,
+   "trade_on": "On-chain spot (Base DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": "charts/VVV-DEX-base-0xacfe6019-1797228000.png",
+   "setup": null
+  },
   {
    "id": "SAPIEN-PERP-HOT-20801",
    "kind": "HOT",
@@ -1915,7 +1915,7 @@
    "rsi": 60.4,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/ESP-PERP-1796907600.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2754,57 +2754,17 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "NMR-SPOT-HOT-20796",
-   "kind": "HOT",
-   "score": 862.46,
-   "reasons": [
-    "24h hot mover +23% with volume spike (17.3x the prior 3 days)",
-    "24h volume $1.4M on the OKX spot book, listed 2140 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 7.0281 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "NMR",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 7.712,
-   "sl0": 7.028123591368047,
-   "sl": 7.712,
-   "tps": [
-    8.395876408631953,
-    9.079752817263905,
-    9.763629225895858
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-09T00:00:34+00:00",
-   "closed_at": "2026-12-09T04:06:22+00:00",
-   "exit_price": 7.712,
-   "result_r": 0.25,
-   "result_pct": 2.22,
-   "last": 7.778,
-   "last_ts": "2026-12-09T04:06:22+00:00",
-   "move_pct": 1.09,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 506,
+   "trades": 507,
    "wins": 225,
-   "losses": 281,
-   "win_rate": 44.5,
-   "total_r": 26.66,
-   "avg_r": 0.053,
-   "total_pct": 80.81
+   "losses": 282,
+   "win_rate": 44.4,
+   "total_r": 25.66,
+   "avg_r": 0.051,
+   "total_pct": 78.13
   },
   "SPOT": {
    "trades": 156,
@@ -2825,13 +2785,13 @@
    "total_pct": 148.47
   },
   "DEX": {
-   "trades": 26,
+   "trades": 27,
    "wins": 12,
-   "losses": 14,
-   "win_rate": 46.2,
-   "total_r": -4.24,
-   "avg_r": -0.163,
-   "total_pct": 10.66
+   "losses": 15,
+   "win_rate": 44.4,
+   "total_r": -5.24,
+   "avg_r": -0.194,
+   "total_pct": 7.98
   },
   "kinds": {
    "HOT": {
@@ -2844,13 +2804,13 @@
     "total_pct": -57.39
    },
    "ONCHAIN": {
-    "trades": 26,
+    "trades": 27,
     "wins": 12,
-    "losses": 14,
-    "win_rate": 46.2,
-    "total_r": -4.24,
-    "avg_r": -0.163,
-    "total_pct": 10.66
+    "losses": 15,
+    "win_rate": 44.4,
+    "total_r": -5.24,
+    "avg_r": -0.194,
+    "total_pct": 7.98
    },
    "TA": {
     "trades": 336,
@@ -4655,13 +4615,13 @@
     "total_pct": -2.82
    },
    "VVV": {
-    "trades": 2,
+    "trades": 3,
     "wins": 2,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 0.58,
-    "avg_r": 0.291,
-    "total_pct": 2.87
+    "losses": 1,
+    "win_rate": 66.7,
+    "total_r": -0.42,
+    "avg_r": -0.139,
+    "total_pct": 0.19
    },
    "W": {
     "trades": 2,
@@ -4862,7 +4822,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8643,6 +8603,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f0c3ef66d0cc5abe1932d3da3c5dc9308426eddca5dbc6114ac227ef37b18cb6",
- "generated": "2026-12-14T10:20:34+00:00"
+ "digest": "fa3bdcfe12bf05339835f65362c6368200594789e2575a20d46294296f14733a",
+ "generated": "2026-12-14T10:25:27+00:00"
 }
