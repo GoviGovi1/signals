@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0932,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": -0.22,
+   "last": 0.0933,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": -0.32,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14579,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": -2.29,
+   "last": 0.14547,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": -2.5,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -121,9 +121,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8268,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": 1.4,
+   "last": 0.8261,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": 1.48,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04368,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": 1.23,
+   "last": 0.04364,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": 1.14,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -203,7 +203,7 @@
     0.006699807182760207
    ],
    "lev": 1,
-   "funding_pct": 0.0014,
+   "funding_pct": 0.0015,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-13T23:00:00+00:00",
@@ -211,9 +211,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006995,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": -0.0,
+   "last": 0.006996,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": -0.01,
    "closed": false,
    "rsi": 39.2,
    "trade_on": "Perps 1x",
@@ -251,14 +251,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0099,
-   "last_ts": "2026-12-14T00:05:22+00:00",
-   "move_pct": -5.44,
+   "last": 0.00983,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": -6.11,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
    "chart": "charts/PROMPT-SPOT-HOT-20801.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "KAIA-SPOT-HOT-20801",
+   "kind": "HOT",
+   "score": 409.34,
+   "reasons": [
+    "24h hot mover +21% with volume spike (3.3x the prior 3 days)",
+    "24h volume $768k on the OKX spot book, listed 774 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.027878 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "KAIA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.02904,
+   "sl0": 0.0278784,
+   "sl": 0.0278784,
+   "tps": [
+    0.0302016,
+    0.0313632,
+    0.0325248
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T00:11:22+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.02904,
+   "last_ts": "2026-12-14T00:11:22+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "only spot is listed",
+   "chart": "charts/KAIA-SPOT-HOT-20801.png",
    "setup": "HOT24"
   }
  ],
@@ -4919,7 +4959,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8114,40 +8154,38 @@
     "symbol": "AERO",
     "name": "Aero",
     "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.339783430003391,
-    "liq": 728357,
-    "vol24h": 4742148,
-    "age_d": 52.8,
-    "chg24h": -0.571,
-    "chg7d": 4.6,
-    "mcap": 271012376.961319,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 49.3,
-    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
-   },
-   {
-    "chain": "Arbitrum",
-    "symbol": "ARB",
-    "name": "Arbitrum",
-    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "price": 0.0991545741563253,
-    "liq": 1490295,
-    "vol24h": 2419016,
-    "age_d": 1367.9,
-    "chg24h": 1.543,
-    "chg7d": -9.7,
-    "mcap": 693851027.434182,
+    "price": 0.340118710903674,
+    "liq": 729023,
+    "vol24h": 4665037,
+    "age_d": 52.9,
+    "chg24h": 0.052,
+    "chg7d": 4.5,
+    "mcap": 271257015.87258,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 48.0,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+    "trend_up": true,
+    "rsi": 46.0,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
+   },
+   {
+    "chain": "Solana",
+    "symbol": "PUNCH",
+    "name": "\u30d1\u30f3\u30c1",
+    "token": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "price": 0.0024788493411457384,
+    "liq": 348492,
+    "vol24h": 2338603,
+    "age_d": 311.6,
+    "chg24h": 5.96,
+    "chg7d": 1241.5,
+    "mcap": 2478047.41639911,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 54.1,
+    "url": "https://www.geckoterminal.com/solana/pools/A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
    }
   ],
   "onchain_checked": 87,
@@ -8235,6 +8273,28 @@
      "PROMPT",
      "MAGIC",
      "AIXBT"
+    ]
+   },
+   {
+    "id": "depin",
+    "name": "DePIN",
+    "chg7d": 0.59,
+    "top": [
+     "TAO",
+     "RENDER",
+     "BDX",
+     "BTT",
+     "FIL"
+    ],
+    "tracked": [
+     "FIL",
+     "TAO",
+     "GRASS",
+     "SPACE",
+     "GRT",
+     "RENDER",
+     "LPT",
+     "AR"
     ]
    },
    {
@@ -8338,28 +8398,6 @@
      "PUMP",
      "ENA",
      "LIT"
-    ]
-   },
-   {
-    "id": "depin",
-    "name": "DePIN",
-    "chg7d": -0.3,
-    "top": [
-     "TAO",
-     "RENDER",
-     "BDX",
-     "BTT",
-     "FIL"
-    ],
-    "tracked": [
-     "FIL",
-     "TAO",
-     "GRASS",
-     "SPACE",
-     "GRT",
-     "RENDER",
-     "LPT",
-     "AR"
     ]
    },
    {
@@ -8714,8 +8752,8 @@
   ],
   "updated": {
    "unlocks": 1797187822,
-   "onchain": 1797203423,
-   "sectors": 1797206119,
+   "onchain": 1797207025,
+   "sectors": 1797207025,
    "listings": 1797206431,
    "fundamentals": 1797187823
   }
@@ -8754,6 +8792,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3f8c692ca0d2a8c99369f780e8f02fd456cf4ddecd7c3c55a027dd6c6c1b9734",
- "generated": "2026-12-14T00:05:25+00:00"
+ "digest": "b4b1f21c9439cc82da8e6a21aabb849f9e2d2869b00b2f5f7548bb7178ba86d3",
+ "generated": "2026-12-14T00:11:27+00:00"
 }
