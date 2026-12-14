@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8321,
-   "last_ts": "2026-12-14T08:55:26+00:00",
-   "move_pct": 0.76,
+   "last": 0.8326,
+   "last_ts": "2026-12-14T09:00:29+00:00",
+   "move_pct": 0.7,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0434,
-   "last_ts": "2026-12-14T08:55:26+00:00",
-   "move_pct": 0.58,
+   "last": 0.04333,
+   "last_ts": "2026-12-14T09:00:29+00:00",
+   "move_pct": 0.42,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -124,15 +124,61 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 23.417422034288098,
-   "last_ts": "2026-12-14T08:55:26+00:00",
-   "move_pct": -1.0,
+   "last": 23.403409084810196,
+   "last_ts": "2026-12-14T09:00:29+00:00",
+   "move_pct": -1.06,
    "closed": false,
    "rsi": 59.1,
    "trade_on": "On-chain spot (Base DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
    "chart": "charts/VVV-DEX-base-0xacfe6019-1797228000.png",
    "setup": null
+  },
+  {
+   "id": "MORPHO-SPOT-1797235200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 4-day range at 1.3610 (range 1.2480\u20131.3610) on 3.4x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 1.4231 (2.3R away, 4h swing/swing)",
+    "Stop 1.3412 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 16.1% over 7d",
+    "OI +2% 24h",
+    "Fees -86% 7d",
+    "Sector: Lending Borrowing +0.4% 7d (leading, #3 of 20)",
+    "Track record: +2.9R on MORPHO in the last 45 days (backtest)"
+   ],
+   "coin": "MORPHO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 1.3683,
+   "sl0": 1.3434497928377072,
+   "sl": 1.3434497928377072,
+   "tps": [
+    1.4229501444056765,
+    1.4490940902329092,
+    1.461615137085032
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T09:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 1.3659,
+   "last_ts": "2026-12-14T09:00:29+00:00",
+   "move_pct": -0.18,
+   "closed": false,
+   "rsi": 70.7,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/MORPHO-SPOT-1797235200.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4816,7 +4862,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8610,6 +8656,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a8ba0cacf4f6fc92d141b86cd04fd4af121cde28763cca28266ddfc57088b056",
- "generated": "2026-12-14T08:55:31+00:00"
+ "digest": "b4edbae5e791fffa37869861cd7ef1da1ebcbc05a8383a611497c4f7a94f02ef",
+ "generated": "2026-12-14T09:01:02+00:00"
 }
