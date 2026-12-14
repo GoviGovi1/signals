@@ -1,5 +1,5 @@
 {
- "checked": 87,
+ "checked": 88,
  "errors": [],
  "rejected": [
   {
@@ -27,14 +27,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "BRUME"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "PENGUIN"
@@ -52,7 +44,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "CONCENTRIC"
+   "symbol": "BRUME"
   },
   {
    "chain": "Solana",
@@ -61,6 +53,22 @@
     "pool younger than 7 days"
    ],
    "symbol": "PUNCH"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "WEIGHTS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "CONCENTRIC"
   },
   {
    "chain": "Solana",
@@ -81,24 +89,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "WEIGHTS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "FLOAT"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -107,6 +100,13 @@
     "pool younger than 7 days"
    ],
    "symbol": "BCAT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "USELESS"
   },
   {
    "chain": "Solana",
@@ -129,14 +129,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SI-01"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ETCHY"
+   "symbol": "ORDILINK"
   },
   {
    "chain": "Solana",
@@ -144,15 +137,22 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "ORDILINK"
+   "symbol": "SI-01"
   },
   {
    "chain": "Solana",
    "fails": [
-    "pool younger than 7 days",
-    "24h volume under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "PUNCH"
+   "symbol": "CALYPSO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ETCHY"
   },
   {
    "chain": "Base",
@@ -171,9 +171,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "KTA"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -185,9 +185,9 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "KTA"
   },
   {
    "chain": "Base",
@@ -206,9 +206,30 @@
   {
    "chain": "Base",
    "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "PROMPT"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "SOGNI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ELSA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
@@ -222,20 +243,6 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "KNTQ"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "PROMPT"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
    "symbol": "NVDAC"
   },
   {
@@ -243,14 +250,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ELSA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "BNKR"
+   "symbol": "KNTQ"
   },
   {
    "chain": "Base",
@@ -264,14 +264,14 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "NOCK"
+   "symbol": "BNKR"
   },
   {
    "chain": "Base",
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "NOCK"
   },
   {
    "chain": "BSC",
@@ -297,27 +297,57 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797243023,
+ "updated": 1797246622,
  "watchlist": [
   {
+   "age_d": 375.0,
+   "atr": 0.007721390215616942,
+   "bar_ts": 1797242400000,
+   "chain": "BSC",
+   "chg24h": -5.016,
+   "chg7d": -24.6,
+   "close": 0.125015336540862,
+   "ema20": 0.11615352971346364,
+   "ema50": 0.11559303123437237,
+   "fails": [],
+   "gecko_id": "power-protocol",
+   "liq": 543340,
+   "mcap": 26688612.531,
+   "name": "Power",
+   "net": "bsc",
+   "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "price": 0.12700907440979,
+   "rsi": 59.2,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "POWER",
+   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "vol24h": 6721509
+  },
+  {
    "age_d": 49.3,
-   "atr": 0.002941571721482169,
-   "bar_ts": 1797238800000,
+   "atr": 0.0029032457344090124,
+   "bar_ts": 1797242400000,
    "chain": "Arbitrum",
-   "chg24h": -0.057,
-   "chg7d": 0.0,
-   "close": 1.0008256989343898,
-   "ema20": 1.000273687996134,
-   "ema50": 1.0002633183921756,
+   "chg24h": 0.181,
+   "chg7d": 0.2,
+   "close": 1.00111698377824,
+   "ema20": 1.0003540018836123,
+   "ema50": 1.000296971047161,
    "fails": [],
    "gecko_id": "global-dollar",
-   "liq": 1224481,
-   "mcap": 2535374201.00643,
+   "liq": 1227365,
+   "mcap": 2539306424.03288,
    "name": "Global Dollar",
    "net": "arbitrum",
    "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 0.99901996276917,
-   "rsi": 52.1,
+   "price": 1.00064818642665,
+   "rsi": 53.1,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "USDG",
@@ -325,37 +355,7 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 3783025
-  },
-  {
-   "age_d": 417.9,
-   "atr": 19.297445665849786,
-   "bar_ts": 1797238800000,
-   "chain": "Ethereum",
-   "chg24h": -1.494,
-   "chg7d": -1.5,
-   "close": 3676.0612023557696,
-   "ema20": 3687.88666583481,
-   "ema50": 3695.1240426751892,
-   "fails": [],
-   "gecko_id": "pax-gold",
-   "liq": 5914618,
-   "mcap": 1600020677.9339,
-   "name": "Paxos Gold",
-   "net": "eth",
-   "pool": "0xc756bba710d45647715079ce50aa16aab36ded42",
-   "price": 3658.46169581814,
-   "rsi": 44.7,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "PAXG",
-   "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42",
-   "vol24h": 5350288
+   "vol24h": 3805992
   }
  ]
 }
