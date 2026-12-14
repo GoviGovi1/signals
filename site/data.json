@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0972,
-   "last_ts": "2026-12-14T06:05:21+00:00",
-   "move_pct": -4.52,
+   "last": 0.0977,
+   "last_ts": "2026-12-14T06:11:20+00:00",
+   "move_pct": -5.05,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8368,
-   "last_ts": "2026-12-14T06:05:21+00:00",
-   "move_pct": 0.2,
+   "last": 0.8375,
+   "last_ts": "2026-12-14T06:11:20+00:00",
+   "move_pct": 0.12,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -126,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04337,
-   "last_ts": "2026-12-14T06:05:21+00:00",
-   "move_pct": 0.51,
+   "last": 0.04348,
+   "last_ts": "2026-12-14T06:11:20+00:00",
+   "move_pct": 0.76,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -171,9 +171,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2442,
-   "last_ts": "2026-12-14T06:05:21+00:00",
-   "move_pct": 0.16,
+   "last": 0.2448,
+   "last_ts": "2026-12-14T06:11:20+00:00",
+   "move_pct": 0.41,
    "closed": false,
    "rsi": 70.8,
    "trade_on": "Spot",
@@ -203,7 +203,7 @@
     0.051105259771712444
    ],
    "lev": 1,
-   "funding_pct": -0.1445,
+   "funding_pct": -0.1428,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T04:00:28+00:00",
@@ -211,9 +211,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0417,
-   "last_ts": "2026-12-14T06:05:21+00:00",
-   "move_pct": -2.25,
+   "last": 0.04213,
+   "last_ts": "2026-12-14T06:11:20+00:00",
+   "move_pct": -1.24,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8012,45 +8012,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.37295188295863,
-    "liq": 58660467,
-    "vol24h": 6480344,
-    "age_d": 474.7,
-    "chg24h": 1.335,
-    "chg7d": 1.5,
-    "mcap": 0.0,
+    "chain": "Base",
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "price": 23.7900051521652,
+    "liq": 7185605,
+    "vol24h": 2952576,
+    "age_d": 53.1,
+    "chg24h": -0.132,
+    "chg7d": -3.9,
+    "mcap": 1171851370.63069,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 57.4,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 59.1,
+    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
    },
    {
     "chain": "Ethereum",
-    "symbol": "CIRBTC",
-    "name": "Circle Wrapped Bitcoin",
-    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-    "price": 47311.0810547963,
-    "liq": 17730787,
-    "vol24h": 3516584,
-    "age_d": 89.2,
-    "chg24h": -2.21,
-    "chg7d": -0.4,
-    "mcap": 188834089.962626,
-    "safety": "ok",
-    "safety_notes": [],
+    "symbol": "PAXG",
+    "name": "Paxos Gold",
+    "token": "0x45804880de22913dafe09f4980848ece6ecbaf78",
+    "price": 3680.1340793716,
+    "liq": 5958561,
+    "vol24h": 4463058,
+    "age_d": 417.7,
+    "chg24h": -0.593,
+    "chg7d": -1.3,
+    "mcap": 1609504048.19524,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 40.2,
-    "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b"
+    "rsi": 45.6,
+    "url": "https://www.geckoterminal.com/eth/pools/0xc756bba710d45647715079ce50aa16aab36ded42"
    }
   ],
-  "onchain_checked": 89,
+  "onchain_checked": 88,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8177,6 +8179,28 @@
     ]
    },
    {
+    "id": "exchange-based-tokens",
+    "name": "Exchange Based Tokens",
+    "chg7d": 0.05,
+    "top": [
+     "BNB",
+     "HYPE",
+     "LEO",
+     "WBT",
+     "UNI"
+    ],
+    "tracked": [
+     "BNB",
+     "HYPE",
+     "UNI",
+     "PUMP",
+     "OKB",
+     "WOO",
+     "CRV",
+     "ASTER"
+    ]
+   },
+   {
     "id": "ai-agents",
     "name": "AI Agents",
     "chg7d": 0.03,
@@ -8277,28 +8301,6 @@
      "FIL",
      "AR",
      "WAL"
-    ]
-   },
-   {
-    "id": "exchange-based-tokens",
-    "name": "Exchange Based Tokens",
-    "chg7d": -0.26,
-    "top": [
-     "BNB",
-     "HYPE",
-     "LEO",
-     "WBT",
-     "UNI"
-    ],
-    "tracked": [
-     "BNB",
-     "HYPE",
-     "UNI",
-     "PUMP",
-     "OKB",
-     "WOO",
-     "CRV",
-     "ASTER"
     ]
    },
    {
@@ -8632,8 +8634,8 @@
   ],
   "updated": {
    "unlocks": 1797209423,
-   "onchain": 1797225029,
-   "sectors": 1797227722,
+   "onchain": 1797228623,
+   "sectors": 1797228623,
    "listings": 1797225029,
    "fundamentals": 1797209423
   }
@@ -8672,6 +8674,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3b204539438b5bdc6615b17cef7040dc4ed68aa95d7480cfee65cc389542c898",
- "generated": "2026-12-14T06:05:24+00:00"
+ "digest": "109ccce9e9e770208bd1e2d52db17e3703d9c1d038c1cf9f4ed62915b17dc2cd",
+ "generated": "2026-12-14T06:11:23+00:00"
 }
