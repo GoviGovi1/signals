@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0947,
-   "last_ts": "2026-12-14T02:35:22+00:00",
-   "move_pct": -1.83,
+   "last": 0.0955,
+   "last_ts": "2026-12-14T02:40:27+00:00",
+   "move_pct": -2.69,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8331,
-   "last_ts": "2026-12-14T02:35:22+00:00",
-   "move_pct": 0.64,
+   "last": 0.8322,
+   "last_ts": "2026-12-14T02:40:27+00:00",
+   "move_pct": 0.75,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -126,60 +126,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04406,
-   "last_ts": "2026-12-14T02:35:22+00:00",
-   "move_pct": 2.11,
+   "last": 0.04415,
+   "last_ts": "2026-12-14T02:40:27+00:00",
+   "move_pct": 2.32,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/SKY-SPOT-1797181200.png",
    "setup": "RETEST"
-  },
-  {
-   "id": "W-PERP-1797199200",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 1.4x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next support 0.00635 (6.6R away, 4h swing/swing)",
-    "Stop 0.0070934 (structure); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 14.3% over 7d",
-    "OI +1% 24h",
-    "Sector: Interoperability -1.2% 7d (middle, #15 of 20)",
-    "Track record: +1.6R on W in the last 45 days (backtest)"
-   ],
-   "coin": "W",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.006995,
-   "sl0": 0.007093397605746598,
-   "sl": 0.007093397605746598,
-   "tps": [
-    0.0068966023942534024,
-    0.0067982047885068045,
-    0.006699807182760207
-   ],
-   "lev": 1,
-   "funding_pct": 0.003,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-13T23:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.007087,
-   "last_ts": "2026-12-14T02:35:22+00:00",
-   "move_pct": -1.32,
-   "closed": false,
-   "rsi": 39.2,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/W-PERP-1797199200.png",
-   "setup": "BREAKOUT20"
   },
   {
    "id": "PROMPT-SPOT-HOT-20801",
@@ -211,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0104,
-   "last_ts": "2026-12-14T02:35:22+00:00",
-   "move_pct": -0.67,
+   "last": 0.01021,
+   "last_ts": "2026-12-14T02:40:27+00:00",
+   "move_pct": -2.48,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -223,6 +178,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "W-PERP-1797199200",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 1.4x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 0.00635 (6.6R away, 4h swing/swing)",
+    "Stop 0.0070934 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 14.3% over 7d",
+    "OI +1% 24h",
+    "Sector: Interoperability -1.2% 7d (middle, #15 of 20)",
+    "Track record: +1.6R on W in the last 45 days (backtest)"
+   ],
+   "coin": "W",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.006995,
+   "sl0": 0.007093397605746598,
+   "sl": 0.007093397605746598,
+   "tps": [
+    0.0068966023942534024,
+    0.0067982047885068045,
+    0.006699807182760207
+   ],
+   "lev": 1,
+   "funding_pct": 0.003,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-13T23:00:00+00:00",
+   "closed_at": "2026-12-14T02:40:27+00:00",
+   "exit_price": 0.007093397605746598,
+   "result_r": -1.0,
+   "result_pct": -1.41,
+   "last": 0.007099,
+   "last_ts": "2026-12-14T02:40:27+00:00",
+   "move_pct": -1.32,
+   "closed": true,
+   "rsi": 39.2,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/W-PERP-1797199200.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "BNB-PERP-1797210000",
    "kind": "TA",
@@ -1954,7 +1954,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/ALLO-SPOT-HOT-20797.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2787,57 +2787,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "WOO-PERP-HOT-20794",
-   "kind": "HOT",
-   "score": 1054.39,
-   "reasons": [
-    "24h hot mover +26% with volume spike (20x+ the prior 3 days)",
-    "24h volume $6.1M on the OKX perp book, listed 1392 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0075948 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "WOO",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.008375,
-   "sl0": 0.007594822204770888,
-   "sl": 0.008375,
-   "tps": [
-    0.009155177795229112,
-    0.009935355590458226,
-    0.010715533385687339
-   ],
-   "lev": 1,
-   "funding_pct": -0.0169,
-   "status": "expired",
-   "hits": 1,
-   "opened": "2026-12-07T01:10:26+00:00",
-   "closed_at": "2026-12-09T01:15:27+00:00",
-   "exit_price": 0.008747,
-   "result_r": 0.608,
-   "result_pct": 5.66,
-   "last": 0.008747,
-   "last_ts": "2026-12-09T01:15:27+00:00",
-   "move_pct": 4.86,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 501,
+   "trades": 502,
    "wins": 224,
-   "losses": 277,
-   "win_rate": 44.7,
-   "total_r": 28.07,
-   "avg_r": 0.056,
-   "total_pct": 85.0
+   "losses": 278,
+   "win_rate": 44.6,
+   "total_r": 27.07,
+   "avg_r": 0.054,
+   "total_pct": 83.59
   },
   "SPOT": {
    "trades": 154,
@@ -2849,13 +2809,13 @@
    "total_pct": -64.78
   },
   "PERP": {
-   "trades": 321,
+   "trades": 322,
    "wins": 160,
-   "losses": 161,
-   "win_rate": 49.8,
-   "total_r": 70.12,
-   "avg_r": 0.218,
-   "total_pct": 139.12
+   "losses": 162,
+   "win_rate": 49.7,
+   "total_r": 69.12,
+   "avg_r": 0.215,
+   "total_pct": 137.71
   },
   "DEX": {
    "trades": 26,
@@ -2886,13 +2846,13 @@
     "total_pct": 10.66
    },
    "TA": {
-    "trades": 333,
+    "trades": 334,
     "wins": 142,
-    "losses": 191,
-    "win_rate": 42.6,
-    "total_r": 32.87,
-    "avg_r": 0.099,
-    "total_pct": 134.58
+    "losses": 192,
+    "win_rate": 42.5,
+    "total_r": 31.87,
+    "avg_r": 0.095,
+    "total_pct": 133.17
    }
   },
   "coins": {
@@ -4679,13 +4639,13 @@
     "total_pct": 2.87
    },
    "W": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 1.62,
-    "avg_r": 1.618,
-    "total_pct": 7.54
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": 0.62,
+    "avg_r": 0.309,
+    "total_pct": 6.13
    },
    "WAL": {
     "trades": 2,
@@ -4877,7 +4837,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8360,6 +8320,28 @@
     ]
    },
    {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "chg7d": -1.55,
+    "top": [
+     "NEAR",
+     "TAO",
+     "PIEVERSE",
+     "VVV",
+     "SN0"
+    ],
+    "tracked": [
+     "PIEVERSE",
+     "NEAR",
+     "VVV",
+     "UB",
+     "ALLO",
+     "TAO",
+     "ZETA",
+     "ICP"
+    ]
+   },
+   {
     "id": "solana-meme-coins",
     "name": "Solana Meme Coins",
     "chg7d": -1.7,
@@ -8379,28 +8361,6 @@
      "BOME",
      "WIF",
      "PNUT"
-    ]
-   },
-   {
-    "id": "artificial-intelligence",
-    "name": "Artificial Intelligence",
-    "chg7d": -1.83,
-    "top": [
-     "NEAR",
-     "TAO",
-     "PIEVERSE",
-     "VVV",
-     "SN0"
-    ],
-    "tracked": [
-     "PIEVERSE",
-     "NEAR",
-     "VVV",
-     "UB",
-     "ALLO",
-     "TAO",
-     "ZETA",
-     "ICP"
     ]
    },
    {
@@ -8614,7 +8574,7 @@
   "updated": {
    "unlocks": 1797209423,
    "onchain": 1797214225,
-   "sectors": 1797215126,
+   "sectors": 1797216026,
    "listings": 1797213634,
    "fundamentals": 1797209423
   }
@@ -8653,6 +8613,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "5e21303e95689aec964fb4229c5770749ce67e9aff4abf39b599dee5d05f74aa",
- "generated": "2026-12-14T02:35:25+00:00"
+ "digest": "8ba877ab6d43fcd0ec45e2565f669db462d1154757a602307d466ff816d7fd23",
+ "generated": "2026-12-14T02:40:31+00:00"
 }
