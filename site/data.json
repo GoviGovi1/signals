@@ -28,7 +28,7 @@
     0.07566520395772751
    ],
    "lev": 1,
-   "funding_pct": 0.0168,
+   "funding_pct": 0.0158,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-12T07:00:00+00:00",
@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0953,
-   "last_ts": "2026-12-14T03:55:20+00:00",
-   "move_pct": -2.47,
+   "last": 0.0956,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": -2.8,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8299,
-   "last_ts": "2026-12-14T03:55:20+00:00",
-   "move_pct": 1.03,
+   "last": 0.8289,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": 1.14,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -126,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04354,
-   "last_ts": "2026-12-14T03:55:20+00:00",
-   "move_pct": 0.9,
+   "last": 0.04352,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": 0.86,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -166,9 +166,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01006,
-   "last_ts": "2026-12-14T03:55:20+00:00",
-   "move_pct": -3.92,
+   "last": 0.00993,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": -5.16,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -211,15 +211,55 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2448,
-   "last_ts": "2026-12-14T03:55:20+00:00",
-   "move_pct": 0.41,
+   "last": 0.2449,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": 0.45,
    "closed": false,
    "rsi": 70.8,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/TIA-SPOT-1797213600.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "SAPIEN-PERP-HOT-20801",
+   "kind": "HOT",
+   "score": 315.75,
+   "reasons": [
+    "24h hot mover +26% with volume spike (1.9x the prior 3 days)",
+    "24h volume $3.5M on the OKX perp book, listed 403 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.039845 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "SAPIEN",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.04266,
+   "sl0": 0.03984491340942918,
+   "sl": 0.03984491340942918,
+   "tps": [
+    0.04547508659057081,
+    0.04829017318114163,
+    0.051105259771712444
+   ],
+   "lev": 1,
+   "funding_pct": -0.0828,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T04:00:28+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.04266,
+   "last_ts": "2026-12-14T04:00:28+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/SAPIEN-PERP-HOT-20801.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -4882,7 +4922,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8658,6 +8698,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "d790e8aed9497452a300f3bbeb8a6f72014efc8556745f633f9ad544dc4656a1",
- "generated": "2026-12-14T03:55:24+00:00"
+ "digest": "e56534307ecdf4090df377f2e610c0ce7d5727e959ff4a077fa6d9c12210e519",
+ "generated": "2026-12-14T04:00:59+00:00"
 }
