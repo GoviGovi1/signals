@@ -1,52 +1,6 @@
 {
  "open": [
   {
-   "id": "PROVE-PERP-1797055200",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 1.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "No support below in the last 50 days",
-    "Stop 0.098778 (structure); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 18.3% over 7d",
-    "OI +26% 24h with breakout",
-    "funding -0.148%/8h: shorts crowded",
-    "Sector: Zero Knowledge ZK +6.3% 7d (middle, #6 of 20)",
-    "Track record: +4.3R on PROVE in the last 45 days (backtest)"
-   ],
-   "coin": "PROVE",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.093,
-   "sl0": 0.09877826534742416,
-   "sl": 0.09877826534742416,
-   "tps": [
-    0.08722173465257584,
-    0.08144346930515167,
-    0.07566520395772751
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-12T07:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.0967,
-   "last_ts": "2026-12-14T06:55:22+00:00",
-   "move_pct": -3.98,
-   "closed": false,
-   "rsi": 35.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/PROVE-PERP-1797055200.png",
-   "setup": "BREAKOUT20"
-  },
-  {
    "id": "LPT-PERP-1797163200",
    "kind": "TA",
    "score": -1,
@@ -81,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.842,
-   "last_ts": "2026-12-14T06:55:22+00:00",
-   "move_pct": -0.42,
+   "last": 0.843,
+   "last_ts": "2026-12-14T07:00:31+00:00",
+   "move_pct": -0.54,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -126,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04357,
-   "last_ts": "2026-12-14T06:55:22+00:00",
-   "move_pct": 0.97,
+   "last": 0.04346,
+   "last_ts": "2026-12-14T07:00:31+00:00",
+   "move_pct": 0.72,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -171,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2442,
-   "last_ts": "2026-12-14T06:55:22+00:00",
-   "move_pct": 0.16,
+   "last": 0.2437,
+   "last_ts": "2026-12-14T07:00:31+00:00",
+   "move_pct": -0.04,
    "closed": false,
    "rsi": 70.8,
    "trade_on": "Spot",
@@ -203,17 +157,17 @@
     0.051105259771712444
    ],
    "lev": 1,
-   "funding_pct": -0.15,
-   "status": "tp1",
-   "hits": 1,
+   "funding_pct": -0.1618,
+   "status": "tp2",
+   "hits": 2,
    "opened": "2026-12-14T04:00:28+00:00",
    "closed_at": null,
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04562,
-   "last_ts": "2026-12-14T06:55:22+00:00",
-   "move_pct": 6.94,
+   "last": 0.04711,
+   "last_ts": "2026-12-14T07:00:31+00:00",
+   "move_pct": 10.43,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -223,6 +177,52 @@
   }
  ],
  "closed": [
+  {
+   "id": "PROVE-PERP-1797055200",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 1.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "No support below in the last 50 days",
+    "Stop 0.098778 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 18.3% over 7d",
+    "OI +26% 24h with breakout",
+    "funding -0.148%/8h: shorts crowded",
+    "Sector: Zero Knowledge ZK +6.3% 7d (middle, #6 of 20)",
+    "Track record: +4.3R on PROVE in the last 45 days (backtest)"
+   ],
+   "coin": "PROVE",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.093,
+   "sl0": 0.09877826534742416,
+   "sl": 0.09877826534742416,
+   "tps": [
+    0.08722173465257584,
+    0.08144346930515167,
+    0.07566520395772751
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "expired",
+   "hits": 0,
+   "opened": "2026-12-12T07:00:00+00:00",
+   "closed_at": "2026-12-14T07:00:31+00:00",
+   "exit_price": 0.0968,
+   "result_r": -0.658,
+   "result_pct": -4.09,
+   "last": 0.0968,
+   "last_ts": "2026-12-14T07:00:31+00:00",
+   "move_pct": -3.98,
+   "closed": true,
+   "rsi": 35.8,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/PROVE-PERP-1797055200.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "PROMPT-SPOT-HOT-20801",
    "kind": "HOT",
@@ -1954,7 +1954,7 @@
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
-   "chart": "charts/PONS-PERP-HOT-20797.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2788,57 +2788,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "ZETA-SPOT-HOT-20796",
-   "kind": "HOT",
-   "score": 4210.15,
-   "reasons": [
-    "24h hot mover +144% with volume spike (3.9x the prior 3 days)",
-    "24h volume $32.0M on the OKX spot book, listed 1042 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.10456 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ZETA",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.11882,
-   "sl0": 0.10456159999999999,
-   "sl": 0.10456159999999999,
-   "tps": [
-    0.13307839999999999,
-    0.1473368,
-    0.1615952
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-09T01:15:27+00:00",
-   "closed_at": "2026-12-09T02:00:32+00:00",
-   "exit_price": 0.10456159999999999,
-   "result_r": -1.0,
-   "result_pct": -12.0,
-   "last": 0.0961,
-   "last_ts": "2026-12-09T02:00:32+00:00",
-   "move_pct": -19.97,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 503,
+   "trades": 504,
    "wins": 224,
-   "losses": 279,
-   "win_rate": 44.5,
-   "total_r": 26.07,
-   "avg_r": 0.052,
-   "total_pct": 71.59
+   "losses": 280,
+   "win_rate": 44.4,
+   "total_r": 25.41,
+   "avg_r": 0.05,
+   "total_pct": 67.5
   },
   "SPOT": {
    "trades": 155,
@@ -2850,13 +2810,13 @@
    "total_pct": -76.78
   },
   "PERP": {
-   "trades": 322,
+   "trades": 323,
    "wins": 160,
-   "losses": 162,
-   "win_rate": 49.7,
-   "total_r": 69.12,
-   "avg_r": 0.215,
-   "total_pct": 137.71
+   "losses": 163,
+   "win_rate": 49.5,
+   "total_r": 68.46,
+   "avg_r": 0.212,
+   "total_pct": 133.62
   },
   "DEX": {
    "trades": 26,
@@ -2887,13 +2847,13 @@
     "total_pct": 10.66
    },
    "TA": {
-    "trades": 334,
+    "trades": 335,
     "wins": 142,
-    "losses": 192,
-    "win_rate": 42.5,
-    "total_r": 31.87,
-    "avg_r": 0.095,
-    "total_pct": 133.17
+    "losses": 193,
+    "win_rate": 42.4,
+    "total_r": 31.21,
+    "avg_r": 0.093,
+    "total_pct": 129.08
    }
   },
   "coins": {
@@ -4337,6 +4297,15 @@
     "avg_r": -0.688,
     "total_pct": -9.27
    },
+   "PROVE": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -0.66,
+    "avg_r": -0.658,
+    "total_pct": -4.09
+   },
    "PYTH": {
     "trades": 4,
     "wins": 1,
@@ -4878,7 +4847,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8674,6 +8643,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b8c350df18daa661237d239366ab2ac866a5fd4656af43fad984f52014c38010",
- "generated": "2026-12-14T06:55:26+00:00"
+ "digest": "dc2f3296b2632fdb54d8bf74bfd694335490a0376a240e0fa27b58c4a50c8ff5",
+ "generated": "2026-12-14T07:01:03+00:00"
 }
