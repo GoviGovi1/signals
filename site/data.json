@@ -36,9 +36,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0958,
-   "last_ts": "2026-12-14T02:55:20+00:00",
-   "move_pct": -3.01,
+   "last": 0.096,
+   "last_ts": "2026-12-14T03:00:33+00:00",
+   "move_pct": -3.23,
    "closed": false,
    "rsi": 35.8,
    "trade_on": "Perps 1x",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8306,
-   "last_ts": "2026-12-14T02:55:20+00:00",
-   "move_pct": 0.94,
+   "last": 0.8291,
+   "last_ts": "2026-12-14T03:00:33+00:00",
+   "move_pct": 1.12,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -126,9 +126,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04396,
-   "last_ts": "2026-12-14T02:55:20+00:00",
-   "move_pct": 1.88,
+   "last": 0.04394,
+   "last_ts": "2026-12-14T03:00:33+00:00",
+   "move_pct": 1.83,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -166,15 +166,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01019,
-   "last_ts": "2026-12-14T02:55:20+00:00",
-   "move_pct": -2.67,
+   "last": 0.01032,
+   "last_ts": "2026-12-14T03:00:33+00:00",
+   "move_pct": -1.43,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
    "chart": "charts/PROMPT-SPOT-HOT-20801.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "TIA-SPOT-1797213600",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.2415 (range 0.2297\u20130.2415) on 9.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next resistance 0.25323 (2.6R away, 4h swing/swing/volume node)",
+    "Stop 0.23966 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.4% over 7d",
+    "OI +0% 24h",
+    "Sector: Layer 1 -2.6% 7d (lagging, #19 of 20)",
+    "Track record: +0.1R on TIA in the last 45 days (backtest)"
+   ],
+   "coin": "TIA",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.2438,
+   "sl0": 0.24005232317813538,
+   "sl": 0.24005232317813538,
+   "tps": [
+    0.25318953086425317,
+    0.2642732081569003,
+    0.2680208849787649
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-14T03:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.2433,
+   "last_ts": "2026-12-14T03:00:33+00:00",
+   "move_pct": -0.21,
+   "closed": false,
+   "rsi": 70.8,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/TIA-SPOT-1797213600.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4837,7 +4882,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8613,6 +8658,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b02597a83839d30c7ea0311c10531599aac56655326102fd5ac87e822b9f3f51",
- "generated": "2026-12-14T02:55:23+00:00"
+ "digest": "18cecc613928136db3be0fadc5a6088b14e5de91189a4df8a7968d5f75dc83b3",
+ "generated": "2026-12-14T03:01:05+00:00"
 }
