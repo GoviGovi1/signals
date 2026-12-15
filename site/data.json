@@ -27,7 +27,7 @@
     0.7597227177754232
    ],
    "lev": 1,
-   "funding_pct": -0.0009,
+   "funding_pct": -0.0017,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-13T13:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.7821,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 6.73,
+   "last": 0.7844,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 6.45,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02069,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 3.95,
+   "last": 0.02071,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 3.85,
    "closed": false,
    "rsi": 30.6,
    "trade_on": "Perps 1x",
@@ -115,7 +115,7 @@
     0.028985935452883103
    ],
    "lev": 1,
-   "funding_pct": -0.0153,
+   "funding_pct": -0.0167,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -123,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03343,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 2.11,
+   "last": 0.03348,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 1.96,
    "closed": false,
    "rsi": 34.2,
    "trade_on": "Perps 1x",
@@ -168,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001047,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 4.12,
+   "last": 0.00105,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 3.85,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -205,7 +205,7 @@
     0.006002251438042985
    ],
    "lev": 1,
-   "funding_pct": 0.0037,
+   "funding_pct": 0.0044,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006664,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 3.98,
+   "last": 0.00668,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 3.75,
    "closed": false,
    "rsi": 37.1,
    "trade_on": "Perps 1x",
@@ -250,7 +250,7 @@
     0.05412616851891588
    ],
    "lev": 1,
-   "funding_pct": -0.0119,
+   "funding_pct": -0.011,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -258,15 +258,55 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05801,
-   "last_ts": "2026-12-14T23:55:30+00:00",
-   "move_pct": 4.24,
+   "last": 0.05811,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 4.08,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/POL-PERP-1797264000.png",
    "setup": "BOS"
+  },
+  {
+   "id": "O-PERP-HOT-20802",
+   "kind": "HOT",
+   "score": 3993.75,
+   "reasons": [
+    "24h hot mover +85% with volume spike (12.0x the prior 3 days)",
+    "24h volume $72.7M on the OKX perp book, listed 180 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.95122 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "O",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 1.0598,
+   "sl0": 0.9512220356863742,
+   "sl": 0.9512220356863742,
+   "tps": [
+    1.1683779643136258,
+    1.2769559286272518,
+    1.3855338929408776
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-15T00:00:36+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 1.0616,
+   "last_ts": "2026-12-15T00:00:36+00:00",
+   "move_pct": 0.17,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/O-PERP-HOT-20802.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -4952,7 +4992,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8697,7 +8737,7 @@
   "updated": {
    "unlocks": 1797274225,
    "onchain": 1797289824,
-   "sectors": 1797291920,
+   "sectors": 1797292835,
    "listings": 1797289523,
    "fundamentals": 1797274227
   }
@@ -8736,6 +8776,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a8e1f4944c07991411fb5aca949efde1ec681cd7259dc8c9e23b55b3788eb868",
- "generated": "2026-12-14T23:55:33+00:00"
+ "digest": "323525992503849d61a12c66e322c240d49e2bc6e0a5ffc13a8de3736680e767",
+ "generated": "2026-12-15T00:01:11+00:00"
 }
