@@ -27,7 +27,7 @@
     0.7597227177754232
    ],
    "lev": 1,
-   "funding_pct": -0.0133,
+   "funding_pct": -0.0155,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-13T13:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.7692,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": 8.26,
+   "last": 0.7687,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": 8.32,
    "closed": false,
    "rsi": 33.5,
    "trade_on": "Perps 1x",
@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.02053,
-   "last_ts": "2026-12-15T00:40:24+00:00",
+   "last_ts": "2026-12-15T00:45:29+00:00",
    "move_pct": 4.69,
    "closed": false,
    "rsi": 30.6,
@@ -115,7 +115,7 @@
     0.028985935452883103
    ],
    "lev": 1,
-   "funding_pct": -0.0242,
+   "funding_pct": -0.0265,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -123,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03297,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": 3.46,
+   "last": 0.03301,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": 3.34,
    "closed": false,
    "rsi": 34.2,
    "trade_on": "Perps 1x",
@@ -168,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00104,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": 4.76,
+   "last": 0.001045,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": 4.3,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006613,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": 4.71,
+   "last": 0.006603,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": 4.86,
    "closed": false,
    "rsi": 37.1,
    "trade_on": "Perps 1x",
@@ -250,7 +250,7 @@
     0.05412616851891588
    ],
    "lev": 1,
-   "funding_pct": -0.0128,
+   "funding_pct": -0.0143,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05813,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": 4.04,
+   "last": 0.05818,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": 3.96,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
@@ -298,9 +298,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.0507,
-   "last_ts": "2026-12-15T00:40:24+00:00",
-   "move_pct": -0.86,
+   "last": 1.0529,
+   "last_ts": "2026-12-15T00:45:29+00:00",
+   "move_pct": -0.65,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8174,27 +8174,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "oracle",
-    "name": "Oracle",
-    "chg7d": 1.13,
-    "top": [
-     "LINK",
-     "PYTH",
-     "WIN",
-     "RED",
-     "TRB"
-    ],
-    "tracked": [
-     "LINK",
-     "AT",
-     "TRB",
-     "PYTH",
-     "API3",
-     "UMA",
-     "ZKP"
-    ]
-   },
-   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.0,
@@ -8385,6 +8364,27 @@
     ],
     "tracked": [
      "ZEC"
+    ]
+   },
+   {
+    "id": "oracle",
+    "name": "Oracle",
+    "chg7d": -2.65,
+    "top": [
+     "LINK",
+     "PYTH",
+     "WIN",
+     "RED",
+     "TRB"
+    ],
+    "tracked": [
+     "LINK",
+     "AT",
+     "TRB",
+     "PYTH",
+     "API3",
+     "UMA",
+     "ZKP"
     ]
    },
    {
@@ -8737,7 +8737,7 @@
   "updated": {
    "unlocks": 1797274225,
    "onchain": 1797293425,
-   "sectors": 1797294635,
+   "sectors": 1797295528,
    "listings": 1797293127,
    "fundamentals": 1797274227
   }
@@ -8776,6 +8776,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f142258f99c9ba85b5ef1b234714e93deea11c8c89e292215e45b7d71e4f705a",
- "generated": "2026-12-15T00:40:28+00:00"
+ "digest": "9c9d79599da9f2755d7e157e3f902a25086f241c2e1a2e6f7e86059c5ec40091",
+ "generated": "2026-12-15T00:45:33+00:00"
 }
