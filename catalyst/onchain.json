@@ -1,5 +1,5 @@
 {
- "checked": 87,
+ "checked": 85,
  "errors": [],
  "rejected": [
   {
@@ -22,14 +22,14 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "AGENC"
+   "symbol": "PUNCH"
   },
   {
    "chain": "Solana",
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "PUNCH"
+   "symbol": "AGENC"
   },
   {
    "chain": "Solana",
@@ -117,6 +117,14 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "VIBED"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
     "24h volume under $250k"
    ],
    "symbol": "FLOAT"
@@ -127,29 +135,21 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "VIBED"
+   "symbol": "CALYPSO"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "24h volume under $250k"
    ],
-   "symbol": "BCAT"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "USELESS"
+   "symbol": "GTR"
   },
   {
    "chain": "Solana",
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "JOB"
+   "symbol": "PIKKU"
   },
   {
    "chain": "Base",
@@ -192,14 +192,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "SNDKC"
+   "symbol": "NVDAC"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "NVDAC"
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
@@ -207,13 +207,6 @@
     "24h volume under $250k"
    ],
    "symbol": "TIBBIR"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "XDP"
   },
   {
    "chain": "Base",
@@ -240,13 +233,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SAPIEN"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "AERO"
@@ -254,16 +240,10 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ELSA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
+    "liquidity under $250k",
     "24h volume under $250k"
    ],
-   "symbol": "NOCK"
+   "symbol": "CLAWNCH"
   },
   {
    "chain": "Base",
@@ -271,6 +251,13 @@
     "24h volume under $250k"
    ],
    "symbol": "SOGNI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "NOCK"
   },
   {
    "chain": "Base",
@@ -283,10 +270,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "CLAWNCH"
+   "symbol": "SAPIEN"
   },
   {
    "chain": "BSC",
@@ -296,66 +282,81 @@
     "24h volume under $250k"
    ],
    "symbol": "\u7f8a\u5c4e\u86cb"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "RATS"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "O"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797329425,
+ "updated": 1797333022,
  "watchlist": [
   {
-   "age_d": 376.0,
-   "atr": 0.007283893097328656,
-   "bar_ts": 1797325200000,
+   "age_d": 552.9,
+   "atr": 0.0008175430077287417,
+   "bar_ts": 1797328800000,
    "chain": "BSC",
-   "chg24h": -5.058,
-   "chg7d": -4.4,
-   "close": 0.115254406655306,
-   "ema20": 0.11879238846229098,
-   "ema50": 0.11840866692146296,
+   "chg24h": 10.996,
+   "chg7d": 17.2,
+   "close": 0.0290795671962168,
+   "ema20": 0.02676057455305461,
+   "ema50": 0.02659221168489889,
    "fails": [],
-   "gecko_id": "power-protocol",
-   "liq": 523576,
-   "mcap": 24257678.424,
-   "name": "Power",
+   "gecko_id": "meet48",
+   "liq": 1077276,
+   "mcap": 67305201.608315,
+   "name": "MEET48 Token",
    "net": "bsc",
-   "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "price": 0.115922472201116,
-   "rsi": 44.8,
+   "pool": "0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+   "price": 0.0296691354821891,
+   "rsi": 76.6,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "POWER",
-   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-   "trend_up": false,
+   "symbol": "IDOL",
+   "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "vol24h": 6227591
+   "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+   "vol24h": 5545736
   },
   {
-   "age_d": 1369.3,
-   "atr": 0.0015505124367026235,
-   "bar_ts": 1797325200000,
-   "chain": "Arbitrum",
-   "chg24h": -4.524,
-   "chg7d": -7.7,
-   "close": 0.0976838941054498,
-   "ema20": 0.09817304993836645,
-   "ema50": 0.09900202942775349,
+   "age_d": 77.9,
+   "atr": 0.0002471652540676273,
+   "bar_ts": 1797328800000,
+   "chain": "Base",
+   "chg24h": 8.421,
+   "chg7d": -29.3,
+   "close": 0.00997386972427335,
+   "ema20": 0.009493926008691289,
+   "ema50": 0.009684725163400272,
    "fails": [],
-   "gecko_id": "arbitrum",
-   "liq": 1516712,
-   "mcap": 681427299.748526,
-   "name": "Arbitrum",
-   "net": "arbitrum",
-   "pool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
-   "price": 0.0972483753533755,
-   "rsi": 45.3,
+   "gecko_id": "doppler-finance",
+   "liq": 602268,
+   "mcap": 10200816.72,
+   "name": "Doppler Finance",
+   "net": "base",
+   "pool": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+   "price": 0.0102008167191,
+   "rsi": 67.5,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "ARB",
-   "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+   "symbol": "XDP",
+   "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a",
-   "vol24h": 4415499
+   "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
+   "vol24h": 2820888
   }
  ]
 }
