@@ -26,7 +26,7 @@
     0.028985935452883103
    ],
    "lev": 1,
-   "funding_pct": -0.0083,
+   "funding_pct": -0.0073,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03238,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": 5.18,
+   "last": 0.03245,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 4.98,
    "closed": false,
    "rsi": 34.2,
    "trade_on": "Perps 1x",
@@ -71,7 +71,7 @@
     0.0009639191507635372
    ],
    "lev": 1,
-   "funding_pct": -0.0144,
+   "funding_pct": -0.0131,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001049,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": 3.94,
+   "last": 0.001052,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 3.66,
    "closed": false,
    "rsi": 29.1,
    "trade_on": "Perps 1x",
@@ -116,7 +116,7 @@
     0.006002251438042985
    ],
    "lev": 1,
-   "funding_pct": 0.0025,
+   "funding_pct": 0.0031,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00655,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": 5.62,
+   "last": 0.006577,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 5.23,
    "closed": false,
    "rsi": 37.1,
    "trade_on": "Perps 1x",
@@ -161,7 +161,7 @@
     0.05412616851891588
    ],
    "lev": 1,
-   "funding_pct": 0.0001,
+   "funding_pct": 0.0003,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-14T17:00:00+00:00",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05702,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": 5.88,
+   "last": 0.05709,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 5.76,
    "closed": false,
    "rsi": 35.6,
    "trade_on": "Perps 1x",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01688,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": -1.99,
+   "last": 0.01716,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": -3.69,
    "closed": false,
    "rsi": 34.2,
    "trade_on": "Perps 1x",
@@ -246,7 +246,7 @@
     0.0749728
    ],
    "lev": 1,
-   "funding_pct": -0.4502,
+   "funding_pct": -0.4426,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-16T00:00:31+00:00",
@@ -254,9 +254,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07278,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": 8.72,
+   "last": 0.07277,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 8.71,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -294,14 +294,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05712,
-   "last_ts": "2026-12-16T02:00:32+00:00",
-   "move_pct": -0.54,
+   "last": 0.05744,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 0.02,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/JELLYJELLY-PERP-HOT-20803.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "RLS-PERP-HOT-20803",
+   "kind": "HOT",
+   "score": 309.39,
+   "reasons": [
+    "24h hot mover +20% with volume spike (2.5x the prior 3 days)",
+    "24h volume $1.7M on the OKX perp book, listed 378 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.00091168 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "RLS",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.0009764,
+   "sl0": 0.0009116820418924692,
+   "sl": 0.0009116820418924692,
+   "tps": [
+    0.0010411179581075309,
+    0.0011058359162150616,
+    0.0011705538743225924
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-16T02:05:18+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.0009782,
+   "last_ts": "2026-12-16T02:05:18+00:00",
+   "move_pct": 0.18,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/RLS-PERP-HOT-20803.png",
    "setup": "HOT24"
   }
  ],
@@ -4983,7 +5023,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 7
+  "open": 8
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8737,7 +8777,7 @@
    {
     "id": "zero-knowledge-zk",
     "name": "Zero Knowledge ZK",
-    "chg7d": -6.54,
+    "chg7d": -6.82,
     "top": [
      "ZEC",
      "POL",
@@ -8923,7 +8963,7 @@
   "updated": {
    "unlocks": 1797383124,
    "onchain": 1797383425,
-   "sectors": 1797385823,
+   "sectors": 1797386718,
    "listings": 1797383134,
    "fundamentals": 1797383124
   }
@@ -8962,6 +9002,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "2abda097a983c3ae2eee1676dae642a53e5a93d300836e64de356e8afb7d6a2b",
- "generated": "2026-12-16T02:01:04+00:00"
+ "digest": "90a2a606d85976b43ab528c9e3b1bcc02028dd101e4f619d98a180c8b3da0117",
+ "generated": "2026-12-16T02:05:24+00:00"
 }
