@@ -1,5 +1,5 @@
 {
- "checked": 82,
+ "checked": 83,
  "errors": [],
  "rejected": [
   {
@@ -34,13 +34,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "PNUT"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -49,9 +42,32 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "PNUT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "TWO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "NOAH"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "BROK"
   },
   {
    "chain": "Solana",
@@ -66,23 +82,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "BROK"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "DMR"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "NOAH"
   },
   {
    "chain": "Solana",
@@ -111,17 +111,17 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "pool younger than 7 days"
+    "24h volume under $250k"
    ],
-   "symbol": "MATRIOSHKA"
+   "symbol": "PENGUIN"
   },
   {
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "24h volume under $250k"
+    "pool younger than 7 days"
    ],
-   "symbol": "PENGUIN"
+   "symbol": "MATRIOSHKA"
   },
   {
    "chain": "Solana",
@@ -140,17 +140,18 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "LAST"
+   "symbol": "ETCHY"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days",
+    "24h volume under $250k"
    ],
-   "symbol": "ETCHY"
+   "symbol": "DRKT"
   },
   {
    "chain": "Base",
@@ -176,16 +177,23 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "SPCXC"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "DRB"
+   "symbol": "VVV"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "SETZ"
   },
   {
    "chain": "Base",
@@ -204,16 +212,10 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "SETZ"
+   "symbol": "BUNKER"
   },
   {
    "chain": "Base",
@@ -226,17 +228,23 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "BUNKER"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AMDC"
+   "symbol": "KTA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "BNKR"
   },
   {
    "chain": "Base",
@@ -251,13 +259,6 @@
     "no DEX candles"
    ],
    "symbol": "SNDKC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "KTA"
   },
   {
    "chain": "BSC",
@@ -296,65 +297,93 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797469824,
+ "updated": 1797473428,
  "watchlist": [
   {
-   "age_d": 55.9,
-   "atr": 0.5346195894565049,
-   "bar_ts": 1797465600000,
+   "age_d": 56.0,
+   "atr": 2.6608706668177935,
+   "bar_ts": 1797469200000,
    "chain": "Base",
-   "chg24h": 9.991,
-   "chg7d": 0.4,
-   "close": 24.929962932945,
-   "ema20": 24.204203729679083,
-   "ema50": 23.553216249168774,
+   "chg24h": -0.402,
+   "chg7d": 7.8,
+   "close": 147.835688651969,
+   "ema20": 147.82772513101204,
+   "ema50": 147.54565506207666,
    "fails": [],
-   "gecko_id": "venice-token",
-   "liq": 3534983,
-   "mcap": 1242703471.32789,
-   "name": "Venice Token",
+   "gecko_id": "spacex-coinbase-tokenized-stock",
+   "liq": 1016473,
+   "mcap": 4816715.51060504,
+   "name": "Space Exploration Technologies Corp.",
    "net": "base",
-   "pool": "0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "price": 25.052058494868,
-   "rsi": 62.2,
+   "pool": "0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "price": 147.494408803784,
+   "rsi": 49.8,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "VVV",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+   "symbol": "SPCXC",
+   "token": "0xb2000000000000000000007b9fcbd005511acbd5",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "vol24h": 5978069
+   "url": "https://www.geckoterminal.com/base/pools/0x880db7dda4407d99508574e680d067d1164b3cfe",
+   "vol24h": 7344794
   },
   {
-   "age_d": 51.9,
-   "atr": 0.00509465014276208,
-   "bar_ts": 1797465600000,
-   "chain": "Arbitrum",
-   "chg24h": 0.068,
-   "chg7d": -0.2,
-   "close": 0.9998584816806859,
-   "ema20": 1.000205380203814,
-   "ema50": 1.0002845555796802,
+   "age_d": 55.9,
+   "atr": 10.524255819119569,
+   "bar_ts": 1797469200000,
+   "chain": "Base",
+   "chg24h": 11.766,
+   "chg7d": 7.8,
+   "close": 460.64203975018796,
+   "ema20": 444.2770649781126,
+   "ema50": 432.18661030175144,
    "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 1590829,
-   "mcap": 2576624062.87484,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 0.999377095326654,
-   "rsi": 48.9,
+   "gecko_id": "advanced-micro-devices-inc-coinbase-tokenized-stock",
+   "liq": 389443,
+   "mcap": 535384.826221792,
+   "name": "Advanced Micro Devices, Inc.",
+   "net": "base",
+   "pool": "0x138cb591c4a7d854d796e1906af8228d84cb7642",
+   "price": 461.260920321336,
+   "rsi": 70.6,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "AMDC",
+   "token": "0xb2000000000000000000000d8ce462e99ee7a47b",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/base/pools/0x138cb591c4a7d854d796e1906af8228d84cb7642",
+   "vol24h": 6806446
+  },
+  {
+   "age_d": 580.6,
+   "atr": 0.0008110855406045564,
+   "bar_ts": 1797469200000,
+   "chain": "BSC",
+   "chg24h": 10.397,
+   "chg7d": -18.3,
+   "close": 0.030389690510599497,
+   "ema20": 0.029241108321282384,
+   "ema50": 0.029634742869526078,
+   "fails": [],
+   "gecko_id": "alaya-ai",
+   "liq": 1445636,
+   "mcap": 0.0,
+   "name": "Alaya Governance Token",
+   "net": "bsc",
+   "pool": "0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "price": 0.0305392932421664,
+   "rsi": 60.4,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
+   "symbol": "AGT",
+   "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 7103218
+   "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f",
+   "vol24h": 3771334
   }
  ]
 }
