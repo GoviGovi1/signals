@@ -22,7 +22,7 @@
     0.07212614376643436
    ],
    "lev": 1,
-   "funding_pct": 0.0624,
+   "funding_pct": 0.0602,
    "status": "tp2",
    "hits": 2,
    "opened": "2026-12-16T00:35:29+00:00",
@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0678,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": 18.06,
+   "last": 0.06757,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": 17.66,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -76,9 +76,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01711,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": 2.4,
+   "last": 0.01713,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": 2.28,
    "closed": false,
    "rsi": 41.7,
    "trade_on": "Perps 1x",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06790151300969069,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": 3.07,
+   "last": 0.06732224319026918,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": 2.19,
    "closed": false,
    "rsi": 74.1,
    "trade_on": "On-chain spot (Solana DEX)",
@@ -164,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 472.3496424963349,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": 4.05,
+   "last": 467.93942980081596,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": 3.08,
    "closed": false,
    "rsi": 70.4,
    "trade_on": "On-chain spot (Base DEX)",
@@ -204,9 +204,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05583,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": -6.12,
+   "last": 0.05611,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": -5.65,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -244,9 +244,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02702,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": -1.46,
+   "last": 0.02701,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": -1.5,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -288,9 +288,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002344,
-   "last_ts": "2026-12-17T11:25:19+00:00",
-   "move_pct": 2.0,
+   "last": 0.002347,
+   "last_ts": "2026-12-17T11:30:29+00:00",
+   "move_pct": 2.13,
    "closed": false,
    "rsi": 57.2,
    "trade_on": "Perps 1x",
@@ -8320,6 +8320,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "decentralized-finance-defi",
+    "name": "Decentralized Finance DeFi",
+    "chg7d": 0.09,
+    "top": [
+     "HYPE",
+     "STETH",
+     "WSTETH",
+     "LINK",
+     "DAI"
+    ],
+    "tracked": [
+     "LINK",
+     "HYPE",
+     "BTW",
+     "O",
+     "ENA",
+     "LIT",
+     "PUMP",
+     "UNI"
+    ]
+   },
+   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.0,
@@ -8338,28 +8360,6 @@
      "INJ",
      "ZBCN",
      "CARDS"
-    ]
-   },
-   {
-    "id": "decentralized-finance-defi",
-    "name": "Decentralized Finance DeFi",
-    "chg7d": -0.37,
-    "top": [
-     "HYPE",
-     "STETH",
-     "WSTETH",
-     "LINK",
-     "DAI"
-    ],
-    "tracked": [
-     "LINK",
-     "HYPE",
-     "BTW",
-     "O",
-     "ENA",
-     "LIT",
-     "PUMP",
-     "UNI"
     ]
    },
    {
@@ -8902,7 +8902,7 @@
   "updated": {
    "unlocks": 1797491731,
    "onchain": 1797505831,
-   "sectors": 1797506123,
+   "sectors": 1797507029,
    "listings": 1797504327,
    "fundamentals": 1797491732
   }
@@ -8941,6 +8941,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f4852398b7a2609da965932fc1ef6bf6b1ce942c82ea955bcb6ef555346ea0a4",
- "generated": "2026-12-17T11:25:27+00:00"
+ "digest": "a163a6f3bcde88886995b295f9dd528f429c830fa4aa6654a24004b55078e735",
+ "generated": "2026-12-17T11:30:36+00:00"
 }
