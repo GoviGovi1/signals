@@ -34,13 +34,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CLAUDIA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -60,6 +53,13 @@
     "no DEX candles"
    ],
    "symbol": "USELESS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "SAKURA"
   },
   {
    "chain": "Solana",
@@ -87,13 +87,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "SAKURA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
@@ -102,17 +95,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "LAURA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "GEORGE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "LAURA"
   },
   {
    "chain": "Solana",
@@ -136,6 +129,14 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "OLLIE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
     "24h volume under $250k"
    ],
    "symbol": "JIMMY"
@@ -147,13 +148,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "BLANDA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "PNUT"
   },
   {
    "chain": "Base",
@@ -227,14 +221,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "DEGEN"
+   "symbol": "CBXRP"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CBXRP"
+   "symbol": "DEGEN"
   },
   {
    "chain": "Base",
@@ -253,16 +247,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "KEYCAT"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "ELSA"
+   "symbol": "KEYCAT"
   },
   {
    "chain": "Base",
@@ -299,68 +293,101 @@
     "no DEX candles"
    ],
    "symbol": "POWER"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "EVAA"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797567026,
+ "updated": 1797570629,
  "watchlist": [
   {
-   "age_d": 1372.1,
-   "atr": 0.0017858615300735522,
-   "bar_ts": 1797562800000,
-   "chain": "Arbitrum",
-   "chg24h": 5.291,
-   "chg7d": 8.3,
-   "close": 0.10539829018265999,
-   "ema20": 0.10469564659920362,
-   "ema50": 0.10254513392368154,
-   "fails": [],
-   "gecko_id": "arbitrum",
-   "liq": 1509880,
-   "mcap": 739673920.999755,
-   "name": "Arbitrum",
-   "net": "arbitrum",
-   "pool": "0xc6f780497a95e246eb9449f5e4770916dcd6396a",
-   "price": 0.10570288107004,
-   "rsi": 55.0,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "ARB",
-   "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a",
-   "vol24h": 5372409
-  },
-  {
-   "age_d": 1309.5,
-   "atr": 0.009022619566722623,
-   "bar_ts": 1797562800000,
+   "age_d": 421.4,
+   "atr": 0.01566811720853491,
+   "bar_ts": 1797566400000,
    "chain": "Ethereum",
-   "chg24h": -0.553,
-   "chg7d": 0.0,
-   "close": 0.994475377990276,
-   "ema20": 0.994974730890751,
-   "ema50": 0.9956767794878613,
+   "chg24h": 14.6,
+   "chg7d": 105.5,
+   "close": 0.34184428221890695,
+   "ema20": 0.3340561741527276,
+   "ema50": 0.31082386944053375,
    "fails": [],
-   "gecko_id": "crvusd",
-   "liq": 7145494,
-   "mcap": 126222917.842483,
-   "name": "Curve.Fi USD Stablecoin",
+   "gecko_id": "wrapped-frax",
+   "liq": 2137355,
+   "mcap": 18485188.50828,
+   "name": "Wrapped Frax",
    "net": "eth",
-   "pool": "0x4dece678ceceb27446b35c672dc7d61f30bad69e",
-   "price": 0.994408031498935,
-   "rsi": 49.0,
+   "pool": "0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
+   "price": 0.341759726213072,
+   "rsi": 54.4,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "CRVUSD",
-   "token": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
-   "trend_up": false,
+   "symbol": "WFRAX",
+   "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0x4dece678ceceb27446b35c672dc7d61f30bad69e",
-   "vol24h": 3100897
+   "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
+   "vol24h": 4074878
+  },
+  {
+   "age_d": 72.1,
+   "atr": 0.0011093091036800883,
+   "bar_ts": 1797566400000,
+   "chain": "Solana",
+   "chg24h": 17.589,
+   "chg7d": 17.1,
+   "close": 0.012881002182570852,
+   "ema20": 0.012412219169277088,
+   "ema50": 0.011598676573407149,
+   "fails": [],
+   "gecko_id": "claudia-2",
+   "liq": 524281,
+   "mcap": 12267515.9738182,
+   "name": "Claudia",
+   "net": "solana",
+   "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "price": 0.013046887140423333,
+   "rsi": 56.9,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "CLAUDIA",
+   "token": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/solana/pools/Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+   "vol24h": 2382587
+  },
+  {
+   "age_d": 430.8,
+   "atr": 0.0005888813542906985,
+   "bar_ts": 1797566400000,
+   "chain": "BSC",
+   "chg24h": 5.596,
+   "chg7d": -12.0,
+   "close": 0.019980391261413096,
+   "ema20": 0.0200480129397814,
+   "ema50": 0.019672969759012403,
+   "fails": [],
+   "gecko_id": "lab",
+   "liq": 503071,
+   "mcap": 15474512.4053244,
+   "name": "LAB",
+   "net": "bsc",
+   "pool": "0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2",
+   "price": 0.0199519836846711,
+   "rsi": 51.5,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "LAB",
+   "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2",
+   "vol24h": 1329146
   }
  ]
 }
