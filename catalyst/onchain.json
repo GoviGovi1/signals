@@ -1,10 +1,6 @@
 {
- "checked": 38,
- "errors": [
-  "bsc: HTTPError",
-  "eth: HTTPError",
-  "arbitrum: HTTPError"
- ],
+ "checked": 85,
+ "errors": [],
  "rejected": [
   {
    "chain": "Solana",
@@ -59,14 +55,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "NOAH"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "LAURA"
@@ -85,7 +73,22 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
+   "symbol": "NOAH"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
    "symbol": "GEORGE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "PUNCH"
   },
   {
    "chain": "Solana",
@@ -94,13 +97,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "SKYNET"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "PUNCH"
   },
   {
    "chain": "Solana",
@@ -137,18 +133,18 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days",
     "24h volume under $250k"
    ],
-   "symbol": "DOOM"
+   "symbol": "DRKT"
   },
   {
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "pool younger than 7 days",
     "24h volume under $250k"
    ],
-   "symbol": "DRKT"
+   "symbol": "DOOM"
   },
   {
    "chain": "Solana",
@@ -195,8 +191,7 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
    ],
    "symbol": "REI"
   },
@@ -205,7 +200,21 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CBXRP"
+   "symbol": "AERO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ELSA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "DEGEN"
   },
   {
    "chain": "Base",
@@ -214,13 +223,6 @@
     "24h volume under $250k"
    ],
    "symbol": "LFI"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "DEGEN"
   },
   {
    "chain": "Base",
@@ -243,14 +245,21 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "AXIS"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "ANTC"
   },
   {
    "chain": "Base",
    "fails": [
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "GEN"
+   "symbol": "O"
   },
   {
    "chain": "Base",
@@ -262,155 +271,93 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "24h volume under $250k"
    ],
-   "symbol": "O"
+   "symbol": "WORTH"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "POWER"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "$BANANA"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "AKE"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797588642,
+ "updated": 1797592226,
  "watchlist": [
   {
-   "age_d": 57.3,
-   "atr": 0.005049483676346956,
-   "bar_ts": 1797584400000,
-   "chain": "Base",
-   "chg24h": 5.527,
-   "chg7d": 8.1,
-   "close": 0.350883412857804,
-   "ema20": 0.34958699834000156,
-   "ema50": 0.34072554578555475,
-   "fails": [],
-   "gecko_id": "aero",
-   "liq": 2500074,
-   "mcap": 277801806.378016,
-   "name": "Aero",
-   "net": "base",
-   "pool": "0xc85d5cb72d1aad6f152a8decad228ae4a59ac9b3",
-   "price": 0.350620738000171,
-   "rsi": 55.9,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "AERO",
-   "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0xc85d5cb72d1aad6f152a8decad228ae4a59ac9b3",
-   "vol24h": 9273491
-  },
-  {
-   "age_d": 60.2,
-   "atr": 0.0023102620496277316,
-   "bar_ts": 1797584400000,
-   "chain": "Base",
-   "chg24h": 20.047,
-   "chg7d": -6.3,
-   "close": 0.0660421449584501,
-   "ema20": 0.060986789649199014,
-   "ema50": 0.05851707379992136,
-   "fails": [],
-   "gecko_id": "axis-robotics",
-   "liq": 2377964,
-   "mcap": 11187494.83335,
-   "name": "Axis Token",
-   "net": "base",
-   "pool": "0xc19d91d99afc0332e5013a569c9721cd9ecb51a14c851f7a189a140950a627fa",
-   "price": 0.0678029989868406,
-   "rsi": 81.5,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "AXIS",
-   "token": "0x5be75e3b0aff5d1a042a5363ae36acb1d6d755ea",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0xc19d91d99afc0332e5013a569c9721cd9ecb51a14c851f7a189a140950a627fa",
-   "vol24h": 372023
-  },
-  {
-   "age_d": 478.9,
-   "atr": 0.1144742661792523,
-   "bar_ts": 1797580800000,
+   "age_d": 479.0,
+   "atr": 0.11263605391860083,
+   "bar_ts": 1797588000000,
    "chain": "BSC",
-   "chg24h": 1.003,
-   "chg7d": 0.3,
-   "close": 6.35457479024032,
-   "ema20": 6.365902324208487,
-   "ema50": 6.365538342517567,
+   "chg24h": 0.642,
+   "chg7d": 0.0,
+   "close": 6.38784106349019,
+   "ema20": 6.372217435847775,
+   "ema50": 6.36827620752743,
    "fails": [],
    "gecko_id": "ark-3",
-   "liq": 58737556,
+   "liq": 58529452,
    "mcap": 0.0,
    "name": "ARK",
    "net": "bsc",
    "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "price": 6.4134938417854,
-   "rsi": 48.6,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "ARK",
-   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "vol24h": 6458756
-  },
-  {
-   "age_d": 93.3,
-   "atr": 438.66113099629877,
-   "bar_ts": 1797580800000,
-   "chain": "Ethereum",
-   "chg24h": -0.688,
-   "chg7d": -3.9,
-   "close": 44760.528349513595,
-   "ema20": 45017.58813793388,
-   "ema50": 45022.43967102372,
-   "fails": [],
-   "gecko_id": "circle-wrapped-btc",
-   "liq": 16819515,
-   "mcap": 183691275.421105,
-   "name": "Circle Wrapped Bitcoin",
-   "net": "eth",
-   "pool": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "price": 44605.409303621,
-   "rsi": 46.2,
+   "price": 6.40207419316614,
+   "rsi": 52.0,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "CIRBTC",
-   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-   "trend_up": false,
+   "symbol": "ARK",
+   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
-   "vol24h": 2236353
+   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "vol24h": 6256985
   },
   {
-   "age_d": 332.0,
-   "atr": 0.002586966665307461,
-   "bar_ts": 1797584400000,
+   "age_d": 57.3,
+   "atr": 0.00785356255135119,
+   "bar_ts": 1797588000000,
    "chain": "Base",
-   "chg24h": -3.986,
-   "chg7d": -9.9,
-   "close": 0.10425604004429699,
-   "ema20": 0.10605361729468356,
-   "ema50": 0.10605048340898493,
+   "chg24h": -0.021,
+   "chg7d": -2.5,
+   "close": 0.7610380014817439,
+   "ema20": 0.7624960024231489,
+   "ema50": 0.7581386255625135,
    "fails": [],
-   "gecko_id": "elsa",
-   "liq": 630636,
-   "mcap": 31838405.1212607,
-   "name": "Elsa",
+   "gecko_id": "coinbase-wrapped-xrp",
+   "liq": 560012,
+   "mcap": 128251485.157806,
+   "name": "Coinbase Wrapped XRP",
    "net": "base",
-   "pool": "0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "price": 0.10371647672385,
-   "rsi": 42.9,
+   "pool": "0xf0844016f0e92099d3d56ee13c6a50df59e08781",
+   "price": 0.763288397247245,
+   "rsi": 49.6,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "ELSA",
-   "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
-   "trend_up": false,
+   "symbol": "CBXRP",
+   "token": "0xcb585250f852c6c6bf90434ab21a00f02833a4af",
+   "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "vol24h": 1616021
+   "url": "https://www.geckoterminal.com/base/pools/0xf0844016f0e92099d3d56ee13c6a50df59e08781",
+   "vol24h": 3346671
   }
  ]
 }
