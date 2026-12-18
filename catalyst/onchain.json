@@ -1,5 +1,5 @@
 {
- "checked": 88,
+ "checked": 86,
  "errors": [],
  "rejected": [
   {
@@ -21,7 +21,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "TWO"
+   "symbol": "SAKURA"
   },
   {
    "chain": "Solana",
@@ -35,7 +35,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "SAKURA"
+   "symbol": "TWO"
   },
   {
    "chain": "Solana",
@@ -66,7 +66,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SKYNET"
+   "symbol": "OLLIE"
   },
   {
    "chain": "Solana",
@@ -89,15 +89,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "OLLIE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "DMR"
+   "symbol": "SKYNET"
   },
   {
    "chain": "Solana",
@@ -112,7 +104,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "BROK"
+   "symbol": "DMR"
   },
   {
    "chain": "Solana",
@@ -150,9 +142,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "24h volume under $250k"
+    "liquidity under $250k"
    ],
-   "symbol": "SI"
+   "symbol": "JOB"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "BINU"
   },
   {
    "chain": "Base",
@@ -171,16 +171,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "DRB"
+   "symbol": "XDP"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "XDP"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
@@ -215,13 +215,6 @@
   {
    "chain": "Base",
    "fails": [
-    "pool younger than 7 days"
-   ],
-   "symbol": "GEN"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "DEGEN"
@@ -229,10 +222,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "FLOWER"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
@@ -245,6 +237,21 @@
   {
    "chain": "Base",
    "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "FLOWER"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "pool younger than 7 days"
+   ],
+   "symbol": "GEN"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "ANTC"
@@ -252,9 +259,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "AEON"
+   "symbol": "SNDKC"
   },
   {
    "chain": "Base",
@@ -266,9 +273,9 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "SNDKC"
+   "symbol": "AEON"
   },
   {
    "chain": "BSC",
@@ -290,103 +297,96 @@
     "liquidity under $250k"
    ],
    "symbol": "EVAA"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CLO"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797581430,
+ "updated": 1797585028,
  "watchlist": [
   {
    "age_d": 478.9,
-   "atr": 0.11525283977491309,
-   "bar_ts": 1797577200000,
+   "atr": 0.1144742661792523,
+   "bar_ts": 1797580800000,
    "chain": "BSC",
-   "chg24h": 0.041,
-   "chg7d": -0.4,
-   "close": 6.36882721180183,
-   "ema20": 6.3670946962378325,
-   "ema50": 6.365985187617186,
+   "chg24h": 1.003,
+   "chg7d": 0.3,
+   "close": 6.35457479024032,
+   "ema20": 6.365902324208487,
+   "ema50": 6.365538342517567,
    "fails": [],
    "gecko_id": "ark-3",
-   "liq": 58609425,
+   "liq": 58737556,
    "mcap": 0.0,
    "name": "ARK",
    "net": "bsc",
    "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "price": 6.40209873727862,
-   "rsi": 50.2,
+   "price": 6.4134938417854,
+   "rsi": 48.6,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "ARK",
    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-   "trend_up": true,
+   "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
-   "vol24h": 6486184
+   "vol24h": 6458756
   },
   {
-   "age_d": 57.2,
-   "atr": 0.008334785186652401,
-   "bar_ts": 1797577200000,
+   "age_d": 57.3,
+   "atr": 0.008022953799387238,
+   "bar_ts": 1797580800000,
    "chain": "Base",
-   "chg24h": 0.922,
-   "chg7d": -2.0,
-   "close": 0.758757571221971,
-   "ema20": 0.7641937972397542,
-   "ema50": 0.758211994892813,
+   "chg24h": 0.133,
+   "chg7d": -2.6,
+   "close": 0.7579598662223289,
+   "ema20": 0.7636000895362774,
+   "ema50": 0.7582017752568362,
    "fails": [],
    "gecko_id": "coinbase-wrapped-xrp",
-   "liq": 540370,
-   "mcap": 127711319.950054,
+   "liq": 584756,
+   "mcap": 126993307.285494,
    "name": "Coinbase Wrapped XRP",
    "net": "base",
    "pool": "0xf0844016f0e92099d3d56ee13c6a50df59e08781",
-   "price": 0.760073605279559,
-   "rsi": 47.0,
+   "price": 0.75573544828784,
+   "rsi": 46.4,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "CBXRP",
    "token": "0xcb585250f852c6c6bf90434ab21a00f02833a4af",
-   "trend_up": true,
+   "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0xf0844016f0e92099d3d56ee13c6a50df59e08781",
-   "vol24h": 3491204
+   "vol24h": 3465536
   },
   {
-   "age_d": 332.0,
-   "atr": 0.0026918012756250776,
-   "bar_ts": 1797577200000,
-   "chain": "Base",
-   "chg24h": -2.04,
-   "chg7d": -4.5,
-   "close": 0.103886950753322,
-   "ema20": 0.10640817684329615,
-   "ema50": 0.10618334654151725,
+   "age_d": 93.3,
+   "atr": 438.66113099629877,
+   "bar_ts": 1797580800000,
+   "chain": "Ethereum",
+   "chg24h": -0.688,
+   "chg7d": -3.9,
+   "close": 44760.528349513595,
+   "ema20": 45017.58813793388,
+   "ema50": 45022.43967102372,
    "fails": [],
-   "gecko_id": "elsa",
-   "liq": 635466,
-   "mcap": 32170800.4585334,
-   "name": "Elsa",
-   "net": "base",
-   "pool": "0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "price": 0.104861480306373,
-   "rsi": 41.2,
+   "gecko_id": "circle-wrapped-btc",
+   "liq": 16819515,
+   "mcap": 183691275.421105,
+   "name": "Circle Wrapped Bitcoin",
+   "net": "eth",
+   "pool": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "price": 44605.409303621,
+   "rsi": 46.2,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
    ],
-   "symbol": "ELSA",
-   "token": "0x29cc30f9d113b356ce408667aa6433589cecbdca",
+   "symbol": "CIRBTC",
+   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x83f3aca29bc79b048b99c56013475570acc97ccf",
-   "vol24h": 1734616
+   "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b",
+   "vol24h": 2236353
   }
  ]
 }
