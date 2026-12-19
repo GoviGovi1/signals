@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0002813,
-   "last_ts": "2026-12-19T18:25:28+00:00",
-   "move_pct": -6.11,
+   "last": 0.0002829,
+   "last_ts": "2026-12-19T18:30:30+00:00",
+   "move_pct": -5.57,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 65.74879454640549,
-   "last_ts": "2026-12-19T18:25:28+00:00",
-   "move_pct": -0.6,
+   "last": 65.736136025861,
+   "last_ts": "2026-12-19T18:30:30+00:00",
+   "move_pct": -0.62,
    "closed": false,
    "rsi": 64.4,
    "trade_on": "On-chain spot (Base DEX)",
@@ -120,7 +120,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.02476,
-   "last_ts": "2026-12-19T18:25:28+00:00",
+   "last_ts": "2026-12-19T18:30:30+00:00",
    "move_pct": 1.23,
    "closed": false,
    "rsi": 64.3,
@@ -165,9 +165,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 178.63,
-   "last_ts": "2026-12-19T18:25:28+00:00",
-   "move_pct": 6.02,
+   "last": 178.51,
+   "last_ts": "2026-12-19T18:30:30+00:00",
+   "move_pct": 5.95,
    "closed": false,
    "rsi": 69.8,
    "trade_on": "Spot",
@@ -210,7 +210,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06587,
-   "last_ts": "2026-12-19T18:25:28+00:00",
+   "last_ts": "2026-12-19T18:30:30+00:00",
    "move_pct": 0.02,
    "closed": false,
    "rsi": 58.5,
@@ -246,7 +246,7 @@
     0.00928162356272091
    ],
    "lev": 1,
-   "funding_pct": -0.0421,
+   "funding_pct": -0.0415,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-19T01:00:00+00:00",
@@ -254,9 +254,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.008088,
-   "last_ts": "2026-12-19T18:25:28+00:00",
-   "move_pct": -0.58,
+   "last": 0.008087,
+   "last_ts": "2026-12-19T18:30:30+00:00",
+   "move_pct": -0.59,
    "closed": false,
    "rsi": 65.3,
    "trade_on": "Perps 1x",
@@ -298,9 +298,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2414,
-   "last_ts": "2026-12-19T18:25:28+00:00",
-   "move_pct": 0.79,
+   "last": 0.2413,
+   "last_ts": "2026-12-19T18:30:30+00:00",
+   "move_pct": 0.75,
    "closed": false,
    "rsi": 64.2,
    "trade_on": "Perps 1x",
@@ -8374,28 +8374,6 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
-    "id": "decentralized-finance-defi",
-    "name": "Decentralized Finance DeFi",
-    "chg7d": 5.69,
-    "top": [
-     "HYPE",
-     "STETH",
-     "WSTETH",
-     "LINK",
-     "DAI"
-    ],
-    "tracked": [
-     "LINK",
-     "HYPE",
-     "UNI",
-     "ENA",
-     "PUMP",
-     "BTW",
-     "AAVE",
-     "LIT"
-    ]
-   },
-   {
     "id": "decentralized-exchange",
     "name": "Decentralized Exchange",
     "chg7d": 5.25,
@@ -8437,6 +8415,28 @@
      "NOT",
      "PENGU",
      "FLOKI"
+    ]
+   },
+   {
+    "id": "decentralized-finance-defi",
+    "name": "Decentralized Finance DeFi",
+    "chg7d": 4.63,
+    "top": [
+     "HYPE",
+     "STETH",
+     "WSTETH",
+     "LINK",
+     "DAI"
+    ],
+    "tracked": [
+     "LINK",
+     "HYPE",
+     "UNI",
+     "ENA",
+     "PUMP",
+     "BTW",
+     "AAVE",
+     "LIT"
     ]
    },
    {
@@ -8955,7 +8955,7 @@
   "updated": {
    "unlocks": 1797688237,
    "onchain": 1797703826,
-   "sectors": 1797704141,
+   "sectors": 1797705030,
    "listings": 1797704141,
    "fundamentals": 1797688239
   }
@@ -8994,6 +8994,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "1b6305b10b8a229fa9ddebbfda18f5d9872962f730ca8af3459409aa957d2f0f",
- "generated": "2026-12-19T18:25:33+00:00"
+ "digest": "400c57a846211df550ddc7d03654389adf1e28cd1bc8c65fdbc5a72a0eef42c9",
+ "generated": "2026-12-19T18:30:35+00:00"
 }
