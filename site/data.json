@@ -1,52 +1,6 @@
 {
  "open": [
   {
-   "id": "TAO-SPOT-1797638400",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke out of a 10-day range at 165.54 (range 139.68\u2013165.54) on 1.6x volume",
-    "News (bullish, Cointelegraph, 3h ago): Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
-    "Timeframes: 1d flat, 4h down, 4h structure mixed",
-    "Next resistance 178.59 (2.4R away, 4h swing)",
-    "Stop 164.14 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 16.7% over 7d",
-    "OI +2% 24h",
-    "Sector: Layer 1 +1.9% 7d (leading, #3 of 20)",
-    "Track record: +2.4R on TAO in the last 45 days (backtest)"
-   ],
-   "coin": "TAO",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 168.49,
-   "sl0": 164.26510927396552,
-   "sl": 168.49,
-   "tps": [
-    178.35095949363915,
-    181.90370064355596,
-    187.73820230665885
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp2",
-   "hits": 2,
-   "opened": "2026-12-19T01:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 169.36,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 0.52,
-   "closed": false,
-   "rsi": 69.8,
-   "trade_on": "Spot",
-   "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
-   "chart": "charts/TAO-SPOT-1797638400.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "LIGHT-PERP-1797645600",
    "kind": "TA",
    "score": 1,
@@ -80,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2491,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 4.01,
+   "last": 0.2493,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 4.09,
    "closed": false,
    "rsi": 64.2,
    "trade_on": "Perps 1x",
@@ -112,24 +66,24 @@
    "side": "SHORT",
    "entry": 0.05426,
    "sl0": 0.055074144244206626,
-   "sl": 0.055074144244206626,
+   "sl": 0.05426,
    "tps": [
     0.051414194597637033,
     0.05060005035343041,
     0.04978590610922379
    ],
    "lev": 1,
-   "funding_pct": -0.0063,
-   "status": "open",
-   "hits": 0,
+   "funding_pct": -0.0071,
+   "status": "tp1",
+   "hits": 1,
    "opened": "2026-12-20T02:00:00+00:00",
    "closed_at": null,
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05187,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 4.4,
+   "last": 0.05151,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 5.07,
    "closed": false,
    "rsi": 31.8,
    "trade_on": "Perps 1x",
@@ -164,16 +118,16 @@
    ],
    "lev": 1,
    "funding_pct": 0.005,
-   "status": "tp1",
-   "hits": 1,
+   "status": "tp2",
+   "hits": 2,
    "opened": "2026-12-20T03:00:00+00:00",
    "closed_at": null,
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3083,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 3.72,
+   "last": 0.3051,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 4.72,
    "closed": false,
    "rsi": 41.5,
    "trade_on": "Perps 1x",
@@ -216,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.08077,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 5.98,
+   "last": 0.08027,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 6.57,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -260,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13518618550152198,
-   "last_ts": "2026-12-20T22:30:36+00:00",
-   "move_pct": 2.3,
+   "last": 0.13442792232902398,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 1.73,
    "closed": false,
    "rsi": 72.5,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -272,6 +226,52 @@
   }
  ],
  "closed": [
+  {
+   "id": "TAO-SPOT-1797638400",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 10-day range at 165.54 (range 139.68\u2013165.54) on 1.6x volume",
+    "News (bullish, Cointelegraph, 3h ago): Bittensor upgrades to quantum-resistant signatures with emergency \u2018kill switch\u2019 https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch",
+    "Timeframes: 1d flat, 4h down, 4h structure mixed",
+    "Next resistance 178.59 (2.4R away, 4h swing)",
+    "Stop 164.14 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 16.7% over 7d",
+    "OI +2% 24h",
+    "Sector: Layer 1 +1.9% 7d (leading, #3 of 20)",
+    "Track record: +2.4R on TAO in the last 45 days (backtest)"
+   ],
+   "coin": "TAO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 168.49,
+   "sl0": 164.26510927396552,
+   "sl": 168.49,
+   "tps": [
+    178.35095949363915,
+    181.90370064355596,
+    187.73820230665885
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped_be",
+   "hits": 2,
+   "opened": "2026-12-19T01:00:00+00:00",
+   "closed_at": "2026-12-20T22:35:27+00:00",
+   "exit_price": 168.49,
+   "result_r": 1.377,
+   "result_pct": 3.45,
+   "last": 168.3,
+   "last_ts": "2026-12-20T22:35:27+00:00",
+   "move_pct": 0.52,
+   "closed": true,
+   "rsi": 69.8,
+   "trade_on": "Spot",
+   "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
+   "chart": "charts/TAO-SPOT-1797638400.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "HYPE-DEX-base-0x15d0e0c5-1797627600",
    "kind": "ONCHAIN",
@@ -2014,7 +2014,7 @@
    "rsi": 82.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/AXS-SPOT-1797516000.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2849,66 +2849,26 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "IMX-PERP-HOT-20803",
-   "kind": "HOT",
-   "score": 361.31,
-   "reasons": [
-    "24h hot mover +30% with volume spike (1.9x the prior 3 days)",
-    "24h volume $1.7M on the OKX perp book, listed 1854 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.064262 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "IMX",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.06694,
-   "sl0": 0.0642624,
-   "sl": 0.06694,
-   "tps": [
-    0.0696176,
-    0.0722952,
-    0.0749728
-   ],
-   "lev": 1,
-   "funding_pct": -0.3385,
-   "status": "tp3",
-   "hits": 3,
-   "opened": "2026-12-16T00:00:31+00:00",
-   "closed_at": "2026-12-16T02:55:23+00:00",
-   "exit_price": 0.0749728,
-   "result_r": 2.25,
-   "result_pct": 9.0,
-   "last": 0.07525,
-   "last_ts": "2026-12-16T02:55:23+00:00",
-   "move_pct": 11.2,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "the perp book is where the 24h move and volume are; thin perp market, so 1x",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 576,
-   "wins": 257,
+   "trades": 577,
+   "wins": 258,
    "losses": 319,
-   "win_rate": 44.6,
-   "total_r": 41.93,
-   "avg_r": 0.073,
-   "total_pct": 153.95
+   "win_rate": 44.7,
+   "total_r": 43.3,
+   "avg_r": 0.075,
+   "total_pct": 157.4
   },
   "SPOT": {
-   "trades": 182,
-   "wins": 62,
+   "trades": 183,
+   "wins": 63,
    "losses": 120,
-   "win_rate": 34.1,
-   "total_r": -38.13,
-   "avg_r": -0.21,
-   "total_pct": -58.08
+   "win_rate": 34.4,
+   "total_r": -36.76,
+   "avg_r": -0.201,
+   "total_pct": -54.63
   },
   "PERP": {
    "trades": 361,
@@ -2948,13 +2908,13 @@
     "total_pct": 16.97
    },
    "TA": {
-    "trades": 381,
-    "wins": 159,
+    "trades": 382,
+    "wins": 160,
     "losses": 222,
-    "win_rate": 41.7,
-    "total_r": 35.63,
-    "avg_r": 0.094,
-    "total_pct": 137.56
+    "win_rate": 41.9,
+    "total_r": 37.01,
+    "avg_r": 0.097,
+    "total_pct": 141.01
    }
   },
   "coins": {
@@ -4785,6 +4745,15 @@
     "avg_r": 0.25,
     "total_pct": 2.03
    },
+   "TAO": {
+    "trades": 1,
+    "wins": 1,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_r": 1.38,
+    "avg_r": 1.377,
+    "total_pct": 3.45
+   },
    "TIA": {
     "trades": 3,
     "wins": 1,
@@ -5101,7 +5070,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8953,7 +8922,7 @@
    "unlocks": 1797797125,
    "onchain": 1797804929,
    "sectors": 1797805835,
-   "listings": 1797802245,
+   "listings": 1797806127,
    "fundamentals": 1797797125
   }
  },
@@ -8991,6 +8960,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "2aafde6c2c54abe15e2db796671fe1e3ac799ef7d2f38f508a824a0c540cfda5",
- "generated": "2026-12-20T22:30:41+00:00"
+ "digest": "7450b6acc8429036aea2ca0b9fb522d4737db6182be522af1a864ef56a23b23a",
+ "generated": "2026-12-20T22:35:39+00:00"
 }
