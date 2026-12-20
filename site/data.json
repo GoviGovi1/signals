@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 66.619302553564,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 0.72,
+   "last": 66.318619561691,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 0.26,
    "closed": false,
    "rsi": 64.4,
    "trade_on": "On-chain spot (Base DEX)",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 172.21,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 2.21,
+   "last": 171.71,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 1.91,
    "closed": false,
    "rsi": 69.8,
    "trade_on": "Spot",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2488,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 3.88,
+   "last": 0.2492,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 4.05,
    "closed": false,
    "rsi": 64.2,
    "trade_on": "Perps 1x",
@@ -171,9 +171,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05239,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 3.45,
+   "last": 0.05227,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 3.67,
    "closed": false,
    "rsi": 31.8,
    "trade_on": "Perps 1x",
@@ -207,7 +207,7 @@
     0.2909209459712205
    ],
    "lev": 1,
-   "funding_pct": 0.0026,
+   "funding_pct": 0.0007,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-20T03:00:00+00:00",
@@ -215,59 +215,14 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.313,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 2.25,
+   "last": 0.3119,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 2.59,
    "closed": false,
    "rsi": 41.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ENSO-PERP-1797732000.png",
-   "setup": "BREAKOUT20"
-  },
-  {
-   "id": "MERL-PERP-1797732000",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 3.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next support 0.024673 (2.2R away, swing)",
-    "Stop 0.025696 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 3.7% over 7d",
-    "OI +2% 24h",
-    "Sector: Layer 2 +3.5% 7d (middle, #7 of 20)",
-    "Track record: +0.6R on MERL in the last 45 days (backtest)"
-   ],
-   "coin": "MERL",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.02538,
-   "sl0": 0.025696338444097012,
-   "sl": 0.025696338444097012,
-   "tps": [
-    0.024704277810483885,
-    0.02446094447715055,
-    0.023890944477150552
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-20T03:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.02559,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": -0.83,
-   "closed": false,
-   "rsi": 26.0,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/MERL-PERP-1797732000.png",
    "setup": "BREAKOUT20"
   },
   {
@@ -305,9 +260,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.08424,
-   "last_ts": "2026-12-20T18:00:37+00:00",
-   "move_pct": 1.94,
+   "last": 0.08386,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": 2.39,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -361,6 +316,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "MERL-PERP-1797732000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 3.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next support 0.024673 (2.2R away, swing)",
+    "Stop 0.025696 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 3.7% over 7d",
+    "OI +2% 24h",
+    "Sector: Layer 2 +3.5% 7d (middle, #7 of 20)",
+    "Track record: +0.6R on MERL in the last 45 days (backtest)"
+   ],
+   "coin": "MERL",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.02538,
+   "sl0": 0.025696338444097012,
+   "sl": 0.025696338444097012,
+   "tps": [
+    0.024704277810483885,
+    0.02446094447715055,
+    0.023890944477150552
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-20T03:00:00+00:00",
+   "closed_at": "2026-12-20T18:16:27+00:00",
+   "exit_price": 0.025696338444097012,
+   "result_r": -1.0,
+   "result_pct": -1.25,
+   "last": 0.02561,
+   "last_ts": "2026-12-20T18:16:27+00:00",
+   "move_pct": -0.83,
+   "closed": true,
+   "rsi": 26.0,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/MERL-PERP-1797732000.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "VVV-DEX-base-0xacfe6019-1797768000",
    "kind": "ONCHAIN",
@@ -2934,57 +2934,17 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "O-PERP-HOT-20802",
-   "kind": "HOT",
-   "score": 3993.75,
-   "reasons": [
-    "24h hot mover +85% with volume spike (12.0x the prior 3 days)",
-    "24h volume $72.7M on the OKX perp book, listed 180 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.95122 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "O",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 1.0598,
-   "sl0": 0.9512220356863742,
-   "sl": 1.0598,
-   "tps": [
-    1.1683779643136258,
-    1.2769559286272518,
-    1.3855338929408776
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-15T00:00:36+00:00",
-   "closed_at": "2026-12-15T13:40:24+00:00",
-   "exit_price": 1.0598,
-   "result_r": 0.25,
-   "result_pct": 2.56,
-   "last": 1.0678,
-   "last_ts": "2026-12-15T13:40:24+00:00",
-   "move_pct": 1.75,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 574,
+   "trades": 575,
    "wins": 256,
-   "losses": 318,
-   "win_rate": 44.6,
-   "total_r": 42.55,
-   "avg_r": 0.074,
-   "total_pct": 154.07
+   "losses": 319,
+   "win_rate": 44.5,
+   "total_r": 41.55,
+   "avg_r": 0.072,
+   "total_pct": 152.82
   },
   "SPOT": {
    "trades": 182,
@@ -2996,13 +2956,13 @@
    "total_pct": -58.08
   },
   "PERP": {
-   "trades": 360,
+   "trades": 361,
    "wins": 178,
-   "losses": 182,
-   "win_rate": 49.4,
-   "total_r": 83.32,
-   "avg_r": 0.231,
-   "total_pct": 196.31
+   "losses": 183,
+   "win_rate": 49.3,
+   "total_r": 82.32,
+   "avg_r": 0.228,
+   "total_pct": 195.06
   },
   "DEX": {
    "trades": 32,
@@ -3033,13 +2993,13 @@
     "total_pct": 15.84
    },
    "TA": {
-    "trades": 380,
+    "trades": 381,
     "wins": 159,
-    "losses": 221,
-    "win_rate": 41.8,
-    "total_r": 36.63,
-    "avg_r": 0.096,
-    "total_pct": 138.81
+    "losses": 222,
+    "win_rate": 41.7,
+    "total_r": 35.63,
+    "avg_r": 0.094,
+    "total_pct": 137.56
    }
   },
   "coins": {
@@ -4295,13 +4255,13 @@
     "total_pct": 9.0
    },
    "MERL": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "win_rate": 0.0,
-    "total_r": -1.0,
+    "total_r": -2.0,
     "avg_r": -1.0,
-    "total_pct": -4.89
+    "total_pct": -6.14
    },
    "MET": {
     "trades": 1,
@@ -5186,7 +5146,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8394,42 +8354,42 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.3666331573154,
-    "liq": 58727238,
-    "vol24h": 5726956,
-    "age_d": 481.2,
-    "chg24h": 0.121,
-    "chg7d": -0.3,
-    "mcap": 0.0,
+    "chain": "Base",
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "price": 30.9464639089514,
+    "liq": 2715218,
+    "vol24h": 5729932,
+    "age_d": 59.6,
+    "chg24h": 11.103,
+    "chg7d": 30.4,
+    "mcap": 1536680207.39485,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 44.5,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "trend_up": true,
+    "rsi": 55.4,
+    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
    },
    {
-    "chain": "BSC",
-    "symbol": "CLO",
-    "name": "Yei Finance",
-    "token": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
-    "price": 0.0468417704921599,
-    "liq": 859541,
-    "vol24h": 3203170,
-    "age_d": 433.4,
-    "chg24h": 13.396,
-    "chg7d": 32.7,
-    "mcap": 18687264.0840887,
+    "chain": "Solana",
+    "symbol": "BIRB",
+    "name": "Moonbirds",
+    "token": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+    "price": 0.08359740130078473,
+    "liq": 1646795,
+    "vol24h": 3403643,
+    "age_d": 233.8,
+    "chg24h": -3.616,
+    "chg7d": 30.0,
+    "mcap": 23823135.68445,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 63.0,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x8d23f1230c18b8a6e2c7fd5f74fb5b11e3c023018438328022278fd8cd015263"
+    "trend_up": true,
+    "rsi": 48.0,
+    "url": "https://www.geckoterminal.com/solana/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1"
    }
   ],
   "onchain_checked": 79,
@@ -8502,28 +8462,6 @@
     ]
    },
    {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": 2.03,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "ETH",
-     "BTC",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
-     "ZEC"
-    ]
-   },
-   {
     "id": "artificial-intelligence",
     "name": "Artificial Intelligence",
     "chg7d": 1.95,
@@ -8543,6 +8481,28 @@
      "FET",
      "ALLO",
      "EIGEN"
+    ]
+   },
+   {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": 1.75,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "ETH",
+     "BTC",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
+     "ZEC"
     ]
    },
    {
@@ -9015,8 +8975,8 @@
   ],
   "updated": {
    "unlocks": 1797775239,
-   "onchain": 1797786628,
-   "sectors": 1797789637,
+   "onchain": 1797790526,
+   "sectors": 1797790526,
    "listings": 1797787229,
    "fundamentals": 1797775240
   }
@@ -9055,6 +9015,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "973b6b789a4abf9ab06ccf67f7fb1bcea4f595432eb2f7da31c34738cee414c6",
- "generated": "2026-12-20T18:01:09+00:00"
+ "digest": "d912ea9db8c7899b2d10cfb3c918a4089cfe8acb57726d88dab346e891e69e5c",
+ "generated": "2026-12-20T18:16:36+00:00"
 }
