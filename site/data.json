@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.02482,
-   "last_ts": "2026-12-20T01:55:36+00:00",
+   "last_ts": "2026-12-20T02:00:51+00:00",
    "move_pct": 1.47,
    "closed": false,
    "rsi": 64.3,
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 177.66,
-   "last_ts": "2026-12-20T01:55:36+00:00",
-   "move_pct": 5.44,
+   "last": 177.17,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": 5.15,
    "closed": false,
    "rsi": 69.8,
    "trade_on": "Spot",
@@ -170,7 +170,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06594,
-   "last_ts": "2026-12-20T01:55:36+00:00",
+   "last_ts": "2026-12-20T02:00:51+00:00",
    "move_pct": 0.12,
    "closed": false,
    "rsi": 58.5,
@@ -206,7 +206,7 @@
     0.00928162356272091
    ],
    "lev": 1,
-   "funding_pct": -0.0172,
+   "funding_pct": -0.0193,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-19T01:00:00+00:00",
@@ -215,7 +215,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.008121,
-   "last_ts": "2026-12-20T01:55:36+00:00",
+   "last_ts": "2026-12-20T02:00:51+00:00",
    "move_pct": -0.17,
    "closed": false,
    "rsi": 65.3,
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.24,
-   "last_ts": "2026-12-20T01:55:36+00:00",
-   "move_pct": 0.21,
+   "last": 0.2399,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": 0.17,
    "closed": false,
    "rsi": 64.2,
    "trade_on": "Perps 1x",
@@ -290,7 +290,7 @@
     0.09358425238321341
    ],
    "lev": 1,
-   "funding_pct": 0.0631,
+   "funding_pct": 0.0654,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-20T00:00:41+00:00",
@@ -298,9 +298,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07842,
-   "last_ts": "2026-12-20T01:55:36+00:00",
-   "move_pct": -2.4,
+   "last": 0.0786,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": -2.18,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -338,9 +338,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002512,
-   "last_ts": "2026-12-20T01:55:36+00:00",
-   "move_pct": 6.94,
+   "last": 0.002514,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": 7.02,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -378,15 +378,62 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11364,
-   "last_ts": "2026-12-20T01:55:36+00:00",
-   "move_pct": 0.14,
+   "last": 0.11393,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": 0.4,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/USELESS-PERP-HOT-20807.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "AVNT-PERP-1797728400",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke down from a 2-day range at 0.05474 (range 0.05474\u20130.05722) on 0.5x volume",
+    "Timeframes: 1d up, 4h down, 4h structure mixed",
+    "Next support 0.051331 (3.6R away, 4h swing/swing/volume node)",
+    "Stop 0.055074 (above the breakdown level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 6.0% over 7d",
+    "OI +4% 24h",
+    "Fees +21% 7d",
+    "price only +5% 7d",
+    "Sector: Decentralized Perpetuals +0.7% 7d (middle, #15 of 20)",
+    "Track record: +0.1R on AVNT in the last 45 days (backtest)"
+   ],
+   "coin": "AVNT",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.05426,
+   "sl0": 0.055074144244206626,
+   "sl": 0.055074144244206626,
+   "tps": [
+    0.051414194597637033,
+    0.05060005035343041,
+    0.04978590610922379
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-20T02:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.0541,
+   "last_ts": "2026-12-20T02:00:51+00:00",
+   "move_pct": 0.29,
+   "closed": false,
+   "rsi": 31.8,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/AVNT-PERP-1797728400.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -5206,7 +5253,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 9
+  "open": 10
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8690,6 +8737,23 @@
     ]
    },
    {
+    "id": "storage",
+    "name": "Storage",
+    "chg7d": 1.3,
+    "top": [
+     "FIL",
+     "BTT",
+     "AR",
+     "ICNT",
+     "AIOZ"
+    ],
+    "tracked": [
+     "FIL",
+     "AR",
+     "WAL"
+    ]
+   },
+   {
     "id": "depin",
     "name": "DePIN",
     "chg7d": 1.2,
@@ -8730,23 +8794,6 @@
      "API3",
      "BAND",
      "UMA"
-    ]
-   },
-   {
-    "id": "storage",
-    "name": "Storage",
-    "chg7d": 0.84,
-    "top": [
-     "FIL",
-     "BTT",
-     "ICNT",
-     "AR",
-     "AIOZ"
-    ],
-    "tracked": [
-     "FIL",
-     "AR",
-     "WAL"
     ]
    },
    {
@@ -9051,7 +9098,7 @@
   "updated": {
    "unlocks": 1797731726,
    "onchain": 1797729028,
-   "sectors": 1797731130,
+   "sectors": 1797732051,
    "listings": 1797730529,
    "fundamentals": 1797731726
   }
@@ -9090,6 +9137,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f82dc5389b0dffd0055dc2fc167121ceecc726517a8a152eb7e47ee8cd746d3f",
- "generated": "2026-12-20T01:55:42+00:00"
+ "digest": "8cb9e234747b4e18207c1653e200443812b611a432f1f9bfe6de25c29fc9341f",
+ "generated": "2026-12-20T02:01:31+00:00"
 }
