@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 65.81379440379129,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": -0.5,
+   "last": 66.1092506174347,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": -0.05,
    "closed": false,
    "rsi": 64.4,
    "trade_on": "On-chain spot (Base DEX)",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 174.91,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": 3.81,
+   "last": 175.18,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": 3.97,
    "closed": false,
    "rsi": 69.8,
    "trade_on": "Spot",
@@ -125,7 +125,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06562,
-   "last_ts": "2026-12-20T03:55:27+00:00",
+   "last_ts": "2026-12-20T04:00:38+00:00",
    "move_pct": -0.36,
    "closed": false,
    "rsi": 58.5,
@@ -169,7 +169,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.24,
-   "last_ts": "2026-12-20T03:55:27+00:00",
+   "last_ts": "2026-12-20T04:00:38+00:00",
    "move_pct": 0.21,
    "closed": false,
    "rsi": 64.2,
@@ -208,9 +208,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1135,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": 0.02,
+   "last": 0.11395,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": 0.41,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -255,9 +255,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05403,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": 0.42,
+   "last": 0.05407,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": 0.35,
    "closed": false,
    "rsi": 31.8,
    "trade_on": "Perps 1x",
@@ -299,9 +299,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.32,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": 0.06,
+   "last": 0.3202,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": -0.0,
    "closed": false,
    "rsi": 41.5,
    "trade_on": "Perps 1x",
@@ -344,14 +344,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02549,
-   "last_ts": "2026-12-20T03:55:27+00:00",
-   "move_pct": -0.43,
+   "last": 0.02545,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": -0.28,
    "closed": false,
    "rsi": 26.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/MERL-PERP-1797732000.png",
+   "setup": "BREAKOUT20"
+  },
+  {
+   "id": "FET-PERP-1797735600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 4.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next support 0.07771 (2.3R away, 4h swing/swing)",
+    "Stop 0.089516 (2 ATR); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 4.7% over 7d",
+    "OI +7% 24h with breakout",
+    "Sector: AI Agents +2.9% 7d (leading, #4 of 20)",
+    "Track record: +2.0R on FET in the last 45 days (backtest)"
+   ],
+   "coin": "FET",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.08591,
+   "sl0": 0.0895161739040681,
+   "sl": 0.0895161739040681,
+   "tps": [
+    0.0779804630428051,
+    0.074374289138737,
+    0.0707681152346689
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-20T04:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.08605,
+   "last_ts": "2026-12-20T04:00:38+00:00",
+   "move_pct": -0.16,
+   "closed": false,
+   "rsi": 34.9,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/FET-PERP-1797735600.png",
    "setup": "BREAKOUT20"
   }
  ],
@@ -5167,7 +5212,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 9
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8458,28 +8503,6 @@
     ]
    },
    {
-    "id": "artificial-intelligence",
-    "name": "Artificial Intelligence",
-    "chg7d": 4.2,
-    "top": [
-     "NEAR",
-     "TAO",
-     "VVV",
-     "SN0",
-     "PIEVERSE"
-    ],
-    "tracked": [
-     "NEAR",
-     "PIEVERSE",
-     "TAO",
-     "VVV",
-     "VIRTUAL",
-     "ALLO",
-     "EGLD",
-     "FET"
-    ]
-   },
-   {
     "id": "decentralized-exchange",
     "name": "Decentralized Exchange",
     "chg7d": 4.18,
@@ -8692,6 +8715,28 @@
      "RENDER",
      "LPT",
      "GRT"
+    ]
+   },
+   {
+    "id": "artificial-intelligence",
+    "name": "Artificial Intelligence",
+    "chg7d": 0.95,
+    "top": [
+     "NEAR",
+     "TAO",
+     "VVV",
+     "SN0",
+     "PIEVERSE"
+    ],
+    "tracked": [
+     "NEAR",
+     "PIEVERSE",
+     "TAO",
+     "VVV",
+     "VIRTUAL",
+     "ALLO",
+     "EGLD",
+     "FET"
     ]
    },
    {
@@ -9017,7 +9062,7 @@
   "updated": {
    "unlocks": 1797731726,
    "onchain": 1797736228,
-   "sectors": 1797738329,
+   "sectors": 1797739238,
    "listings": 1797738029,
    "fundamentals": 1797731726
   }
@@ -9056,6 +9101,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3b97d4b1e4fc3d9a75fb0d2fdb8e30758978731d853770d04e31c9f385189620",
- "generated": "2026-12-20T03:55:32+00:00"
+ "digest": "131c9ca63fe5e96d8158e973e78fe32e9df043113c58b7cc74daffcea50e0021",
+ "generated": "2026-12-20T04:01:15+00:00"
 }
