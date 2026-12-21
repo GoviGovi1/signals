@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2502,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 4.47,
+   "last": 0.2506,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 4.63,
    "closed": false,
    "rsi": 64.2,
    "trade_on": "Perps 1x",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05128,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 5.49,
+   "last": 0.05098,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 6.04,
    "closed": false,
    "rsi": 31.8,
    "trade_on": "Perps 1x",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3078,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 3.87,
+   "last": 0.3084,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 3.69,
    "closed": false,
    "rsi": 41.5,
    "trade_on": "Perps 1x",
@@ -162,7 +162,7 @@
     0.0707681152346689
    ],
    "lev": 1,
-   "funding_pct": -0.0069,
+   "funding_pct": -0.0086,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-20T04:00:00+00:00",
@@ -170,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07928,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 7.72,
+   "last": 0.07877,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 8.31,
    "closed": false,
    "rsi": 34.9,
    "trade_on": "Perps 1x",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.13684468128150498,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 3.56,
+   "last": 0.136123818848936,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 3.01,
    "closed": false,
    "rsi": 72.5,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -254,9 +254,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01049,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": -8.14,
+   "last": 0.01052,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": -7.88,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -286,7 +286,7 @@
     0.06434461422407013
    ],
    "lev": 1,
-   "funding_pct": -0.0619,
+   "funding_pct": -0.0624,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-21T00:00:43+00:00",
@@ -294,15 +294,61 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05387,
-   "last_ts": "2026-12-21T00:55:21+00:00",
-   "move_pct": 0.54,
+   "last": 0.05366,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 0.15,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": "charts/STRK-PERP-HOT-20808.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "KMNO-PERP-1797811200",
+   "kind": "TA",
+   "score": 2,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 0.4x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "No support below in the last 50 days",
+    "Stop 0.017036 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 3.8% over 7d",
+    "OI +6% 24h with breakout",
+    "Fees -22% 7d",
+    "Sector: Lending Borrowing -2.1% 7d (lagging, #19 of 20)",
+    "Track record: +6.3R on KMNO in the last 45 days (backtest)"
+   ],
+   "coin": "KMNO",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.01668,
+   "sl0": 0.017036036106958655,
+   "sl": 0.017036036106958655,
+   "tps": [
+    0.016323963893041346,
+    0.015967927786082692,
+    0.015611891679124038
+   ],
+   "lev": 1,
+   "funding_pct": -0.0127,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-21T01:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.01666,
+   "last_ts": "2026-12-21T01:00:39+00:00",
+   "move_pct": 0.12,
+   "closed": false,
+   "rsi": 30.5,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/KMNO-PERP-1797811200.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
@@ -5150,7 +5196,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 7
+  "open": 8
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8615,28 +8661,6 @@
     ]
    },
    {
-    "id": "decentralized-perpetuals",
-    "name": "Decentralized Perpetuals",
-    "chg7d": 0.09,
-    "top": [
-     "HYPE",
-     "ASTER",
-     "JUP",
-     "LIT",
-     "CAKE"
-    ],
-    "tracked": [
-     "HYPE",
-     "LIT",
-     "WOO",
-     "BASED",
-     "ASTER",
-     "GRVT",
-     "DYDX",
-     "RAY"
-    ]
-   },
-   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.09,
@@ -8791,6 +8815,28 @@
      "FIL",
      "AR",
      "WAL"
+    ]
+   },
+   {
+    "id": "decentralized-perpetuals",
+    "name": "Decentralized Perpetuals",
+    "chg7d": -1.45,
+    "top": [
+     "HYPE",
+     "ASTER",
+     "JUP",
+     "LIT",
+     "CAKE"
+    ],
+    "tracked": [
+     "HYPE",
+     "LIT",
+     "WOO",
+     "BASED",
+     "ASTER",
+     "GRVT",
+     "DYDX",
+     "RAY"
     ]
    },
    {
@@ -8999,7 +9045,7 @@
   "updated": {
    "unlocks": 1797797125,
    "onchain": 1797812137,
-   "sectors": 1797813929,
+   "sectors": 1797814839,
    "listings": 1797813628,
    "fundamentals": 1797797125
   }
@@ -9038,6 +9084,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "1f55fc690d89495af0e83aa356bd817b39a0c3817c467ba8549591e35afe666a",
- "generated": "2026-12-21T00:55:26+00:00"
+ "digest": "e2d6f7cd019b4c9835eb243351be2506a6f26180a056aa15864e579ebf8c4d27",
+ "generated": "2026-12-21T01:01:18+00:00"
 }
