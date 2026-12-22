@@ -27,7 +27,7 @@
     0.7943908500038955
    ],
    "lev": 1,
-   "funding_pct": -0.0087,
+   "funding_pct": -0.0072,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-21T09:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8571,
-   "last_ts": "2026-12-22T18:55:27+00:00",
-   "move_pct": 0.75,
+   "last": 0.8597,
+   "last_ts": "2026-12-22T19:00:38+00:00",
+   "move_pct": 0.45,
    "closed": false,
    "rsi": 36.5,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01461,
-   "last_ts": "2026-12-22T18:55:27+00:00",
-   "move_pct": 1.08,
+   "last": 0.01464,
+   "last_ts": "2026-12-22T19:00:38+00:00",
+   "move_pct": 0.88,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -117,7 +117,7 @@
     487.7611267678119
    ],
    "lev": 1,
-   "funding_pct": -0.0123,
+   "funding_pct": -0.0121,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-22T06:00:00+00:00",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 596.62,
-   "last_ts": "2026-12-22T18:55:27+00:00",
-   "move_pct": 0.89,
+   "last": 598.14,
+   "last_ts": "2026-12-22T19:00:38+00:00",
+   "move_pct": 0.64,
    "closed": false,
    "rsi": 27.1,
    "trade_on": "Perps 1x",
@@ -162,7 +162,7 @@
     0.05811689295182701
    ],
    "lev": 1,
-   "funding_pct": -0.0011,
+   "funding_pct": -0.0002,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-22T07:00:00+00:00",
@@ -170,15 +170,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06545,
-   "last_ts": "2026-12-22T18:55:27+00:00",
-   "move_pct": 0.34,
+   "last": 0.06558,
+   "last_ts": "2026-12-22T19:00:38+00:00",
+   "move_pct": 0.14,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/0G-PERP-1797919200.png",
    "setup": "BOS"
+  },
+  {
+   "id": "AEVO-PERP-1797962400",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke down from a 10-day range at 0.01317 (range 0.01317\u20130.01543) on 0.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.01157 (5.7R away, 4h swing)",
+    "Stop 0.013308 (above the breakdown level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 4.3% over 7d",
+    "OI +14% 24h with breakout",
+    "Sector: Layer 2 +0.9% 7d (middle, #8 of 20)",
+    "Track record: +4.3R on AEVO in the last 45 days (backtest)"
+   ],
+   "coin": "AEVO",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.01305,
+   "sl0": 0.013308166966695522,
+   "sl": 0.013308166966695522,
+   "tps": [
+    0.011604541741673881,
+    0.01134637477497836,
+    0.01108820780828284
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-22T19:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.01306,
+   "last_ts": "2026-12-22T19:00:38+00:00",
+   "move_pct": -0.08,
+   "closed": false,
+   "rsi": 37.8,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/AEVO-PERP-1797962400.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -5034,7 +5079,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8941,6 +8986,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "2751b2d4edba1950a8dba85392b00f444ed84d4d4a25bd2e5425b3750a036f6b",
- "generated": "2026-12-22T18:55:30+00:00"
+ "digest": "196f68cb6c9355d6af07ad53accb4656849e069f55eafe6234e43c945afd667c",
+ "generated": "2026-12-22T19:01:08+00:00"
 }
