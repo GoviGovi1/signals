@@ -35,13 +35,58 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06009,
-   "last_ts": "2026-12-22T21:55:23+00:00",
+   "last_ts": "2026-12-22T22:00:44+00:00",
    "move_pct": 0.91,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/YB-SPOT-1797969600.png",
+   "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "FLOW-SPOT-1797973200",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke out of a 7-day range at 0.01168 (range 0.01048\u20130.01168) on 7.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 0.01274 (4.9R away, 4h swing)",
+    "Stop 0.011583 (below the breakout level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 2.0% over 7d",
+    "OI +4% 24h",
+    "funding +0.053%/8h: longs crowded",
+    "Track record: +3.1R on FLOW in the last 45 days (backtest)"
+   ],
+   "coin": "FLOW",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.01183,
+   "sl0": 0.011631666283172743,
+   "sl": 0.011631666283172743,
+   "tps": [
+    0.012769597385733763,
+    0.012967931102561019,
+    0.013166264819388276
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-22T22:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.01183,
+   "last_ts": "2026-12-22T22:00:44+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": 75.3,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/FLOW-SPOT-1797973200.png",
    "setup": "RANGE_BREAK"
   }
  ],
@@ -4909,7 +4954,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 1
+  "open": 2
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8795,7 +8840,7 @@
    "unlocks": 1797971721,
    "onchain": 1797974430,
    "sectors": 1797976228,
-   "listings": 1797972925,
+   "listings": 1797976836,
    "fundamentals": 1797971721
   }
  },
@@ -8833,6 +8878,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "90780da23206b0e98f1e00c08f6d89346b389acb3da8eb3026c2ac5b4d6c4134",
- "generated": "2026-12-22T21:55:25+00:00"
+ "digest": "7ccc1038f833ee47e4bc52db74c42d0764c05829b73f1bb7e5ae2514fa9bbe69",
+ "generated": "2026-12-22T22:01:27+00:00"
 }
