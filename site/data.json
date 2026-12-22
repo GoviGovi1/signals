@@ -27,7 +27,7 @@
     0.7943908500038955
    ],
    "lev": 1,
-   "funding_pct": -0.0038,
+   "funding_pct": -0.0057,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-21T09:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8554,
-   "last_ts": "2026-12-22T19:15:30+00:00",
-   "move_pct": 0.95,
+   "last": 0.8528,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": 1.25,
    "closed": false,
    "rsi": 36.5,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0146,
-   "last_ts": "2026-12-22T19:15:30+00:00",
-   "move_pct": 1.15,
+   "last": 0.01461,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": 1.08,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 598.97,
-   "last_ts": "2026-12-22T19:15:30+00:00",
-   "move_pct": 0.5,
+   "last": 600.08,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": 0.32,
    "closed": false,
    "rsi": 27.1,
    "trade_on": "Perps 1x",
@@ -162,7 +162,7 @@
     0.05811689295182701
    ],
    "lev": 1,
-   "funding_pct": 0.004,
+   "funding_pct": 0.005,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-22T07:00:00+00:00",
@@ -170,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0656,
-   "last_ts": "2026-12-22T19:15:30+00:00",
-   "move_pct": 0.11,
+   "last": 0.06567,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": -0.0,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
@@ -215,15 +215,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.013,
-   "last_ts": "2026-12-22T19:15:30+00:00",
-   "move_pct": 0.38,
+   "last": 0.01293,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": 0.92,
    "closed": false,
    "rsi": 37.8,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/AEVO-PERP-1797962400.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "POWER-DEX-bsc-0x9dc44ae5-1797962400",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on BSC (GeckoTerminal), $6.4M volume 24h",
+    "Liquidity $616k, pool 383 days old",
+    "Safety: GoPlus OK",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 72",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "BSC",
+   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "coin": "POWER",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 0.16708560853936197,
+   "sl0": 0.14947052432914318,
+   "sl": 0.14947052432914318,
+   "tps": [
+    0.18470069274958076,
+    0.20231577695979955,
+    0.21993086117001834
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-22T19:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.170857159806452,
+   "last_ts": "2026-12-22T19:21:29+00:00",
+   "move_pct": 2.26,
+   "closed": false,
+   "rsi": 71.8,
+   "trade_on": "On-chain spot (BSC DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": "charts/POWER-DEX-bsc-0x9dc44ae5-1797962400.png",
+   "setup": null
   }
  ],
  "closed": [
@@ -5079,7 +5123,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8326,43 +8370,41 @@
     "symbol": "POWER",
     "name": "Power",
     "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-    "price": 0.169783077248999,
-    "liq": 620149,
-    "vol24h": 5501891,
-    "age_d": 383.3,
-    "chg24h": 31.987,
-    "chg7d": 17.1,
-    "mcap": 35922691.224,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
+    "price": 0.170857159806452,
+    "liq": 616389,
+    "vol24h": 6398373,
+    "age_d": 383.4,
+    "chg24h": 33.656,
+    "chg7d": 28.8,
+    "mcap": 35891146.347,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": true,
     "trend_up": true,
-    "rsi": 61.0,
+    "rsi": 71.8,
     "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
    },
    {
     "chain": "Base",
-    "symbol": "XDP",
-    "name": "Doppler Finance",
-    "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-    "price": 0.0122774655513385,
-    "liq": 664189,
-    "vol24h": 2567631,
-    "age_d": 85.2,
-    "chg24h": -8.991,
-    "chg7d": 21.1,
-    "mcap": 12277465.55,
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "price": 28.6814029827517,
+    "liq": 3857537,
+    "vol24h": 3567868,
+    "age_d": 61.7,
+    "chg24h": -2.114,
+    "chg7d": 25.3,
+    "mcap": 1425022238.79561,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 42.0,
-    "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d"
+    "rsi": 37.9,
+    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
    }
   ],
-  "onchain_checked": 81,
+  "onchain_checked": 82,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8621,6 +8663,27 @@
     ]
    },
    {
+    "id": "lending-borrowing",
+    "name": "Lending Borrowing",
+    "chg7d": 0.02,
+    "top": [
+     "AAVE",
+     "MORPHO",
+     "OHM",
+     "CAP",
+     "KMNO"
+    ],
+    "tracked": [
+     "AAVE",
+     "CAP",
+     "CT",
+     "MORPHO",
+     "SPK",
+     "COMP",
+     "KMNO"
+    ]
+   },
+   {
     "id": "layer-1",
     "name": "Layer 1",
     "chg7d": -0.08,
@@ -8723,27 +8786,6 @@
      "BTC",
      "ORDI",
      "SATS"
-    ]
-   },
-   {
-    "id": "lending-borrowing",
-    "name": "Lending Borrowing",
-    "chg7d": -0.46,
-    "top": [
-     "AAVE",
-     "MORPHO",
-     "OHM",
-     "CAP",
-     "KMNO"
-    ],
-    "tracked": [
-     "AAVE",
-     "CAP",
-     "CT",
-     "MORPHO",
-     "SPK",
-     "COMP",
-     "KMNO"
     ]
    },
    {
@@ -8946,8 +8988,8 @@
   ],
   "updated": {
    "unlocks": 1797949834,
-   "onchain": 1797963627,
-   "sectors": 1797966339,
+   "onchain": 1797967228,
+   "sectors": 1797967228,
    "listings": 1797965432,
    "fundamentals": 1797949834
   }
@@ -8986,6 +9028,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "21abb02a197e4d268e314c270c6b7a90c8d5f8bb870034854867012e2de4eb74",
- "generated": "2026-12-22T19:15:33+00:00"
+ "digest": "c31a12f0406b2bb6298cbfb2aa7f6cf569393b4c691433a79ccffde5f0ef7f6c",
+ "generated": "2026-12-22T19:21:37+00:00"
 }
