@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05983,
-   "last_ts": "2026-12-22T21:15:34+00:00",
-   "move_pct": 0.47,
+   "last": 0.05989,
+   "last_ts": "2026-12-22T21:21:31+00:00",
+   "move_pct": 0.57,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
@@ -8156,18 +8156,18 @@
     "symbol": "AERO",
     "name": "Aero",
     "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.376388032314879,
-    "liq": 902455,
-    "vol24h": 7111978,
-    "age_d": 61.7,
-    "chg24h": -2.343,
-    "chg7d": 15.7,
-    "mcap": 299145459.908265,
+    "price": 0.382637110472662,
+    "liq": 916695,
+    "vol24h": 7492735,
+    "age_d": 61.8,
+    "chg24h": -0.913,
+    "chg7d": 17.6,
+    "mcap": 304071813.305196,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 44.0,
+    "rsi": 48.9,
     "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    },
    {
@@ -8175,43 +8175,41 @@
     "symbol": "VVV",
     "name": "Venice Token",
     "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "price": 29.1174251739939,
-    "liq": 2416260,
-    "vol24h": 3548979,
-    "age_d": 61.7,
-    "chg24h": -0.589,
-    "chg7d": 26.6,
-    "mcap": 1446690240.65672,
+    "price": 30.192420872662,
+    "liq": 3222561,
+    "vol24h": 4039584,
+    "age_d": 61.8,
+    "chg24h": 2.321,
+    "chg7d": 29.6,
+    "mcap": 1500106768.48951,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 47.4,
+    "rsi": 59.7,
     "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
    },
    {
-    "chain": "Ethereum",
-    "symbol": "CRVUSD",
-    "name": "Curve.Fi USD Stablecoin",
-    "token": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
-    "price": 0.992978011952569,
-    "liq": 7008615,
-    "vol24h": 1583746,
-    "age_d": 1314.1,
-    "chg24h": -0.289,
-    "chg7d": 0.1,
-    "mcap": 126153383.435725,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
+    "chain": "Base",
+    "symbol": "XDP",
+    "name": "Doppler Finance",
+    "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+    "price": 0.012458216129229,
+    "liq": 669144,
+    "vol24h": 2356806,
+    "age_d": 85.4,
+    "chg24h": -3.133,
+    "chg7d": 22.3,
+    "mcap": 12481579.65,
+    "safety": "ok",
+    "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 46.5,
-    "url": "https://www.geckoterminal.com/eth/pools/0x4dece678ceceb27446b35c672dc7d61f30bad69e"
+    "rsi": 44.9,
+    "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d"
    }
   ],
-  "onchain_checked": 81,
+  "onchain_checked": 82,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8234,6 +8232,28 @@
      "PENGU",
      "NOT",
      "WIF"
+    ]
+   },
+   {
+    "id": "ai-agents",
+    "name": "AI Agents",
+    "chg7d": 4.52,
+    "top": [
+     "VVV",
+     "VIRTUAL",
+     "FET",
+     "KITE",
+     "TRAC"
+    ],
+    "tracked": [
+     "VVV",
+     "FET",
+     "MAGIC",
+     "VIRTUAL",
+     "AEON",
+     "AIXBT",
+     "KITE",
+     "PIPPIN"
     ]
    },
    {
@@ -8300,28 +8320,6 @@
      "ENA",
      "PUMP",
      "LIT"
-    ]
-   },
-   {
-    "id": "ai-agents",
-    "name": "AI Agents",
-    "chg7d": 2.05,
-    "top": [
-     "VVV",
-     "VIRTUAL",
-     "FET",
-     "KITE",
-     "TRAC"
-    ],
-    "tracked": [
-     "VVV",
-     "FET",
-     "MAGIC",
-     "VIRTUAL",
-     "AEON",
-     "AIXBT",
-     "KITE",
-     "PIPPIN"
     ]
    },
    {
@@ -8795,8 +8793,8 @@
   ],
   "updated": {
    "unlocks": 1797971721,
-   "onchain": 1797970830,
-   "sectors": 1797973544,
+   "onchain": 1797974430,
+   "sectors": 1797974430,
    "listings": 1797972925,
    "fundamentals": 1797971721
   }
@@ -8835,6 +8833,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "dd6e37747f50df70d1a88c4b7d1c76facead403533a423cda9a7888e0002fd7f",
- "generated": "2026-12-22T21:15:37+00:00"
+ "digest": "5510e12a4029482d208689774934d56b3372c4d9484ef89b6fb0189c2b05484e",
+ "generated": "2026-12-22T21:21:33+00:00"
 }
