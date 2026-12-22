@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.14887763239623497,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": 12.67,
+   "last": 0.14866752563161997,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": 12.51,
    "closed": false,
    "rsi": 72.5,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01352,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": -0.9,
+   "last": 0.01346,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": -0.45,
    "closed": false,
    "rsi": 29.6,
    "trade_on": "Perps 1x",
@@ -116,7 +116,7 @@
     0.7943908500038955
    ],
    "lev": 1,
-   "funding_pct": 0.0121,
+   "funding_pct": 0.0094,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-21T09:00:00+00:00",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8539,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": 1.12,
+   "last": 0.8527,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": 1.26,
    "closed": false,
    "rsi": 36.5,
    "trade_on": "Perps 1x",
@@ -169,55 +169,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01474,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": 0.2,
+   "last": 0.01472,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": 0.34,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ENJ-PERP-1797865200.png",
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "EDGE-SPOT-HOT-20809",
-   "kind": "HOT",
-   "score": 257.07,
-   "reasons": [
-    "24h hot mover +21% with volume spike (2.1x the prior 3 days)",
-    "24h volume $679k on the OKX spot book, listed 230 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.23 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "EDGE",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.2447,
-   "sl0": 0.23000177740632194,
-   "sl": 0.23000177740632194,
-   "tps": [
-    0.25939822259367806,
-    0.27409644518735615,
-    0.2887946677810342
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-22T01:49:44+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.2334,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": -4.62,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/EDGE-SPOT-HOT-20809.png",
-   "setup": "HOT24"
   },
   {
    "id": "ZEC-PERP-1797915600",
@@ -246,7 +206,7 @@
     487.7611267678119
    ],
    "lev": 1,
-   "funding_pct": 0.0043,
+   "funding_pct": 0.0047,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-22T06:00:00+00:00",
@@ -254,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 616.63,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": -2.43,
+   "last": 617.05,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": -2.5,
    "closed": false,
    "rsi": 27.1,
    "trade_on": "Perps 1x",
@@ -299,9 +259,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06704,
-   "last_ts": "2026-12-22T12:35:29+00:00",
-   "move_pct": -2.09,
+   "last": 0.06682,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": -1.75,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
@@ -311,6 +271,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "EDGE-SPOT-HOT-20809",
+   "kind": "HOT",
+   "score": 257.07,
+   "reasons": [
+    "24h hot mover +21% with volume spike (2.1x the prior 3 days)",
+    "24h volume $679k on the OKX spot book, listed 230 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.23 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "EDGE",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.2447,
+   "sl0": 0.23000177740632194,
+   "sl": 0.23000177740632194,
+   "tps": [
+    0.25939822259367806,
+    0.27409644518735615,
+    0.2887946677810342
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-22T01:49:44+00:00",
+   "closed_at": "2026-12-22T12:40:44+00:00",
+   "exit_price": 0.23000177740632194,
+   "result_r": -1.0,
+   "result_pct": -6.01,
+   "last": 0.2254,
+   "last_ts": "2026-12-22T12:40:44+00:00",
+   "move_pct": -4.62,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/EDGE-SPOT-HOT-20809.png",
+   "setup": "HOT24"
+  },
   {
    "id": "BREV-PERP-1797915600",
    "kind": "TA",
@@ -2057,7 +2057,7 @@
    "rsi": 57.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/IMX-SPOT-1797505200.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2884,70 +2884,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "WFRAX-DEX-eth-0x04acaf8d-1797530400",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Ethereum (GeckoTerminal), $3.8M volume 24h",
-    "Liquidity $2.2M, pool 421 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 69",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Ethereum",
-   "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
-   "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
-   "coin": "WFRAX",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 0.37059310738974,
-   "sl0": 0.3389244893126723,
-   "sl": 0.3389244893126723,
-   "tps": [
-    0.4022617254668077,
-    0.4339303435438755,
-    0.4655989616209432
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-17T19:00:00+00:00",
-   "closed_at": "2026-12-17T20:35:23+00:00",
-   "exit_price": 0.3389244893126723,
-   "result_r": -1.0,
-   "result_pct": -8.55,
-   "last": 0.33877589233860095,
-   "last_ts": "2026-12-17T20:35:23+00:00",
-   "move_pct": -7.67,
-   "closed": true,
-   "rsi": 68.7,
-   "trade_on": "On-chain spot (Ethereum DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 594,
+   "trades": 595,
    "wins": 264,
-   "losses": 330,
+   "losses": 331,
    "win_rate": 44.4,
-   "total_r": 43.91,
-   "avg_r": 0.074,
-   "total_pct": 130.5
+   "total_r": 42.91,
+   "avg_r": 0.072,
+   "total_pct": 124.49
   },
   "SPOT": {
-   "trades": 187,
+   "trades": 188,
    "wins": 63,
-   "losses": 124,
-   "win_rate": 33.7,
-   "total_r": -40.76,
-   "avg_r": -0.218,
-   "total_pct": -85.44
+   "losses": 125,
+   "win_rate": 33.5,
+   "total_r": -41.76,
+   "avg_r": -0.222,
+   "total_pct": -91.45
   },
   "PERP": {
    "trades": 374,
@@ -2969,13 +2925,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 167,
+    "trades": 168,
     "wins": 82,
-    "losses": 85,
-    "win_rate": 49.1,
-    "total_r": 4.81,
-    "avg_r": 0.029,
-    "total_pct": -32.35
+    "losses": 86,
+    "win_rate": 48.8,
+    "total_r": 3.81,
+    "avg_r": 0.023,
+    "total_pct": -38.36
    },
    "ONCHAIN": {
     "trades": 33,
@@ -3700,13 +3656,13 @@
     "total_pct": 10.92
    },
    "EDGE": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 0.25,
-    "avg_r": 0.25,
-    "total_pct": 1.08
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": -0.75,
+    "avg_r": -0.375,
+    "total_pct": -4.93
    },
    "EGLD": {
     "trades": 1,
@@ -5158,7 +5114,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 7
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9112,6 +9068,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "4cc967603c30fbb62d4d80985bf863f8375cb6a0f18707f5cb7b469eca3a3626",
- "generated": "2026-12-22T12:35:34+00:00"
+ "digest": "2022d16c183cf5e89b6d613c32d9c3cadcdaa047218570b6f988cc6b44447a94",
+ "generated": "2026-12-22T12:40:50+00:00"
 }
