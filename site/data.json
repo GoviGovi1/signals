@@ -35,15 +35,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06777,
-   "last_ts": "2026-12-22T20:55:25+00:00",
-   "move_pct": -3.2,
+   "last": 0.06772,
+   "last_ts": "2026-12-22T21:00:35+00:00",
+   "move_pct": -3.12,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/0G-PERP-1797919200.png",
    "setup": "BOS"
+  },
+  {
+   "id": "YB-SPOT-1797969600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.05905 (range 0.0563\u20130.05905) on 0.3x volume",
+    "Timeframes: 1d down, 4h up, 4h structure higher highs/lows",
+    "Next resistance 0.062962 (2.9R away, 4h swing/swing/volume node)",
+    "Stop 0.058637 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 4.7% over 7d",
+    "OI +0% 24h",
+    "Track record: +0.1R on YB in the last 45 days (backtest)"
+   ],
+   "coin": "YB",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.05955,
+   "sl0": 0.05844039150371839,
+   "sl": 0.05844039150371839,
+   "tps": [
+    0.06264832971237681,
+    0.06536048490521831,
+    0.06647009340149992
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-22T21:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.05955,
+   "last_ts": "2026-12-22T21:00:35+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": 69.3,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/YB-SPOT-1797969600.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4905,7 +4949,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 1
+  "open": 2
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8831,6 +8875,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "dbe18c6765b38921cfe3b8e04b1ef52107c1055feddee3634b14209542c39489",
- "generated": "2026-12-22T20:55:27+00:00"
+ "digest": "4b0b5d8889e7cc745863c2cd48544f470fe10b035e1b83339913fdca7d05000b",
+ "generated": "2026-12-22T21:01:12+00:00"
 }
