@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "ENJ-PERP-1797865200",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke down from a 10-day range at 0.01479 (range 0.01479\u20130.01632) on 0.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 0.01395 (2.6R away, 4h swing)",
-    "Stop 0.015082 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 1.8% over 7d",
-    "OI +6% 24h with breakout",
-    "Sector: Gaming -1.1% 7d (middle, #8 of 20)",
-    "Track record: +3.8R on ENJ in the last 45 days (backtest)"
-   ],
-   "coin": "ENJ",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.01477,
-   "sl0": 0.015082364737374258,
-   "sl": 0.015082364737374258,
-   "tps": [
-    0.01397342735530307,
-    0.01365342735530307,
-    0.013341062617928811
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-21T16:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.01495,
-   "last_ts": "2026-12-22T20:40:29+00:00",
-   "move_pct": -1.22,
-   "closed": false,
-   "rsi": 31.0,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/ENJ-PERP-1797865200.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "0G-PERP-1797919200",
    "kind": "TA",
    "score": 0,
@@ -80,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06732,
-   "last_ts": "2026-12-22T20:40:29+00:00",
-   "move_pct": -2.51,
+   "last": 0.06758,
+   "last_ts": "2026-12-22T20:45:31+00:00",
+   "move_pct": -2.91,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
@@ -92,6 +47,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "ENJ-PERP-1797865200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke down from a 10-day range at 0.01479 (range 0.01479\u20130.01632) on 0.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.01395 (2.6R away, 4h swing)",
+    "Stop 0.015082 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 1.8% over 7d",
+    "OI +6% 24h with breakout",
+    "Sector: Gaming -1.1% 7d (middle, #8 of 20)",
+    "Track record: +3.8R on ENJ in the last 45 days (backtest)"
+   ],
+   "coin": "ENJ",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.01477,
+   "sl0": 0.015082364737374258,
+   "sl": 0.015082364737374258,
+   "tps": [
+    0.01397342735530307,
+    0.01365342735530307,
+    0.013341062617928811
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-21T16:00:00+00:00",
+   "closed_at": "2026-12-22T20:45:31+00:00",
+   "exit_price": 0.015082364737374258,
+   "result_r": -1.0,
+   "result_pct": -2.11,
+   "last": 0.01502,
+   "last_ts": "2026-12-22T20:45:31+00:00",
+   "move_pct": -1.22,
+   "closed": true,
+   "rsi": 31.0,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/ENJ-PERP-1797865200.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "CVX-PERP-1797840000",
    "kind": "TA",
@@ -1834,7 +1834,7 @@
    "rsi": 60.4,
    "trade_on": "On-chain spot (Arbitrum DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/ARB-DEX-arbitrum-0x912ce591-1797609600.png",
+   "chart": null,
    "setup": null
   },
   {
@@ -2666,62 +2666,17 @@
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "ZEN-PERP-1797598800",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 0.9x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next support 2.9808 (3.0R away, 4h swing/swing)",
-    "Stop 3.2580 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 6.5% over 7d",
-    "OI +0% 24h",
-    "Sector: Zero Knowledge ZK -1.5% 7d (middle, #14 of 20)",
-    "Track record: +0.1R on ZEN in the last 45 days (backtest)"
-   ],
-   "coin": "ZEN",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 3.188,
-   "sl0": 3.2579717989635015,
-   "sl": 3.2579717989635015,
-   "tps": [
-    2.9860812182555962,
-    2.944247884922263,
-    2.831247884922263
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-18T14:00:00+00:00",
-   "closed_at": "2026-12-18T14:50:30+00:00",
-   "exit_price": 3.2579717989635015,
-   "result_r": -1.0,
-   "result_pct": -2.19,
-   "last": 3.258,
-   "last_ts": "2026-12-18T14:50:30+00:00",
-   "move_pct": -2.04,
-   "closed": true,
-   "rsi": 41.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 601,
+   "trades": 602,
    "wins": 265,
-   "losses": 336,
-   "win_rate": 44.1,
-   "total_r": 39.32,
-   "avg_r": 0.065,
-   "total_pct": 115.33
+   "losses": 337,
+   "win_rate": 44.0,
+   "total_r": 38.32,
+   "avg_r": 0.064,
+   "total_pct": 113.22
   },
   "SPOT": {
    "trades": 188,
@@ -2733,13 +2688,13 @@
    "total_pct": -91.45
   },
   "PERP": {
-   "trades": 378,
+   "trades": 379,
    "wins": 184,
-   "losses": 194,
-   "win_rate": 48.7,
-   "total_r": 82.93,
-   "avg_r": 0.219,
-   "total_pct": 187.08
+   "losses": 195,
+   "win_rate": 48.5,
+   "total_r": 81.93,
+   "avg_r": 0.216,
+   "total_pct": 184.97
   },
   "DEX": {
    "trades": 35,
@@ -2770,13 +2725,13 @@
     "total_pct": 19.7
    },
    "TA": {
-    "trades": 398,
+    "trades": 399,
     "wins": 165,
-    "losses": 233,
-    "win_rate": 41.5,
-    "total_r": 37.36,
-    "avg_r": 0.094,
-    "total_pct": 133.99
+    "losses": 234,
+    "win_rate": 41.4,
+    "total_r": 36.36,
+    "avg_r": 0.091,
+    "total_pct": 131.88
    }
   },
   "coins": {
@@ -3519,13 +3474,13 @@
     "total_pct": 21.0
    },
    "ENJ": {
-    "trades": 1,
+    "trades": 2,
     "wins": 1,
-    "losses": 0,
-    "win_rate": 100.0,
-    "total_r": 0.25,
-    "avg_r": 0.25,
-    "total_pct": 0.62
+    "losses": 1,
+    "win_rate": 50.0,
+    "total_r": -0.75,
+    "avg_r": -0.375,
+    "total_pct": -1.49
    },
    "ENS": {
     "trades": 1,
@@ -4950,7 +4905,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 2
+  "open": 1
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8876,6 +8831,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "499b5b0928b0b71ed554ca9d092412bcdcdc0064ed5394c1e96d030d5b49be53",
- "generated": "2026-12-22T20:40:31+00:00"
+ "digest": "cd06c0f1b91184a6fe2dafa879abf347ee961339f9a04876fb991b06f98dbf75",
+ "generated": "2026-12-22T20:45:34+00:00"
 }
