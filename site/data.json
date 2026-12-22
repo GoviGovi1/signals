@@ -27,7 +27,7 @@
     0.7943908500038955
    ],
    "lev": 1,
-   "funding_pct": -0.0024,
+   "funding_pct": 0.0016,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-21T09:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.8569,
-   "last_ts": "2026-12-22T19:50:29+00:00",
-   "move_pct": 0.78,
+   "last": 0.8607,
+   "last_ts": "2026-12-22T19:55:24+00:00",
+   "move_pct": 0.34,
    "closed": false,
    "rsi": 36.5,
    "trade_on": "Perps 1x",
@@ -80,60 +80,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01465,
-   "last_ts": "2026-12-22T19:50:29+00:00",
-   "move_pct": 0.81,
+   "last": 0.01474,
+   "last_ts": "2026-12-22T19:55:24+00:00",
+   "move_pct": 0.2,
    "closed": false,
    "rsi": 31.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/ENJ-PERP-1797865200.png",
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "ZEC-PERP-1797915600",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 2.1x volume",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "No support below in the last 50 days",
-    "Stop 640.07 (structure); targets at 1R/2R/3R",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.2% over 7d",
-    "OI +7% 24h with breakout",
-    "Sector: Layer 1 +1.5% 7d (middle, #9 of 20)",
-    "Track record: +1.2R on ZEC in the last 45 days (backtest)"
-   ],
-   "coin": "ZEC",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 601.99,
-   "sl0": 640.066291077396,
-   "sl": 640.066291077396,
-   "tps": [
-    563.913708922604,
-    525.8374178452079,
-    487.7611267678119
-   ],
-   "lev": 1,
-   "funding_pct": -0.008,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-22T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 603.37,
-   "last_ts": "2026-12-22T19:50:29+00:00",
-   "move_pct": -0.23,
-   "closed": false,
-   "rsi": 27.1,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; 1x keeps liquidation 3x+ further away than the stop",
-   "chart": "charts/ZEC-PERP-1797915600.png",
-   "setup": "BREAKOUT20"
   },
   {
    "id": "0G-PERP-1797919200",
@@ -170,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06593,
-   "last_ts": "2026-12-22T19:50:29+00:00",
-   "move_pct": -0.4,
+   "last": 0.06622,
+   "last_ts": "2026-12-22T19:55:24+00:00",
+   "move_pct": -0.84,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
@@ -215,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01298,
-   "last_ts": "2026-12-22T19:50:29+00:00",
-   "move_pct": 0.54,
+   "last": 0.01307,
+   "last_ts": "2026-12-22T19:55:24+00:00",
+   "move_pct": -0.15,
    "closed": false,
    "rsi": 37.8,
    "trade_on": "Perps 1x",
@@ -227,6 +182,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "ZEC-PERP-1797915600",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 2.1x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "No support below in the last 50 days",
+    "Stop 640.07 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.2% over 7d",
+    "OI +7% 24h with breakout",
+    "Sector: Layer 1 +1.5% 7d (middle, #9 of 20)",
+    "Track record: +1.2R on ZEC in the last 45 days (backtest)"
+   ],
+   "coin": "ZEC",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 601.99,
+   "sl0": 640.066291077396,
+   "sl": 640.066291077396,
+   "tps": [
+    563.913708922604,
+    525.8374178452079,
+    487.7611267678119
+   ],
+   "lev": 1,
+   "funding_pct": -0.008,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-22T06:00:00+00:00",
+   "closed_at": "2026-12-22T19:55:24+00:00",
+   "exit_price": 640.066291077396,
+   "result_r": -1.0,
+   "result_pct": -6.33,
+   "last": 634.33,
+   "last_ts": "2026-12-22T19:55:24+00:00",
+   "move_pct": -0.23,
+   "closed": true,
+   "rsi": 27.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; 1x keeps liquidation 3x+ further away than the stop",
+   "chart": "charts/ZEC-PERP-1797915600.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "POWER-DEX-bsc-0x9dc44ae5-1797962400",
    "kind": "ONCHAIN",
@@ -1970,7 +1970,7 @@
    "rsi": 77.1,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/RAY-SPOT-1797523200.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2800,61 +2800,17 @@
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "JELLYJELLY-DEX-solana-FeR8VBqNRS-1797426000",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Solana (GeckoTerminal), $4.2M volume 24h",
-    "Liquidity $4.0M, pool 230 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 74",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Solana",
-   "token": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
-   "url": "https://www.geckoterminal.com/solana/pools/3bC2e2RxcfvF9oP22LvbaNsVwoS2T98q6ErCRoayQYdq",
-   "coin": "JELLYJELLY",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 0.06587937941969026,
-   "sl0": 0.06060514804885964,
-   "sl": 0.06587937941969026,
-   "tps": [
-    0.07115361079052086,
-    0.07642784216135148,
-    0.08170207353218209
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-16T14:00:00+00:00",
-   "closed_at": "2026-12-18T08:00:33+00:00",
-   "exit_price": 0.06587937941969026,
-   "result_r": 0.333,
-   "result_pct": 2.67,
-   "last": 0.06551719752044259,
-   "last_ts": "2026-12-18T08:00:33+00:00",
-   "move_pct": 1.88,
-   "closed": true,
-   "rsi": 74.1,
-   "trade_on": "On-chain spot (Solana DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 598,
+   "trades": 599,
    "wins": 265,
-   "losses": 333,
-   "win_rate": 44.3,
-   "total_r": 42.32,
-   "avg_r": 0.071,
-   "total_pct": 124.84
+   "losses": 334,
+   "win_rate": 44.2,
+   "total_r": 41.32,
+   "avg_r": 0.069,
+   "total_pct": 118.51
   },
   "SPOT": {
    "trades": 188,
@@ -2866,13 +2822,13 @@
    "total_pct": -91.45
   },
   "PERP": {
-   "trades": 375,
+   "trades": 376,
    "wins": 184,
-   "losses": 191,
-   "win_rate": 49.1,
-   "total_r": 85.93,
-   "avg_r": 0.229,
-   "total_pct": 196.59
+   "losses": 192,
+   "win_rate": 48.9,
+   "total_r": 84.93,
+   "avg_r": 0.226,
+   "total_pct": 190.26
   },
   "DEX": {
    "trades": 35,
@@ -2903,13 +2859,13 @@
     "total_pct": 19.7
    },
    "TA": {
-    "trades": 395,
+    "trades": 396,
     "wins": 165,
-    "losses": 230,
-    "win_rate": 41.8,
-    "total_r": 40.36,
-    "avg_r": 0.102,
-    "total_pct": 143.5
+    "losses": 231,
+    "win_rate": 41.7,
+    "total_r": 39.36,
+    "avg_r": 0.099,
+    "total_pct": 137.17
    }
   },
   "coins": {
@@ -5020,13 +4976,13 @@
     "total_pct": -9.5
    },
    "ZEC": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "win_rate": 0.0,
-    "total_r": -1.0,
+    "total_r": -2.0,
     "avg_r": -1.0,
-    "total_pct": -7.81
+    "total_pct": -14.14
    },
    "ZEN": {
     "trades": 2,
@@ -5083,7 +5039,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8950,7 +8906,7 @@
    "unlocks": 1797949834,
    "onchain": 1797967228,
    "sectors": 1797969029,
-   "listings": 1797965432,
+   "listings": 1797969324,
    "fundamentals": 1797949834
   }
  },
@@ -8988,6 +8944,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "4da0ec44d383dac2111d2af5459974804776a8111b311844c089d1f7c38d8664",
- "generated": "2026-12-22T19:50:31+00:00"
+ "digest": "a5d31ce999bc0c2a217120f4e9463747a37b979e83ccab3cc226d4236b2292cf",
+ "generated": "2026-12-22T19:55:29+00:00"
 }
