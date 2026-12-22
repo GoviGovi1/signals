@@ -44,16 +44,16 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "TWO"
+   "symbol": "GRIFFAIN"
   },
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "GRIFFAIN"
+   "symbol": "TWO"
   },
   {
    "chain": "Solana",
@@ -74,7 +74,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "CLANKER"
+   "symbol": "TESTICLE"
   },
   {
    "chain": "Solana",
@@ -89,7 +89,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "TESTICLE"
+   "symbol": "CLANKER"
   },
   {
    "chain": "Solana",
@@ -104,6 +104,20 @@
     "liquidity under $250k"
    ],
    "symbol": "RINGS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CLAUDIA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "MIHAO"
   },
   {
    "chain": "Solana",
@@ -132,24 +146,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "MIHAO"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CLAUDIA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "MIRIN"
+   "symbol": "OLI"
   },
   {
    "chain": "Base",
@@ -168,9 +168,10 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "QUADRA"
+   "symbol": "RATTLE"
   },
   {
    "chain": "Base",
@@ -182,10 +183,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "RATTLE"
+   "symbol": "QUADRA"
   },
   {
    "chain": "Base",
@@ -228,6 +228,13 @@
    "fails": [
     "liquidity under $250k"
    ],
+   "symbol": "SUP"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
    "symbol": "OVPP"
   },
   {
@@ -236,13 +243,6 @@
     "24h volume under $250k"
    ],
    "symbol": "KTA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "SUP"
   },
   {
    "chain": "Base",
@@ -271,7 +271,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CLO"
+   "symbol": "O"
   },
   {
    "chain": "BSC",
@@ -296,85 +296,55 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1797942029,
+ "updated": 1797945629,
  "watchlist": [
   {
-   "age_d": 601.2,
-   "atr": 0.0005064076658590604,
-   "bar_ts": 1797937200000,
+   "age_d": 435.3,
+   "atr": 0.002403505397570995,
+   "bar_ts": 1797940800000,
    "chain": "BSC",
-   "chg24h": 16.981,
-   "chg7d": 6.9,
-   "close": 0.013316412473540899,
-   "ema20": 0.012254043905512197,
-   "ema50": 0.011884131394341739,
+   "chg24h": 3.882,
+   "chg7d": 38.6,
+   "close": 0.0438729486015479,
+   "ema20": 0.03975289448051059,
+   "ema50": 0.04118272659220883,
    "fails": [],
-   "gecko_id": "lorenzo-protocol",
-   "liq": 291651,
-   "mcap": 10310782.5221158,
-   "name": "Lorenzo Governance Token",
+   "gecko_id": "yei-finance",
+   "liq": 825952,
+   "mcap": 17454467.5301778,
+   "name": "Yei Finance",
    "net": "bsc",
-   "pool": "0xee6ff918a1f68b5d2fdecb14b367fa2eb5c6951c",
-   "price": 0.0131889217479893,
-   "rsi": 83.4,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "BANK",
-   "token": "0x3aee7602b612de36088f3ffed8c8f10e86ebf2bf",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xee6ff918a1f68b5d2fdecb14b367fa2eb5c6951c",
-   "vol24h": 1834941
-  },
-  {
-   "age_d": 190.2,
-   "atr": 0.01794957288489592,
-   "bar_ts": 1797937200000,
-   "chain": "BSC",
-   "chg24h": -28.137,
-   "chg7d": -76.0,
-   "close": 0.27440069121292193,
-   "ema20": 0.32001758484249876,
-   "ema50": 0.3915427633806874,
-   "fails": [],
-   "gecko_id": "o1-exchange",
-   "liq": 1346897,
-   "mcap": 43050521.808,
-   "name": "o1.exchange",
-   "net": "bsc",
-   "pool": "0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56",
-   "price": 0.267016195980101,
-   "rsi": 17.2,
+   "pool": "0x8d23f1230c18b8a6e2c7fd5f74fb5b11e3c023018438328022278fd8cd015263",
+   "price": 0.0437516245486129,
+   "rsi": 63.4,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "O",
-   "token": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
+   "symbol": "CLO",
+   "token": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56",
-   "vol24h": 5522815
+   "url": "https://www.geckoterminal.com/bsc/pools/0x8d23f1230c18b8a6e2c7fd5f74fb5b11e3c023018438328022278fd8cd015263",
+   "vol24h": 5625102
   },
   {
    "age_d": 61.4,
-   "atr": 0.5166170698776643,
-   "bar_ts": 1797937200000,
+   "atr": 0.5292404974662387,
+   "bar_ts": 1797940800000,
    "chain": "Base",
-   "chg24h": -2.359,
-   "chg7d": 34.3,
-   "close": 29.201091932736897,
-   "ema20": 29.452030278433426,
-   "ema50": 29.562071154307848,
+   "chg24h": -3.421,
+   "chg7d": 32.5,
+   "close": 28.984328183986598,
+   "ema20": 29.407487222169635,
+   "ema50": 29.53928848875547,
    "fails": [],
    "gecko_id": "venice-token",
-   "liq": 4925734,
-   "mcap": 1454123913.61053,
+   "liq": 2405433,
+   "mcap": 1439053784.33702,
    "name": "Venice Token",
    "net": "base",
    "pool": "0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "price": 29.2696734977467,
-   "rsi": 45.6,
+   "price": 28.9660795329361,
+   "rsi": 43.2,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "VVV",
@@ -382,7 +352,37 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "vol24h": 4180041
+   "vol24h": 4272533
+  },
+  {
+   "age_d": 425.7,
+   "atr": 0.01059126790967931,
+   "bar_ts": 1797940800000,
+   "chain": "Ethereum",
+   "chg24h": -16.289,
+   "chg7d": 61.2,
+   "close": 0.341934214988478,
+   "ema20": 0.3483231775446153,
+   "ema50": 0.3505935728608412,
+   "fails": [],
+   "gecko_id": "wrapped-frax",
+   "liq": 2112155,
+   "mcap": 18099909.1334075,
+   "name": "Wrapped Frax",
+   "net": "eth",
+   "pool": "0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
+   "price": 0.335676078042733,
+   "rsi": 45.0,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "WFRAX",
+   "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
+   "vol24h": 1966791
   }
  ]
 }
