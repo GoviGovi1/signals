@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06097,
-   "last_ts": "2026-12-23T03:15:31+00:00",
-   "move_pct": 2.38,
+   "last": 0.06108,
+   "last_ts": "2026-12-23T03:21:26+00:00",
+   "move_pct": 2.57,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00696,
-   "last_ts": "2026-12-23T03:15:31+00:00",
-   "move_pct": -5.47,
+   "last": 0.007031,
+   "last_ts": "2026-12-23T03:21:26+00:00",
+   "move_pct": -4.51,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8202,22 +8202,62 @@
   "onchain": [
    {
     "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.3246267749948,
-    "liq": 58676199,
-    "vol24h": 6011864,
-    "age_d": 483.6,
-    "chg24h": 0.056,
-    "chg7d": 0.1,
-    "mcap": 0.0,
+    "symbol": "BANK",
+    "name": "Lorenzo Governance Token",
+    "token": "0x3aee7602b612de36088f3ffed8c8f10e86ebf2bf",
+    "price": 0.0136579924472405,
+    "liq": 299898,
+    "vol24h": 3484901,
+    "age_d": 601.8,
+    "chg24h": 7.919,
+    "chg7d": 15.1,
+    "mcap": 11048263.616341,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 51.2,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
+    "rsi": 57.1,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xee6ff918a1f68b5d2fdecb14b367fa2eb5c6951c"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "LAB",
+    "name": "LAB",
+    "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
+    "price": 0.0190946967486066,
+    "liq": 489585,
+    "vol24h": 732133,
+    "age_d": 435.7,
+    "chg24h": 1.25,
+    "chg7d": -1.7,
+    "mcap": 14794868.3162437,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 55.8,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "O",
+    "name": "o1.exchange",
+    "token": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4",
+    "price": 0.212002210254263,
+    "liq": 1090187,
+    "vol24h": 8786942,
+    "age_d": 190.8,
+    "chg24h": -36.058,
+    "chg7d": -77.5,
+    "mcap": 34023094.064,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 32.0,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x1a9b68ca1dcacb106c4b853e2d9c915f0cfe2e56"
    },
    {
     "chain": "Ethereum",
@@ -8239,7 +8279,7 @@
     "url": "https://www.geckoterminal.com/eth/pools/0x4dece678ceceb27446b35c672dc7d61f30bad69e"
    }
   ],
-  "onchain_checked": 82,
+  "onchain_checked": 18,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8606,7 +8646,7 @@
    {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
-    "chg7d": 0.07,
+    "chg7d": 0.06,
     "top": [
      "FIGR_HELOC",
      "LINK",
@@ -8823,8 +8863,8 @@
   ],
   "updated": {
    "unlocks": 1797993325,
-   "onchain": 1797992428,
-   "sectors": 1797995127,
+   "onchain": 1797996044,
+   "sectors": 1797996044,
    "listings": 1797995731,
    "fundamentals": 1797993325
   }
@@ -8863,6 +8903,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "233144088120e3259e880939a460d5f60d86551950b7704feb379e1b157439bb",
- "generated": "2026-12-23T03:15:33+00:00"
+ "digest": "6ba27eb7deeaab5fd61e4f38d7869728d75ce57765f3f5c289634f98c853e18f",
+ "generated": "2026-12-23T03:21:28+00:00"
 }
