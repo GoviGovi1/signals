@@ -1,50 +1,6 @@
 {
  "open": [
   {
-   "id": "YB-SPOT-1797969600",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.05905 (range 0.0563\u20130.05905) on 0.3x volume",
-    "Timeframes: 1d down, 4h up, 4h structure higher highs/lows",
-    "Next resistance 0.062962 (2.9R away, 4h swing/swing/volume node)",
-    "Stop 0.058637 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 4.7% over 7d",
-    "OI +0% 24h",
-    "Track record: +0.1R on YB in the last 45 days (backtest)"
-   ],
-   "coin": "YB",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.05955,
-   "sl0": 0.05844039150371839,
-   "sl": 0.05955,
-   "tps": [
-    0.06264832971237681,
-    0.06536048490521831,
-    0.06647009340149992
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp1",
-   "hits": 1,
-   "opened": "2026-12-22T21:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06094,
-   "last_ts": "2026-12-23T09:50:45+00:00",
-   "move_pct": 2.33,
-   "closed": false,
-   "rsi": 69.3,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/YB-SPOT-1797969600.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "HOME-PERP-HOT-20810",
    "kind": "HOT",
    "score": 504.04,
@@ -66,7 +22,7 @@
     0.01001368
    ],
    "lev": 1,
-   "funding_pct": 0.005,
+   "funding_pct": 0.0048,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T00:40:25+00:00",
@@ -74,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007707,
-   "last_ts": "2026-12-23T09:50:45+00:00",
-   "move_pct": 4.67,
+   "last": 0.007487,
+   "last_ts": "2026-12-23T09:55:27+00:00",
+   "move_pct": 1.68,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -106,7 +62,7 @@
     0.2244136
    ],
    "lev": 1,
-   "funding_pct": -0.4428,
+   "funding_pct": -0.4494,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-23T05:00:50+00:00",
@@ -114,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.19435,
-   "last_ts": "2026-12-23T09:50:45+00:00",
-   "move_pct": 17.78,
+   "last": 0.19929,
+   "last_ts": "2026-12-23T09:55:27+00:00",
+   "move_pct": 20.77,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -158,9 +114,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1523,
-   "last_ts": "2026-12-23T09:50:45+00:00",
-   "move_pct": 0.33,
+   "last": 0.1516,
+   "last_ts": "2026-12-23T09:55:27+00:00",
+   "move_pct": -0.13,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -170,6 +126,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "YB-SPOT-1797969600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.05905 (range 0.0563\u20130.05905) on 0.3x volume",
+    "Timeframes: 1d down, 4h up, 4h structure higher highs/lows",
+    "Next resistance 0.062962 (2.9R away, 4h swing/swing/volume node)",
+    "Stop 0.058637 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 4.7% over 7d",
+    "OI +0% 24h",
+    "Track record: +0.1R on YB in the last 45 days (backtest)"
+   ],
+   "coin": "YB",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.05955,
+   "sl0": 0.05844039150371839,
+   "sl": 0.05955,
+   "tps": [
+    0.06264832971237681,
+    0.06536048490521831,
+    0.06647009340149992
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped_be",
+   "hits": 1,
+   "opened": "2026-12-22T21:00:00+00:00",
+   "closed_at": "2026-12-23T09:55:27+00:00",
+   "exit_price": 0.05955,
+   "result_r": 0.698,
+   "result_pct": 1.3,
+   "last": 0.05678,
+   "last_ts": "2026-12-23T09:55:27+00:00",
+   "move_pct": 2.33,
+   "closed": true,
+   "rsi": 69.3,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/YB-SPOT-1797969600.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "ALLO-SPOT-1798009200",
    "kind": "TA",
@@ -1919,7 +1919,7 @@
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": "charts/TRUST-PERP-HOT-20807.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2747,70 +2747,26 @@
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "BRL1-SPOT-1797519600",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 7-day range at 0.1748 (range 0.1716\u20130.1748) on 0.3x volume",
-    "Timeframes: 1d down, 4h flat, 4h structure mixed",
-    "Next resistance 0.1766 (3.9R away, 4h swing)",
-    "Stop 0.17459 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 4.2% over 7d",
-    "OI / funding: no data this run",
-    "Track record: +0.3R on BRL1 in the last 45 days (backtest)"
-   ],
-   "coin": "BRL1",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.175,
-   "sl0": 0.17458523211541296,
-   "sl": 0.175,
-   "tps": [
-    0.17654630802885324,
-    0.17720085348339867,
-    0.1776156213679857
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-17T16:00:00+00:00",
-   "closed_at": "2026-12-18T21:40:29+00:00",
-   "exit_price": 0.175,
-   "result_r": 0.932,
-   "result_pct": 0.22,
-   "last": 0.1748,
-   "last_ts": "2026-12-18T21:40:29+00:00",
-   "move_pct": 0.06,
-   "closed": true,
-   "rsi": 76.4,
-   "trade_on": "Spot",
-   "market_reason": "only spot is listed",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 606,
-   "wins": 265,
+   "trades": 607,
+   "wins": 266,
    "losses": 341,
-   "win_rate": 43.7,
-   "total_r": 34.32,
-   "avg_r": 0.057,
-   "total_pct": 98.0
+   "win_rate": 43.8,
+   "total_r": 35.01,
+   "avg_r": 0.058,
+   "total_pct": 99.3
   },
   "SPOT": {
-   "trades": 191,
-   "wins": 63,
+   "trades": 192,
+   "wins": 64,
    "losses": 128,
-   "win_rate": 33.0,
-   "total_r": -44.76,
-   "avg_r": -0.234,
-   "total_pct": -102.84
+   "win_rate": 33.3,
+   "total_r": -44.06,
+   "avg_r": -0.229,
+   "total_pct": -101.54
   },
   "PERP": {
    "trades": 380,
@@ -2850,13 +2806,13 @@
     "total_pct": 19.7
    },
    "TA": {
-    "trades": 402,
-    "wins": 165,
+    "trades": 403,
+    "wins": 166,
     "losses": 237,
-    "win_rate": 41.0,
-    "total_r": 33.36,
-    "avg_r": 0.083,
-    "total_pct": 123.29
+    "win_rate": 41.2,
+    "total_r": 34.06,
+    "avg_r": 0.085,
+    "total_pct": 124.59
    }
   },
   "coins": {
@@ -4940,13 +4896,13 @@
     "total_pct": -0.88
    },
    "YB": {
-    "trades": 1,
-    "wins": 0,
+    "trades": 2,
+    "wins": 1,
     "losses": 1,
-    "win_rate": 0.0,
-    "total_r": -1.0,
-    "avg_r": -1.0,
-    "total_pct": -3.27
+    "win_rate": 50.0,
+    "total_r": -0.3,
+    "avg_r": -0.151,
+    "total_pct": -1.97
    },
    "ZAMA": {
     "trades": 4,
@@ -5030,7 +4986,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8967,6 +8923,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b5e38d93167cddec4e9cdfaf7dd87027827a0c494eafe81b904295038ac56c53",
- "generated": "2026-12-23T09:50:47+00:00"
+ "digest": "6411d7342a903fb67957df973af81aaa43e8a6ff4c488b1bcb99f5fdfd2a8866",
+ "generated": "2026-12-23T09:55:30+00:00"
 }
