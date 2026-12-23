@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06265,
-   "last_ts": "2026-12-23T07:55:23+00:00",
-   "move_pct": 5.21,
+   "last": 0.06242,
+   "last_ts": "2026-12-23T08:00:35+00:00",
+   "move_pct": 4.82,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.006817,
-   "last_ts": "2026-12-23T07:55:23+00:00",
-   "move_pct": -7.42,
+   "last": 0.006754,
+   "last_ts": "2026-12-23T08:00:35+00:00",
+   "move_pct": -8.27,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -106,7 +106,7 @@
     0.2244136
    ],
    "lev": 1,
-   "funding_pct": -0.4122,
+   "funding_pct": -0.4318,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-23T05:00:50+00:00",
@@ -114,15 +114,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1864,
-   "last_ts": "2026-12-23T07:55:23+00:00",
-   "move_pct": 12.96,
+   "last": 0.18515,
+   "last_ts": "2026-12-23T08:00:35+00:00",
+   "move_pct": 12.21,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/INIT-PERP-HOT-20810.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "ALLO-SPOT-1798009200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 4-day range at 0.1918 (range 0.16675\u20130.1918) on 8.0x volume",
+    "Timeframes: 1d up, 4h up, 4h structure higher highs/lows",
+    "No resistance overhead in the last 50 days",
+    "Stop 0.19067 (structure); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Stronger than BTC by 28.7% over 7d",
+    "OI +22% 24h with breakout",
+    "Sector: Artificial Intelligence +2.3% 7d (middle, #8 of 20)",
+    "Track record: +0.4R on ALLO in the last 45 days (backtest)"
+   ],
+   "coin": "ALLO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.19688,
+   "sl0": 0.1908069766176277,
+   "sl": 0.1908069766176277,
+   "tps": [
+    0.20295302338237228,
+    0.2090260467647446,
+    0.21509907014711688
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-23T08:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.19573,
+   "last_ts": "2026-12-23T08:00:35+00:00",
+   "move_pct": -0.58,
+   "closed": false,
+   "rsi": 78.6,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/ALLO-SPOT-1798009200.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -4985,7 +5030,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8905,6 +8950,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9ce9696f33976945e30ed1348ca1331450e0849e7d803adcc811a6d8d8b38b31",
- "generated": "2026-12-23T07:55:25+00:00"
+ "digest": "f84d849f3da291f9b90d580189a40de228cd840a6adebecf5bbe423b954ed5a1",
+ "generated": "2026-12-23T08:01:08+00:00"
 }
