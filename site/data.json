@@ -35,7 +35,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06198,
-   "last_ts": "2026-12-23T04:55:26+00:00",
+   "last_ts": "2026-12-23T05:00:50+00:00",
    "move_pct": 4.08,
    "closed": false,
    "rsi": 69.3,
@@ -74,14 +74,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0069,
-   "last_ts": "2026-12-23T04:55:26+00:00",
-   "move_pct": -6.29,
+   "last": 0.00707,
+   "last_ts": "2026-12-23T05:00:50+00:00",
+   "move_pct": -3.98,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/HOME-PERP-HOT-20810.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "INIT-PERP-HOT-20810",
+   "kind": "HOT",
+   "score": 532.25,
+   "reasons": [
+    "24h hot mover +21% with volume spike (2.9x the prior 3 days)",
+    "24h volume $327.3M on the OKX perp book, listed 608 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.14521 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "INIT",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.16501,
+   "sl0": 0.1452088,
+   "sl": 0.1452088,
+   "tps": [
+    0.18481119999999998,
+    0.20461239999999997,
+    0.2244136
+   ],
+   "lev": 1,
+   "funding_pct": -0.1532,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-23T05:00:50+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.16522,
+   "last_ts": "2026-12-23T05:00:50+00:00",
+   "move_pct": 0.13,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/INIT-PERP-HOT-20810.png",
    "setup": "HOT24"
   }
  ],
@@ -4945,7 +4985,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 2
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8884,6 +8924,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a18c878a7aee6062d5443db7447cc1061996ba05cb5b25158ecce6c480f80027",
- "generated": "2026-12-23T04:55:28+00:00"
+ "digest": "8b49505b400bdae0a9eaeb383567f4732260935a5a9f85b9bd9c6cb86ffda08d",
+ "generated": "2026-12-23T05:01:25+00:00"
 }
