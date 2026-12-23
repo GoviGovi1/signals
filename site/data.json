@@ -35,7 +35,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06,
-   "last_ts": "2026-12-23T00:45:43+00:00",
+   "last_ts": "2026-12-23T00:50:30+00:00",
    "move_pct": 0.76,
    "closed": false,
    "rsi": 69.3,
@@ -75,9 +75,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 772.72,
-   "last_ts": "2026-12-23T00:45:43+00:00",
-   "move_pct": -1.37,
+   "last": 761.71,
+   "last_ts": "2026-12-23T00:50:30+00:00",
+   "move_pct": -2.77,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -115,9 +115,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007335,
-   "last_ts": "2026-12-23T00:45:43+00:00",
-   "move_pct": -0.38,
+   "last": 0.00736,
+   "last_ts": "2026-12-23T00:50:30+00:00",
+   "move_pct": -0.04,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -8262,6 +8262,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": 7.64,
+    "top": [
+     "TRUMP",
+     "PENGU",
+     "BONK",
+     "USELESS",
+     "WIF"
+    ],
+    "tracked": [
+     "TRUMP",
+     "USELESS",
+     "PENGU",
+     "WIF",
+     "FARTCOIN",
+     "BOME",
+     "MOODENG",
+     "BONK"
+    ]
+   },
+   {
     "id": "exchange-based-tokens",
     "name": "Exchange Based Tokens",
     "chg7d": 5.67,
@@ -8516,28 +8538,6 @@
      "DYDX",
      "RAY",
      "AVNT"
-    ]
-   },
-   {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": 1.56,
-    "top": [
-     "TRUMP",
-     "PENGU",
-     "BONK",
-     "USELESS",
-     "WIF"
-    ],
-    "tracked": [
-     "TRUMP",
-     "USELESS",
-     "PENGU",
-     "WIF",
-     "FARTCOIN",
-     "BOME",
-     "MOODENG",
-     "BONK"
     ]
    },
    {
@@ -8843,7 +8843,7 @@
   "updated": {
    "unlocks": 1797971721,
    "onchain": 1797985225,
-   "sectors": 1797986125,
+   "sectors": 1797987030,
    "listings": 1797984327,
    "fundamentals": 1797971721
   }
@@ -8882,6 +8882,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9e000fe809836b9b1c38b7fa95b5b88ebc06a2462d39c56e8904ccbf45557505",
- "generated": "2026-12-23T00:45:45+00:00"
+ "digest": "831f5f263145b2f9efedfdc993e6fcd5c59973bad7b56bf35cb95b417062c735",
+ "generated": "2026-12-23T00:50:32+00:00"
 }
