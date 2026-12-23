@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.007381,
-   "last_ts": "2026-12-23T12:55:44+00:00",
-   "move_pct": 0.24,
+   "last": 0.007519,
+   "last_ts": "2026-12-23T13:00:40+00:00",
+   "move_pct": 2.12,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -62,7 +62,7 @@
     0.2244136
    ],
    "lev": 1,
-   "funding_pct": -0.3103,
+   "funding_pct": -0.3089,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-23T05:00:50+00:00",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.19739,
-   "last_ts": "2026-12-23T12:55:44+00:00",
-   "move_pct": 19.62,
+   "last": 0.19298,
+   "last_ts": "2026-12-23T13:00:40+00:00",
+   "move_pct": 16.95,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -114,14 +114,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1554,
-   "last_ts": "2026-12-23T12:55:44+00:00",
-   "move_pct": 2.37,
+   "last": 0.1548,
+   "last_ts": "2026-12-23T13:00:40+00:00",
+   "move_pct": 1.98,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/JTO-SPOT-1798012800.png",
+   "setup": "BOS"
+  },
+  {
+   "id": "TRIA-PERP-1798027200",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed above the last swing high 0.002254, after a higher low",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.0025278 (3.7R away, 4h swing/swing)",
+    "Stop 0.0022088 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 10.2% over 7d",
+    "OI +14% 24h with breakout",
+    "funding +0.189%/8h: longs crowded",
+    "Track record: +2.2R on TRIA in the last 45 days (backtest)"
+   ],
+   "coin": "TRIA",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.002276,
+   "sl0": 0.002208834275103662,
+   "sl": 0.002208834275103662,
+   "tps": [
+    0.002522712570632775,
+    0.002582962570632775,
+    0.0026469625706327746
+   ],
+   "lev": 1,
+   "funding_pct": 0.0946,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-23T13:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.002276,
+   "last_ts": "2026-12-23T13:00:40+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": 65.4,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/TRIA-PERP-1798027200.png",
    "setup": "BOS"
   }
  ],
@@ -4986,7 +5031,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8919,6 +8964,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "74c7c3a7cc28976a77e9beeb42014735c5dadbdfb505331f03cc7154558f0951",
- "generated": "2026-12-23T12:55:46+00:00"
+ "digest": "3058cf5adcca662f8928e848c31068a6548c8f80d946899eeb84e135fd7d01be",
+ "generated": "2026-12-23T13:01:13+00:00"
 }
