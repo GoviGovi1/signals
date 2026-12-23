@@ -34,59 +34,14 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06027,
-   "last_ts": "2026-12-23T00:21:26+00:00",
-   "move_pct": 1.21,
+   "last": 0.06,
+   "last_ts": "2026-12-23T00:25:22+00:00",
+   "move_pct": 0.76,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/YB-SPOT-1797969600.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "FLOW-SPOT-1797973200",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Broke out of a 7-day range at 0.01168 (range 0.01048\u20130.01168) on 7.9x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next resistance 0.01274 (4.9R away, 4h swing)",
-    "Stop 0.011583 (below the breakout level); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 2.0% over 7d",
-    "OI +4% 24h",
-    "funding +0.053%/8h: longs crowded",
-    "Track record: +3.1R on FLOW in the last 45 days (backtest)"
-   ],
-   "coin": "FLOW",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.01183,
-   "sl0": 0.011631666283172743,
-   "sl": 0.011631666283172743,
-   "tps": [
-    0.012769597385733763,
-    0.012967931102561019,
-    0.013166264819388276
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-22T22:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.01165,
-   "last_ts": "2026-12-23T00:21:26+00:00",
-   "move_pct": -1.52,
-   "closed": false,
-   "rsi": 75.3,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/FLOW-SPOT-1797973200.png",
    "setup": "RANGE_BREAK"
   },
   {
@@ -120,9 +75,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 761.86,
-   "last_ts": "2026-12-23T00:21:26+00:00",
-   "move_pct": -2.75,
+   "last": 771.06,
+   "last_ts": "2026-12-23T00:25:22+00:00",
+   "move_pct": -1.58,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -132,6 +87,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "FLOW-SPOT-1797973200",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke out of a 7-day range at 0.01168 (range 0.01048\u20130.01168) on 7.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 0.01274 (4.9R away, 4h swing)",
+    "Stop 0.011583 (below the breakout level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 2.0% over 7d",
+    "OI +4% 24h",
+    "funding +0.053%/8h: longs crowded",
+    "Track record: +3.1R on FLOW in the last 45 days (backtest)"
+   ],
+   "coin": "FLOW",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.01183,
+   "sl0": 0.011631666283172743,
+   "sl": 0.011631666283172743,
+   "tps": [
+    0.012769597385733763,
+    0.012967931102561019,
+    0.013166264819388276
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-22T22:00:00+00:00",
+   "closed_at": "2026-12-23T00:25:22+00:00",
+   "exit_price": 0.011631666283172743,
+   "result_r": -1.0,
+   "result_pct": -1.68,
+   "last": 0.01163,
+   "last_ts": "2026-12-23T00:25:22+00:00",
+   "move_pct": -1.52,
+   "closed": true,
+   "rsi": 75.3,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/FLOW-SPOT-1797973200.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "0G-PERP-1797919200",
    "kind": "TA",
@@ -1880,7 +1880,7 @@
    "rsi": 64.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/MOODENG-SPOT-1797634800.png",
+   "chart": null,
    "setup": "RETEST"
   },
   {
@@ -2711,71 +2711,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "GRASS-PERP-1797584400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 0.2x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next support 0.27226 (2.7R away, 4h swing/swing/volume node)",
-    "Stop 0.3022 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 1.8% over 7d",
-    "OI +1% 24h",
-    "Sector: Artificial Intelligence -0.0% 7d (middle, #8 of 20)",
-    "Track record: +4.3R on GRASS in the last 45 days (backtest)"
-   ],
-   "coin": "GRASS",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.2941,
-   "sl0": 0.30220025647672905,
-   "sl": 0.30220025647672905,
-   "tps": [
-    0.27286867777234014,
-    0.2599325192357547,
-    0.24562180495004038
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-18T10:00:00+00:00",
-   "closed_at": "2026-12-18T16:30:35+00:00",
-   "exit_price": 0.30220025647672905,
-   "result_r": -1.0,
-   "result_pct": -2.75,
-   "last": 0.3037,
-   "last_ts": "2026-12-18T16:30:35+00:00",
-   "move_pct": -2.04,
-   "closed": true,
-   "rsi": 44.3,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": null,
-   "setup": "BREAKOUT20"
   }
  ],
  "stats": {
   "all": {
-   "trades": 603,
+   "trades": 604,
    "wins": 265,
-   "losses": 338,
+   "losses": 339,
    "win_rate": 43.9,
-   "total_r": 37.32,
-   "avg_r": 0.062,
-   "total_pct": 109.39
+   "total_r": 36.32,
+   "avg_r": 0.06,
+   "total_pct": 107.71
   },
   "SPOT": {
-   "trades": 188,
+   "trades": 189,
    "wins": 63,
-   "losses": 125,
-   "win_rate": 33.5,
-   "total_r": -41.76,
-   "avg_r": -0.222,
-   "total_pct": -91.45
+   "losses": 126,
+   "win_rate": 33.3,
+   "total_r": -42.76,
+   "avg_r": -0.226,
+   "total_pct": -93.13
   },
   "PERP": {
    "trades": 380,
@@ -2815,13 +2770,13 @@
     "total_pct": 19.7
    },
    "TA": {
-    "trades": 400,
+    "trades": 401,
     "wins": 165,
-    "losses": 235,
-    "win_rate": 41.2,
-    "total_r": 35.36,
-    "avg_r": 0.088,
-    "total_pct": 128.05
+    "losses": 236,
+    "win_rate": 41.1,
+    "total_r": 34.36,
+    "avg_r": 0.086,
+    "total_pct": 126.37
    }
   },
   "coins": {
@@ -3672,13 +3627,13 @@
     "total_pct": 11.66
    },
    "FLOW": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": 0.26,
-    "avg_r": 0.129,
-    "total_pct": 5.36
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": -0.74,
+    "avg_r": -0.247,
+    "total_pct": 3.68
    },
    "FLUID": {
     "trades": 1,
@@ -4995,7 +4950,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 2
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8887,6 +8842,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "5ab3444204319e9138c78deb83b72fc49bb2d400fff6e60df8b1a543fc3a76bf",
- "generated": "2026-12-23T00:21:28+00:00"
+ "digest": "3502037a2f2c42e5c3b891a2db701bfe2c72ce16888483c7674617eb0790fb56",
+ "generated": "2026-12-23T00:25:25+00:00"
 }
