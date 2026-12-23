@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06227,
-   "last_ts": "2026-12-23T08:21:31+00:00",
-   "move_pct": 4.57,
+   "last": 0.06198,
+   "last_ts": "2026-12-23T08:25:25+00:00",
+   "move_pct": 4.08,
    "closed": false,
    "rsi": 69.3,
    "trade_on": "Spot",
@@ -74,9 +74,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00697,
-   "last_ts": "2026-12-23T08:21:31+00:00",
-   "move_pct": -5.34,
+   "last": 0.006988,
+   "last_ts": "2026-12-23T08:25:25+00:00",
+   "move_pct": -5.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -106,7 +106,7 @@
     0.2244136
    ],
    "lev": 1,
-   "funding_pct": -0.3924,
+   "funding_pct": -0.3946,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-23T05:00:50+00:00",
@@ -114,16 +114,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1987,
-   "last_ts": "2026-12-23T08:21:31+00:00",
-   "move_pct": 20.42,
+   "last": 0.19853,
+   "last_ts": "2026-12-23T08:25:25+00:00",
+   "move_pct": 20.31,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/INIT-PERP-HOT-20810.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "ALLO-SPOT-1798009200",
    "kind": "TA",
@@ -152,25 +154,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-23T08:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.19419,
-   "last_ts": "2026-12-23T08:21:31+00:00",
+   "closed_at": "2026-12-23T08:25:25+00:00",
+   "exit_price": 0.1908069766176277,
+   "result_r": -1.0,
+   "result_pct": -3.08,
+   "last": 0.19236,
+   "last_ts": "2026-12-23T08:25:25+00:00",
    "move_pct": -1.37,
-   "closed": false,
+   "closed": true,
    "rsi": 78.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/ALLO-SPOT-1798009200.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "ZEC-SPOT-HOT-20810",
    "kind": "HOT",
@@ -1915,7 +1915,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/OL-SPOT-HOT-20807.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2747,70 +2747,26 @@
    "market_reason": "only spot is listed",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "AMDC-DEX-base-0xb2000000-1797444000",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Base (GeckoTerminal), $6.9M volume 24h",
-    "Liquidity $362k, pool 56 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 70",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Base",
-   "token": "0xb2000000000000000000000d8ce462e99ee7a47b",
-   "url": "https://www.geckoterminal.com/base/pools/0x138cb591c4a7d854d796e1906af8228d84cb7642",
-   "coin": "AMDC",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 453.968658762044,
-   "sl0": 431.71325299951144,
-   "sl": 453.968658762044,
-   "tps": [
-    476.2240645245766,
-    498.47947028710917,
-    520.7348760496417
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "expired",
-   "hits": 2,
-   "opened": "2026-12-16T19:00:00+00:00",
-   "closed_at": "2026-12-18T19:00:42+00:00",
-   "exit_price": 516.193253103379,
-   "result_r": 1.932,
-   "result_pct": 9.47,
-   "last": 516.193253103379,
-   "last_ts": "2026-12-18T19:00:42+00:00",
-   "move_pct": 13.55,
-   "closed": true,
-   "rsi": 70.4,
-   "trade_on": "On-chain spot (Base DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 605,
+   "trades": 606,
    "wins": 265,
-   "losses": 340,
-   "win_rate": 43.8,
-   "total_r": 35.32,
-   "avg_r": 0.058,
-   "total_pct": 101.08
+   "losses": 341,
+   "win_rate": 43.7,
+   "total_r": 34.32,
+   "avg_r": 0.057,
+   "total_pct": 98.0
   },
   "SPOT": {
-   "trades": 190,
+   "trades": 191,
    "wins": 63,
-   "losses": 127,
-   "win_rate": 33.2,
-   "total_r": -43.76,
-   "avg_r": -0.23,
-   "total_pct": -99.76
+   "losses": 128,
+   "win_rate": 33.0,
+   "total_r": -44.76,
+   "avg_r": -0.234,
+   "total_pct": -102.84
   },
   "PERP": {
    "trades": 380,
@@ -2850,13 +2806,13 @@
     "total_pct": 19.7
    },
    "TA": {
-    "trades": 401,
+    "trades": 402,
     "wins": 165,
-    "losses": 236,
-    "win_rate": 41.1,
-    "total_r": 34.36,
-    "avg_r": 0.086,
-    "total_pct": 126.37
+    "losses": 237,
+    "win_rate": 41.0,
+    "total_r": 33.36,
+    "avg_r": 0.083,
+    "total_pct": 123.29
    }
   },
   "coins": {
@@ -3014,13 +2970,13 @@
     "total_pct": 2.26
    },
    "ALLO": {
-    "trades": 1,
+    "trades": 2,
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "win_rate": 0.0,
-    "total_r": -1.0,
+    "total_r": -2.0,
     "avg_r": -1.0,
-    "total_pct": -12.0
+    "total_pct": -15.08
    },
    "AMDC": {
     "trades": 1,
@@ -5030,7 +4986,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8910,7 +8866,7 @@
    "unlocks": 1797993325,
    "onchain": 1798014028,
    "sectors": 1798014028,
-   "listings": 1798010623,
+   "listings": 1798014325,
    "fundamentals": 1797993325
   }
  },
@@ -8948,6 +8904,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "45939b1dd8880de8e315388e466cc8802fe0897af5ffd95dd077b99d2df61da6",
- "generated": "2026-12-23T08:21:34+00:00"
+ "digest": "c61e1b712bb605a82945f7579150cd4403cb7d93ed137c2dbb1090b75c9ab9d3",
+ "generated": "2026-12-23T08:25:28+00:00"
 }
