@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1626,
-   "last_ts": "2026-12-24T18:55:27+00:00",
-   "move_pct": 7.11,
+   "last": 0.1622,
+   "last_ts": "2026-12-24T19:00:37+00:00",
+   "move_pct": 6.85,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.062,
+   "funding_pct": 0.0624,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002363,
-   "last_ts": "2026-12-24T18:55:27+00:00",
-   "move_pct": 3.82,
+   "last": 0.00237,
+   "last_ts": "2026-12-24T19:00:37+00:00",
+   "move_pct": 4.13,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00275,
-   "last_ts": "2026-12-24T18:55:27+00:00",
-   "move_pct": 1.85,
+   "last": 0.002756,
+   "last_ts": "2026-12-24T19:00:37+00:00",
+   "move_pct": 2.07,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
@@ -169,15 +169,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.45,
-   "last_ts": "2026-12-24T18:55:27+00:00",
-   "move_pct": -0.41,
+   "last": 1.452,
+   "last_ts": "2026-12-24T19:00:37+00:00",
+   "move_pct": -0.27,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/ICP-SPOT-1798099200.png",
    "setup": "BOS"
+  },
+  {
+   "id": "PYTH-PERP-1798135200",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 2.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 0.03786 (2.8R away, 4h swing/swing)",
+    "Stop 0.041968 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 9.3% over 7d",
+    "OI +6% 24h with breakout",
+    "Sector: Oracle +4.6% 7d (leading, #2 of 20)",
+    "Track record: +3.0R on PYTH in the last 45 days (backtest)"
+   ],
+   "coin": "PYTH",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.04088,
+   "sl0": 0.041968063911446585,
+   "sl": 0.041968063911446585,
+   "tps": [
+    0.037941604793358494,
+    0.03574160479335849,
+    0.03465354088191191
+   ],
+   "lev": 1,
+   "funding_pct": 0.0027,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-24T19:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.04085,
+   "last_ts": "2026-12-24T19:00:37+00:00",
+   "move_pct": 0.07,
+   "closed": false,
+   "rsi": 40.2,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/PYTH-PERP-1798135200.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
@@ -5050,7 +5095,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8973,6 +9018,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "4d2c8878e063573e8ae6a58d210a779eafefa06d8aa7b26c009717b35ed6f848",
- "generated": "2026-12-24T18:55:29+00:00"
+ "digest": "4174d185686c77280e459b5ff9e8eb825f5d831001619607d3cadbc2dfc76229",
+ "generated": "2026-12-24T19:01:13+00:00"
 }
