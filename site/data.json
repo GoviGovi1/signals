@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1582,
-   "last_ts": "2026-12-24T11:15:27+00:00",
-   "move_pct": 4.22,
+   "last": 0.1581,
+   "last_ts": "2026-12-24T11:21:27+00:00",
+   "move_pct": 4.15,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0614,
+   "funding_pct": 0.0661,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002337,
-   "last_ts": "2026-12-24T11:15:27+00:00",
-   "move_pct": 2.68,
+   "last": 0.00234,
+   "last_ts": "2026-12-24T11:21:27+00:00",
+   "move_pct": 2.81,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,55 +124,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002701,
-   "last_ts": "2026-12-24T11:15:27+00:00",
-   "move_pct": 0.04,
+   "last": 0.00271,
+   "last_ts": "2026-12-24T11:21:27+00:00",
+   "move_pct": 0.37,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/ATH-SPOT-1798088400.png",
    "setup": "BOS"
-  },
-  {
-   "id": "ZIL-PERP-HOT-20811",
-   "kind": "HOT",
-   "score": 243.48,
-   "reasons": [
-    "24h hot mover +20% with volume spike (1.8x the prior 3 days)",
-    "24h volume $3.7M on the OKX perp book, listed 2297 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0010181 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "ZIL",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.0010865,
-   "sl0": 0.0010180701483111449,
-   "sl": 0.0010865,
-   "tps": [
-    0.0011549298516888551,
-    0.00122335970337771,
-    0.0012917895550665652
-   ],
-   "lev": 1,
-   "funding_pct": -0.0489,
-   "status": "tp2",
-   "hits": 2,
-   "opened": "2026-12-24T06:00:53+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.0012816,
-   "last_ts": "2026-12-24T11:15:27+00:00",
-   "move_pct": 17.96,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
-   "chart": "charts/ZIL-PERP-HOT-20811.png",
-   "setup": "HOT24"
   },
   {
    "id": "CTC-SPOT-HOT-20811",
@@ -204,9 +164,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06715,
-   "last_ts": "2026-12-24T11:15:27+00:00",
-   "move_pct": -2.5,
+   "last": 0.06719,
+   "last_ts": "2026-12-24T11:21:27+00:00",
+   "move_pct": -2.44,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -250,7 +210,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 1.458,
-   "last_ts": "2026-12-24T11:15:27+00:00",
+   "last_ts": "2026-12-24T11:21:27+00:00",
    "move_pct": 0.14,
    "closed": false,
    "rsi": 60.6,
@@ -261,6 +221,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "ZIL-PERP-HOT-20811",
+   "kind": "HOT",
+   "score": 243.48,
+   "reasons": [
+    "24h hot mover +20% with volume spike (1.8x the prior 3 days)",
+    "24h volume $3.7M on the OKX perp book, listed 2297 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.0010181 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ZIL",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.0010865,
+   "sl0": 0.0010180701483111449,
+   "sl": 0.0010865,
+   "tps": [
+    0.0011549298516888551,
+    0.00122335970337771,
+    0.0012917895550665652
+   ],
+   "lev": 1,
+   "funding_pct": -0.0489,
+   "status": "tp3",
+   "hits": 3,
+   "opened": "2026-12-24T06:00:53+00:00",
+   "closed_at": "2026-12-24T11:21:27+00:00",
+   "exit_price": 0.0012917895550665652,
+   "result_r": 2.25,
+   "result_pct": 14.17,
+   "last": 0.0012339,
+   "last_ts": "2026-12-24T11:21:27+00:00",
+   "move_pct": 17.96,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
+   "chart": "charts/ZIL-PERP-HOT-20811.png",
+   "setup": "HOT24"
+  },
   {
    "id": "AGLD-SPOT-1798088400",
    "kind": "TA",
@@ -2839,62 +2839,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "COAI-PERP-1797552000",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.1769, after a higher low",
-    "Timeframes: 1d flat, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.1902 (2.5R away, 4h swing)",
-    "Stop 0.17392 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 4.8% over 7d",
-    "OI +5% 24h",
-    "Sector: Artificial Intelligence +0.8% 7d (middle, #6 of 20)",
-    "Track record: +1.4R on COAI in the last 45 days (backtest)"
-   ],
-   "coin": "COAI",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.1786,
-   "sl0": 0.17391972247006754,
-   "sl": 0.1786,
-   "tps": [
-    0.1897413142264868,
-    0.19230131422648677,
-    0.1950663142264868
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped_be",
-   "hits": 1,
-   "opened": "2026-12-18T01:00:00+00:00",
-   "closed_at": "2026-12-19T10:30:37+00:00",
-   "exit_price": 0.1786,
-   "result_r": 0.595,
-   "result_pct": 1.56,
-   "last": 0.1785,
-   "last_ts": "2026-12-19T10:30:37+00:00",
-   "move_pct": 0.56,
-   "closed": true,
-   "rsi": 62.3,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 613,
-   "wins": 268,
+   "trades": 614,
+   "wins": 269,
    "losses": 345,
-   "win_rate": 43.7,
-   "total_r": 33.51,
-   "avg_r": 0.055,
-   "total_pct": 118.19
+   "win_rate": 43.8,
+   "total_r": 35.76,
+   "avg_r": 0.058,
+   "total_pct": 132.36
   },
   "SPOT": {
    "trades": 193,
@@ -2906,13 +2861,13 @@
    "total_pct": -103.78
   },
   "PERP": {
-   "trades": 385,
-   "wins": 186,
+   "trades": 386,
+   "wins": 187,
    "losses": 199,
-   "win_rate": 48.3,
-   "total_r": 80.43,
-   "avg_r": 0.209,
-   "total_pct": 202.27
+   "win_rate": 48.4,
+   "total_r": 82.68,
+   "avg_r": 0.214,
+   "total_pct": 216.44
   },
   "DEX": {
    "trades": 35,
@@ -2925,13 +2880,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 171,
-    "wins": 84,
+    "trades": 172,
+    "wins": 85,
     "losses": 87,
-    "win_rate": 49.1,
-    "total_r": 5.31,
-    "avg_r": 0.031,
-    "total_pct": -14.99
+    "win_rate": 49.4,
+    "total_r": 7.56,
+    "avg_r": 0.044,
+    "total_pct": -0.82
    },
    "ONCHAIN": {
     "trades": 35,
@@ -5096,13 +5051,13 @@
     "total_pct": 7.13
    },
    "ZIL": {
-    "trades": 2,
-    "wins": 0,
+    "trades": 3,
+    "wins": 1,
     "losses": 2,
-    "win_rate": 0.0,
-    "total_r": -2.0,
-    "avg_r": -1.0,
-    "total_pct": -5.43
+    "win_rate": 33.3,
+    "total_r": 0.25,
+    "avg_r": 0.083,
+    "total_pct": 8.74
    },
    "ZK": {
     "trades": 1,
@@ -5132,7 +5087,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8428,18 +8383,18 @@
     "symbol": "AERO",
     "name": "Aero",
     "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-    "price": 0.389040675106199,
-    "liq": 931524,
-    "vol24h": 7533436,
+    "price": 0.392295805787804,
+    "liq": 945183,
+    "vol24h": 7582980,
     "age_d": 63.3,
-    "chg24h": 4.15,
-    "chg7d": 19.8,
-    "mcap": 309214514.258294,
+    "chg24h": 5.186,
+    "chg7d": 15.8,
+    "mcap": 311842495.252619,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 65.4,
+    "rsi": 57.4,
     "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    },
    {
@@ -8447,40 +8402,19 @@
     "symbol": "VVV",
     "name": "Venice Token",
     "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "price": 33.9427793053248,
-    "liq": 3517411,
-    "vol24h": 3832981,
-    "age_d": 63.3,
-    "chg24h": 13.719,
-    "chg7d": 29.8,
-    "mcap": 1687218695.48208,
+    "price": 33.9188344844729,
+    "liq": 3763156,
+    "vol24h": 3917351,
+    "age_d": 63.4,
+    "chg24h": 12.209,
+    "chg7d": 28.7,
+    "mcap": 1685724340.28339,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 79.7,
+    "rsi": 81.0,
     "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "LAB",
-    "name": "LAB",
-    "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
-    "price": 0.0203638147095023,
-    "liq": 508155,
-    "vol24h": 1026659,
-    "age_d": 437.0,
-    "chg24h": 0.995,
-    "chg7d": 7.9,
-    "mcap": 15793011.0192482,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 54.9,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2"
    }
   ],
   "onchain_checked": 91,
@@ -8772,6 +8706,27 @@
     ]
    },
    {
+    "id": "lending-borrowing",
+    "name": "Lending Borrowing",
+    "chg7d": 1.66,
+    "top": [
+     "AAVE",
+     "MORPHO",
+     "OHM",
+     "CAP",
+     "KMNO"
+    ],
+    "tracked": [
+     "AAVE",
+     "CAP",
+     "MORPHO",
+     "CT",
+     "SPK",
+     "COMP",
+     "KMNO"
+    ]
+   },
+   {
     "id": "layer-2",
     "name": "Layer 2",
     "chg7d": 1.62,
@@ -8808,27 +8763,6 @@
      "FIL",
      "AR",
      "WAL"
-    ]
-   },
-   {
-    "id": "lending-borrowing",
-    "name": "Lending Borrowing",
-    "chg7d": 1.28,
-    "top": [
-     "AAVE",
-     "MORPHO",
-     "OHM",
-     "CAP",
-     "KMNO"
-    ],
-    "tracked": [
-     "AAVE",
-     "CAP",
-     "MORPHO",
-     "CT",
-     "SPK",
-     "COMP",
-     "KMNO"
     ]
    },
    {
@@ -9067,8 +9001,8 @@
   ],
   "updated": {
    "unlocks": 1798102242,
-   "onchain": 1798107628,
-   "sectors": 1798110325,
+   "onchain": 1798111229,
+   "sectors": 1798111229,
    "listings": 1798108528,
    "fundamentals": 1798102243
   }
@@ -9107,6 +9041,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "0fb64c7bccfda416fa1755e1a148a6e9dba389e9eda5743d1aae3be47c584e04",
- "generated": "2026-12-24T11:15:30+00:00"
+ "digest": "cc39137c3e1e7e17b9711f0a76643ef51ad1b168ac24efbc0111ca88f84e27ad",
+ "generated": "2026-12-24T11:21:30+00:00"
 }
