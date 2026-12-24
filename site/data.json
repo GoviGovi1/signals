@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1656,
-   "last_ts": "2026-12-24T22:15:28+00:00",
-   "move_pct": 9.09,
+   "last": 0.166,
+   "last_ts": "2026-12-24T22:21:28+00:00",
+   "move_pct": 9.35,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0353,
+   "funding_pct": 0.0345,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002392,
-   "last_ts": "2026-12-24T22:15:28+00:00",
-   "move_pct": 5.1,
+   "last": 0.002387,
+   "last_ts": "2026-12-24T22:21:28+00:00",
+   "move_pct": 4.88,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002773,
-   "last_ts": "2026-12-24T22:15:28+00:00",
-   "move_pct": 2.7,
+   "last": 0.002775,
+   "last_ts": "2026-12-24T22:21:28+00:00",
+   "move_pct": 2.78,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.447,
-   "last_ts": "2026-12-24T22:15:28+00:00",
-   "move_pct": -0.62,
+   "last": 1.452,
+   "last_ts": "2026-12-24T22:21:28+00:00",
+   "move_pct": -0.27,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04071,
-   "last_ts": "2026-12-24T22:15:28+00:00",
-   "move_pct": 0.42,
+   "last": 0.04091,
+   "last_ts": "2026-12-24T22:21:28+00:00",
+   "move_pct": -0.07,
    "closed": false,
    "rsi": 40.2,
    "trade_on": "Perps 1x",
@@ -8328,41 +8328,41 @@
     "symbol": "AGT",
     "name": "Alaya Governance Token",
     "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0390730411531686,
-    "liq": 1670749,
-    "vol24h": 7230359,
+    "price": 0.0388754989553796,
+    "liq": 1673972,
+    "vol24h": 7137639,
     "age_d": 588.4,
-    "chg24h": 6.143,
-    "chg7d": 17.4,
+    "chg24h": 4.723,
+    "chg7d": 17.9,
     "mcap": 0.0,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 56.0,
+    "rsi": 55.6,
     "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
    },
    {
     "chain": "BSC",
-    "symbol": "POWER",
-    "name": "Power",
-    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-    "price": 0.139573019551193,
-    "liq": 573176,
-    "vol24h": 1323673,
-    "age_d": 385.5,
-    "chg24h": -6.426,
-    "chg7d": 9.9,
-    "mcap": 29310334.116,
+    "symbol": "4",
+    "name": "4",
+    "token": "0x0a43fc31a73013089df59194872ecae4cae14444",
+    "price": 0.0102835457192208,
+    "liq": 904189,
+    "vol24h": 1313872,
+    "age_d": 449.8,
+    "chg24h": 29.311,
+    "chg7d": 45.9,
+    "mcap": 10229366.79,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 44.3,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
+    "trend_up": true,
+    "rsi": 86.1,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xf0a949d3d93b833c183a27ee067165b6f2c9625e"
    }
   ],
-  "onchain_checked": 87,
+  "onchain_checked": 88,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8407,28 +8407,6 @@
      "MMT",
      "ASTER",
      "CRV"
-    ]
-   },
-   {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": 4.35,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "BTC",
-     "ETH",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
-     "ZEC"
     ]
    },
    {
@@ -8595,6 +8573,28 @@
      "MORPHO",
      "KMNO",
      "COMP"
+    ]
+   },
+   {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": 0.11,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
+     "ZEC"
     ]
    },
    {
@@ -8943,8 +8943,8 @@
   ],
   "updated": {
    "unlocks": 1798146036,
-   "onchain": 1798147229,
-   "sectors": 1798149934,
+   "onchain": 1798150828,
+   "sectors": 1798150828,
    "listings": 1798149031,
    "fundamentals": 1798146037
   }
@@ -8983,6 +8983,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6b78ad7b2f69fae517812ee57ef0d84f371b531ee32ac789c9c0459cd02dde54",
- "generated": "2026-12-24T22:15:31+00:00"
+ "digest": "acdf3a1329d8d920081dbc84cd7189f455dbbb72bb42eabd67d92aac0baa982f",
+ "generated": "2026-12-24T22:21:30+00:00"
 }
