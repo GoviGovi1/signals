@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1627,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": 7.18,
+   "last": 0.1619,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": 6.65,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0562,
+   "funding_pct": 0.0557,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002347,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": 3.12,
+   "last": 0.002372,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": 4.22,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,55 +124,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002819,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": 4.41,
+   "last": 0.002821,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": 4.48,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/ATH-SPOT-1798088400.png",
    "setup": "BOS"
-  },
-  {
-   "id": "CTC-SPOT-HOT-20811",
-   "kind": "HOT",
-   "score": 810.91,
-   "reasons": [
-    "24h hot mover +24% with volume spike (20x+ the prior 3 days)",
-    "24h volume $507k on the OKX spot book, listed 2155 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.063775 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "CTC",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.06887,
-   "sl0": 0.06377545091234008,
-   "sl": 0.06377545091234008,
-   "tps": [
-    0.07396454908765993,
-    0.07905909817531986,
-    0.08415364726297979
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-24T07:45:28+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06441,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": -6.48,
-   "closed": false,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "only spot is listed",
-   "chart": "charts/CTC-SPOT-HOT-20811.png",
-   "setup": "HOT24"
   },
   {
    "id": "ICP-SPOT-1798099200",
@@ -209,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.48,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": 1.65,
+   "last": 1.485,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": 1.99,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -249,9 +209,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.005334,
-   "last_ts": "2026-12-24T15:45:24+00:00",
-   "move_pct": -5.76,
+   "last": 0.005331,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": -5.81,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -261,6 +221,46 @@
   }
  ],
  "closed": [
+  {
+   "id": "CTC-SPOT-HOT-20811",
+   "kind": "HOT",
+   "score": 810.91,
+   "reasons": [
+    "24h hot mover +24% with volume spike (20x+ the prior 3 days)",
+    "24h volume $507k on the OKX spot book, listed 2155 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.063775 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "CTC",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.06887,
+   "sl0": 0.06377545091234008,
+   "sl": 0.06377545091234008,
+   "tps": [
+    0.07396454908765993,
+    0.07905909817531986,
+    0.08415364726297979
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-24T07:45:28+00:00",
+   "closed_at": "2026-12-24T15:50:45+00:00",
+   "exit_price": 0.06377545091234008,
+   "result_r": -1.0,
+   "result_pct": -7.4,
+   "last": 0.06332,
+   "last_ts": "2026-12-24T15:50:45+00:00",
+   "move_pct": -6.48,
+   "closed": true,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "only spot is listed",
+   "chart": "charts/CTC-SPOT-HOT-20811.png",
+   "setup": "HOT24"
+  },
   {
    "id": "ZIL-PERP-HOT-20811",
    "kind": "HOT",
@@ -2002,7 +2002,7 @@
    "rsi": 26.0,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/MERL-PERP-1797732000.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2833,72 +2833,26 @@
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "IMX-SPOT-1797505200",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.07125, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.07933 (3.0R away, 4h swing/swing)",
-    "Stop 0.069057 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 5.0% over 7d",
-    "OI +0% 24h",
-    "funding -0.054%/8h: other side crowded",
-    "Sector: Gaming -2.9% 7d (middle, #8 of 20)",
-    "Track record: +0.9R on IMX in the last 45 days (backtest)"
-   ],
-   "coin": "IMX",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.07175,
-   "sl0": 0.06917258160742248,
-   "sl": 0.06917258160742248,
-   "tps": [
-    0.07926959324361964,
-    0.08144322859193738,
-    0.0833664451213245
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "expired",
-   "hits": 0,
-   "opened": "2026-12-17T12:00:00+00:00",
-   "closed_at": "2026-12-19T12:00:49+00:00",
-   "exit_price": 0.07537,
-   "result_r": 1.405,
-   "result_pct": 5.05,
-   "last": 0.07537,
-   "last_ts": "2026-12-19T12:00:49+00:00",
-   "move_pct": 5.07,
-   "closed": true,
-   "rsi": 57.6,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 614,
+   "trades": 615,
    "wins": 269,
-   "losses": 345,
-   "win_rate": 43.8,
-   "total_r": 35.76,
-   "avg_r": 0.058,
-   "total_pct": 132.36
+   "losses": 346,
+   "win_rate": 43.7,
+   "total_r": 34.76,
+   "avg_r": 0.057,
+   "total_pct": 124.96
   },
   "SPOT": {
-   "trades": 193,
+   "trades": 194,
    "wins": 64,
-   "losses": 129,
-   "win_rate": 33.2,
-   "total_r": -45.06,
-   "avg_r": -0.233,
-   "total_pct": -103.78
+   "losses": 130,
+   "win_rate": 33.0,
+   "total_r": -46.06,
+   "avg_r": -0.237,
+   "total_pct": -111.18
   },
   "PERP": {
    "trades": 386,
@@ -2920,13 +2874,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 172,
+    "trades": 173,
     "wins": 85,
-    "losses": 87,
-    "win_rate": 49.4,
-    "total_r": 7.56,
-    "avg_r": 0.044,
-    "total_pct": -0.82
+    "losses": 88,
+    "win_rate": 49.1,
+    "total_r": 6.56,
+    "avg_r": 0.038,
+    "total_pct": -8.22
    },
    "ONCHAIN": {
     "trades": 35,
@@ -3586,6 +3540,15 @@
     "total_r": -1.0,
     "avg_r": -1.0,
     "total_pct": -4.31
+   },
+   "CTC": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -7.4
    },
    "CVX": {
     "trades": 3,
@@ -5127,7 +5090,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8769,6 +8732,21 @@
     ]
    },
    {
+    "id": "interoperability",
+    "name": "Interoperability",
+    "chg7d": 0.09,
+    "top": [
+     "TRAC",
+     "CKB",
+     "W",
+     "AXL",
+     "PHA"
+    ],
+    "tracked": [
+     "W"
+    ]
+   },
+   {
     "id": "real-world-assets-rwa",
     "name": "Real World Assets RWA",
     "chg7d": 0.07,
@@ -8802,21 +8780,6 @@
      "BTC",
      "ORDI",
      "SATS"
-    ]
-   },
-   {
-    "id": "interoperability",
-    "name": "Interoperability",
-    "chg7d": -0.6,
-    "top": [
-     "TRAC",
-     "CKB",
-     "W",
-     "AXL",
-     "PHA"
-    ],
-    "tracked": [
-     "W"
     ]
    },
    {
@@ -9004,7 +8967,7 @@
   "updated": {
    "unlocks": 1798124124,
    "onchain": 1798125626,
-   "sectors": 1798126522,
+   "sectors": 1798127445,
    "listings": 1798126845,
    "fundamentals": 1798124125
   }
@@ -9043,6 +9006,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "36736c0e6be6f58cd54623cb628419bb870953423edfc9e4090733f762df94a0",
- "generated": "2026-12-24T15:45:26+00:00"
+ "digest": "b9c5726c6713d25f7bd987ed8eb8284761a755a052932c34341439fdad8d919a",
+ "generated": "2026-12-24T15:50:53+00:00"
 }
