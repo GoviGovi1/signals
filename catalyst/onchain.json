@@ -43,17 +43,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "GRINCH"
+   "symbol": "SKYNET"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "SKYNET"
+   "symbol": "GRINCH"
   },
   {
    "chain": "Solana",
@@ -65,9 +65,18 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "GUAC"
+   "symbol": "LADDER"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "PLAY"
   },
   {
    "chain": "Solana",
@@ -79,10 +88,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "LADDER"
+   "symbol": "GUAC"
   },
   {
    "chain": "Solana",
@@ -113,14 +121,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "PILLY"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "GPRO"
   },
   {
@@ -129,21 +129,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "PLAY"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "GRIFFAIN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "KM"
+   "symbol": "PILLY"
   },
   {
    "chain": "Solana",
@@ -152,6 +138,21 @@
     "24h volume under $250k"
    ],
    "symbol": "LAURA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "LEAR"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "KM"
   },
   {
    "chain": "Base",
@@ -290,33 +291,61 @@
   {
    "chain": "BSC",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "BTW"
+   "symbol": "POWER"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798104029,
+ "updated": 1798107628,
  "watchlist": [
   {
    "age_d": 63.3,
-   "atr": 0.5692456454454248,
-   "bar_ts": 1798099200000,
+   "atr": 0.008078891590340934,
+   "bar_ts": 1798102800000,
    "chain": "Base",
-   "chg24h": 13.062,
-   "chg7d": 32.0,
-   "close": 33.9670142761998,
-   "ema20": 31.96512399427707,
-   "ema50": 30.89346870326625,
+   "chg24h": 4.15,
+   "chg7d": 19.8,
+   "close": 0.396091079433021,
+   "ema20": 0.38187902251048017,
+   "ema50": 0.3816072663040107,
+   "fails": [],
+   "gecko_id": "aero",
+   "liq": 931524,
+   "mcap": 309214514.258294,
+   "name": "Aero",
+   "net": "base",
+   "pool": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+   "price": 0.389040675106199,
+   "rsi": 65.4,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "AERO",
+   "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
+   "vol24h": 7533436
+  },
+  {
+   "age_d": 63.3,
+   "atr": 0.5672264856102404,
+   "bar_ts": 1798102800000,
+   "chain": "Base",
+   "chg24h": 13.719,
+   "chg7d": 29.8,
+   "close": 33.9972875693925,
+   "ema20": 32.15866338225694,
+   "ema50": 31.01523137484216,
    "fails": [],
    "gecko_id": "venice-token",
-   "liq": 2878660,
-   "mcap": 1679534495.28612,
+   "liq": 3517411,
+   "mcap": 1687218695.48208,
    "name": "Venice Token",
    "net": "base",
    "pool": "0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "price": 33.7945905935953,
-   "rsi": 79.5,
+   "price": 33.9427793053248,
+   "rsi": 79.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "VVV",
@@ -324,63 +353,37 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "vol24h": 3777566
+   "vol24h": 3832981
   },
   {
    "age_d": 437.0,
-   "atr": 0.000456619001589639,
-   "bar_ts": 1798099200000,
+   "atr": 0.0004568716799529029,
+   "bar_ts": 1798102800000,
    "chain": "BSC",
-   "chg24h": -0.481,
-   "chg7d": 9.2,
-   "close": 0.0202253819892302,
-   "ema20": 0.020251112544562785,
-   "ema50": 0.01987130572143187,
+   "chg24h": 0.995,
+   "chg7d": 7.9,
+   "close": 0.0203670610330551,
+   "ema20": 0.020262155257594738,
+   "ema50": 0.019890701694174874,
    "fails": [],
    "gecko_id": "lab",
-   "liq": 506871,
-   "mcap": 15694392.3770004,
+   "liq": 508155,
+   "mcap": 15793011.0192482,
    "name": "LAB",
    "net": "bsc",
    "pool": "0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2",
-   "price": 0.0202786766421765,
-   "rsi": 51.8,
-   "safety": "ok",
-   "safety_notes": [],
+   "price": 0.0203638147095023,
+   "rsi": 54.9,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
    "symbol": "LAB",
    "token": "0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2",
-   "vol24h": 1125249
-  },
-  {
-   "age_d": 63.3,
-   "atr": 0.00807169671332443,
-   "bar_ts": 1798099200000,
-   "chain": "Base",
-   "chg24h": 5.348,
-   "chg7d": 18.0,
-   "close": 0.393363253839299,
-   "ema20": 0.3803830165246955,
-   "ema50": 0.3810165995438525,
-   "fails": [],
-   "gecko_id": "aero",
-   "liq": 934097,
-   "mcap": 312423042.59804,
-   "name": "Aero",
-   "net": "base",
-   "pool": "0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "price": 0.394956216165272,
-   "rsi": 63.5,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "AERO",
-   "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf",
-   "vol24h": 7374757
+   "vol24h": 1026659
   }
  ]
 }
