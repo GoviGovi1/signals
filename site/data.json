@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.00273,
-   "last_ts": "2026-12-25T23:15:30+00:00",
+   "last_ts": "2026-12-25T23:21:22+00:00",
    "move_pct": 1.11,
    "closed": false,
    "rsi": 62.9,
@@ -81,7 +81,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 1.473,
-   "last_ts": "2026-12-25T23:15:30+00:00",
+   "last_ts": "2026-12-25T23:21:22+00:00",
    "move_pct": 1.17,
    "closed": false,
    "rsi": 60.6,
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 12.22,
-   "last_ts": "2026-12-25T23:15:30+00:00",
-   "move_pct": -1.21,
+   "last": 12.28,
+   "last_ts": "2026-12-25T23:21:22+00:00",
+   "move_pct": -0.73,
    "closed": false,
    "rsi": 63.9,
    "trade_on": "Spot",
@@ -170,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06421,
-   "last_ts": "2026-12-25T23:15:30+00:00",
-   "move_pct": 1.52,
+   "last": 0.06411,
+   "last_ts": "2026-12-25T23:21:22+00:00",
+   "move_pct": 1.36,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -215,9 +215,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0798,
-   "last_ts": "2026-12-25T23:15:30+00:00",
-   "move_pct": 4.31,
+   "last": 0.07965,
+   "last_ts": "2026-12-25T23:21:22+00:00",
+   "move_pct": 4.12,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -8400,66 +8400,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "VVV",
-    "name": "Venice Token",
-    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "price": 32.6876661326769,
-    "liq": 960496,
-    "vol24h": 2802881,
-    "age_d": 64.8,
-    "chg24h": -1.889,
-    "chg7d": 12.4,
-    "mcap": 1621110897.83679,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 49.5,
-    "url": "https://www.geckoterminal.com/base/pools/0xc5de7f0514e7531dea5d71a30597c4cf131f533a"
-   },
-   {
-    "chain": "Ethereum",
-    "symbol": "SUPER",
-    "name": "SuperFarm",
-    "token": "0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55",
-    "price": 0.10323071782304,
-    "liq": 2075366,
-    "vol24h": 1292724,
-    "age_d": 1901.9,
-    "chg24h": 13.149,
-    "chg7d": 15.1,
-    "mcap": 68046029.5415833,
+    "chain": "Arbitrum",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "price": 0.108091594892272,
+    "liq": 1294784,
+    "vol24h": 2390206,
+    "age_d": 1379.9,
+    "chg24h": -0.208,
+    "chg7d": -1.5,
+    "mcap": 778740133.018592,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 56.2,
-    "url": "https://www.geckoterminal.com/eth/pools/0x25647e01bd0967c1b9599fa3521939871d1d0888"
+    "trend_up": false,
+    "rsi": 47.2,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
    },
    {
-    "chain": "Arbitrum",
-    "symbol": "USDG",
-    "name": "Global Dollar",
-    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-    "price": 1.00116191715805,
-    "liq": 892050,
-    "vol24h": 2081412,
-    "age_d": 60.8,
-    "chg24h": 0.176,
-    "chg7d": 1.0,
-    "mcap": 2557907855.28604,
+    "chain": "BSC",
+    "symbol": "POWER",
+    "name": "Power",
+    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+    "price": 0.134966404895234,
+    "liq": 564161,
+    "vol24h": 1537931,
+    "age_d": 386.5,
+    "chg24h": -3.623,
+    "chg7d": 13.5,
+    "mcap": 28342945.029,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 47.4,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
+    "rsi": 46.9,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
    }
   ],
-  "onchain_checked": 86,
+  "onchain_checked": 85,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8524,28 +8505,6 @@
      "BAND",
      "API3",
      "AT"
-    ]
-   },
-   {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": 2.7,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "BTC",
-     "ETH",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
-     "ZEC"
     ]
    },
    {
@@ -8626,6 +8585,28 @@
      "ZANO"
     ],
     "tracked": [
+     "ZEC"
+    ]
+   },
+   {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": 1.63,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
      "ZEC"
     ]
    },
@@ -9041,8 +9022,8 @@
   ],
   "updated": {
    "unlocks": 1798233328,
-   "onchain": 1798237228,
-   "sectors": 1798239937,
+   "onchain": 1798240824,
+   "sectors": 1798240824,
    "listings": 1798239644,
    "fundamentals": 1798233329
   }
@@ -9081,6 +9062,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "7b7995c8172cdff4b025791a7a29d67832a6aba7101e7be347243d043574ac0b",
- "generated": "2026-12-25T23:15:32+00:00"
+ "digest": "e87476b11e6e8c52e430b6d5ab7f7ab02e27ba21169564d90dfb7bc79c77de1c",
+ "generated": "2026-12-25T23:21:25+00:00"
 }
