@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1713,
-   "last_ts": "2026-12-25T02:45:27+00:00",
-   "move_pct": 12.85,
+   "last": 0.1708,
+   "last_ts": "2026-12-25T02:50:30+00:00",
+   "move_pct": 12.52,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.042,
+   "funding_pct": 0.039,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002396,
-   "last_ts": "2026-12-25T02:45:27+00:00",
-   "move_pct": 5.27,
+   "last": 0.002388,
+   "last_ts": "2026-12-25T02:50:30+00:00",
+   "move_pct": 4.92,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002834,
-   "last_ts": "2026-12-25T02:45:27+00:00",
-   "move_pct": 4.96,
+   "last": 0.002827,
+   "last_ts": "2026-12-25T02:50:30+00:00",
+   "move_pct": 4.7,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.458,
-   "last_ts": "2026-12-25T02:45:27+00:00",
-   "move_pct": 0.14,
+   "last": 1.455,
+   "last_ts": "2026-12-25T02:50:30+00:00",
+   "move_pct": -0.07,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -206,7 +206,7 @@
     0.03465354088191191
    ],
    "lev": 1,
-   "funding_pct": -0.0007,
+   "funding_pct": -0.0027,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-24T19:00:00+00:00",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04136,
-   "last_ts": "2026-12-25T02:45:27+00:00",
-   "move_pct": -1.17,
+   "last": 0.04128,
+   "last_ts": "2026-12-25T02:50:30+00:00",
+   "move_pct": -0.98,
    "closed": false,
    "rsi": 40.2,
    "trade_on": "Perps 1x",
@@ -8337,6 +8337,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "solana-meme-coins",
+    "name": "Solana Meme Coins",
+    "chg7d": 5.21,
+    "top": [
+     "TRUMP",
+     "PENGU",
+     "BONK",
+     "USELESS",
+     "WIF"
+    ],
+    "tracked": [
+     "TRUMP",
+     "USELESS",
+     "PENGU",
+     "WIF",
+     "FARTCOIN",
+     "MEW",
+     "BOME",
+     "MOODENG"
+    ]
+   },
+   {
     "id": "oracle",
     "name": "Oracle",
     "chg7d": 5.03,
@@ -8670,28 +8692,6 @@
     ]
    },
    {
-    "id": "solana-meme-coins",
-    "name": "Solana Meme Coins",
-    "chg7d": 0.07,
-    "top": [
-     "TRUMP",
-     "PENGU",
-     "BONK",
-     "WIF",
-     "USELESS"
-    ],
-    "tracked": [
-     "TRUMP",
-     "USELESS",
-     "PENGU",
-     "WIF",
-     "FARTCOIN",
-     "MEW",
-     "BOME",
-     "MOODENG"
-    ]
-   },
-   {
     "id": "layer-2",
     "name": "Layer 2",
     "chg7d": -0.07,
@@ -8915,7 +8915,7 @@
   "updated": {
    "unlocks": 1798146036,
    "onchain": 1798165226,
-   "sectors": 1798166136,
+   "sectors": 1798167030,
    "listings": 1798164038,
    "fundamentals": 1798146037
   }
@@ -8954,6 +8954,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e6048cec74a0ba2e0dbbd62e344ce95b1e4d7cbe9a2a6ce1b86567f85b0f082e",
- "generated": "2026-12-25T02:45:30+00:00"
+ "digest": "0236b78a2159aca123c3b7272822ebc1ff5502516c571768d9ea9c8ce8721799",
+ "generated": "2026-12-25T02:50:33+00:00"
 }
