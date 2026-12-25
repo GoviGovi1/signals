@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1713,
-   "last_ts": "2026-12-25T03:15:31+00:00",
-   "move_pct": 12.85,
+   "last": 0.1703,
+   "last_ts": "2026-12-25T03:21:31+00:00",
+   "move_pct": 12.19,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0303,
+   "funding_pct": 0.0273,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002385,
-   "last_ts": "2026-12-25T03:15:31+00:00",
-   "move_pct": 4.79,
+   "last": 0.002387,
+   "last_ts": "2026-12-25T03:21:31+00:00",
+   "move_pct": 4.88,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -125,7 +125,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.002791,
-   "last_ts": "2026-12-25T03:15:31+00:00",
+   "last_ts": "2026-12-25T03:21:31+00:00",
    "move_pct": 3.37,
    "closed": false,
    "rsi": 62.9,
@@ -170,7 +170,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 1.45,
-   "last_ts": "2026-12-25T03:15:31+00:00",
+   "last_ts": "2026-12-25T03:21:31+00:00",
    "move_pct": -0.41,
    "closed": false,
    "rsi": 60.6,
@@ -206,7 +206,7 @@
     0.03465354088191191
    ],
    "lev": 1,
-   "funding_pct": -0.011,
+   "funding_pct": -0.0106,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-24T19:00:00+00:00",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04104,
-   "last_ts": "2026-12-25T03:15:31+00:00",
-   "move_pct": -0.39,
+   "last": 0.04109,
+   "last_ts": "2026-12-25T03:21:31+00:00",
+   "move_pct": -0.51,
    "closed": false,
    "rsi": 40.2,
    "trade_on": "Perps 1x",
@@ -8311,42 +8311,63 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Arbitrum",
-    "symbol": "ARB",
-    "name": "Arbitrum",
-    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "price": 0.108212145273712,
-    "liq": 1267440,
-    "vol24h": 5707324,
-    "age_d": 1379.0,
-    "chg24h": 1.372,
-    "chg7d": 1.6,
-    "mcap": 778972552.318576,
+    "chain": "Ethereum",
+    "symbol": "CIRBTC",
+    "name": "Circle Wrapped Bitcoin",
+    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+    "price": 49488.1560360461,
+    "liq": 5365575,
+    "vol24h": 3622298,
+    "age_d": 100.1,
+    "chg24h": 5.535,
+    "chg7d": 10.5,
+    "mcap": 213112428.262564,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 49.3,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+    "rsi": 58.1,
+    "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32"
    },
    {
     "chain": "BSC",
-    "symbol": "ZEST",
-    "name": "Zest",
-    "token": "0x5506599c722389a60580b5213ea1da60d64754a1",
-    "price": 0.122102272326426,
-    "liq": 1008127,
-    "vol24h": 1258322,
-    "age_d": 220.7,
-    "chg24h": 8.862,
-    "chg7d": 23.6,
-    "mcap": 17826931.7558,
+    "symbol": "RIVER",
+    "name": "River",
+    "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
+    "price": 1.24374883122848,
+    "liq": 649753,
+    "vol24h": 1227768,
+    "age_d": 458.9,
+    "chg24h": 3.312,
+    "chg7d": 22.4,
+    "mcap": 51367024.2537889,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 54.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "ARK",
+    "name": "ARK",
+    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+    "price": 6.34066023908398,
+    "liq": 58666482,
+    "vol24h": 7191924,
+    "age_d": 485.7,
+    "chg24h": 0.839,
+    "chg7d": -0.6,
+    "mcap": 0.0,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 65.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xce7217a1091a273e0253557f03bde40386935bda4602ab8ab5c966ee664a3295"
+    "trend_up": false,
+    "rsi": 49.7,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
    }
   ],
   "onchain_checked": 87,
@@ -8436,6 +8457,28 @@
      "MMT",
      "ASTER",
      "CRV"
+    ]
+   },
+   {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": 2.4,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
+     "ZEC"
     ]
    },
    {
@@ -8663,28 +8706,6 @@
      "ZANO"
     ],
     "tracked": [
-     "ZEC"
-    ]
-   },
-   {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": 0.11,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "BTC",
-     "ETH",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
      "ZEC"
     ]
    },
@@ -8930,8 +8951,8 @@
   ],
   "updated": {
    "unlocks": 1798167939,
-   "onchain": 1798165226,
-   "sectors": 1798167957,
+   "onchain": 1798168833,
+   "sectors": 1798168833,
    "listings": 1798167957,
    "fundamentals": 1798167939
   }
@@ -8970,6 +8991,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "0b99ad05415a9f4d1a31a48f140cad59547692137caeb4bde62cb20bfe4be36c",
- "generated": "2026-12-25T03:15:33+00:00"
+ "digest": "3048b7735a99ef078e621f6c66ef20bd61d3b08f8f1bed9cd6f213838deb5f79",
+ "generated": "2026-12-25T03:21:33+00:00"
 }
