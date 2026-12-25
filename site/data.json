@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002722,
-   "last_ts": "2026-12-25T17:15:30+00:00",
-   "move_pct": 0.81,
+   "last": 0.00272,
+   "last_ts": "2026-12-25T17:21:38+00:00",
+   "move_pct": 0.74,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.451,
-   "last_ts": "2026-12-25T17:15:30+00:00",
-   "move_pct": -0.34,
+   "last": 1.449,
+   "last_ts": "2026-12-25T17:21:38+00:00",
+   "move_pct": -0.48,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 12.23,
-   "last_ts": "2026-12-25T17:15:30+00:00",
-   "move_pct": -1.13,
+   "last": 12.19,
+   "last_ts": "2026-12-25T17:21:38+00:00",
+   "move_pct": -1.46,
    "closed": false,
    "rsi": 63.9,
    "trade_on": "Spot",
@@ -170,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06279,
-   "last_ts": "2026-12-25T17:15:30+00:00",
-   "move_pct": -0.73,
+   "last": 0.06269,
+   "last_ts": "2026-12-25T17:21:38+00:00",
+   "move_pct": -0.89,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -215,9 +215,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07879,
-   "last_ts": "2026-12-25T17:15:30+00:00",
-   "move_pct": 2.99,
+   "last": 0.07883,
+   "last_ts": "2026-12-25T17:21:38+00:00",
+   "move_pct": 3.05,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -8400,44 +8400,63 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "ANTS",
-    "name": "AntSeed",
-    "token": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
-    "price": 0.519071738001855,
-    "liq": 3541917,
-    "vol24h": 1687247,
-    "age_d": 22.2,
-    "chg24h": 14.572,
-    "chg7d": 105.2,
-    "mcap": 22200929.4565262,
+    "chain": "Ethereum",
+    "symbol": "CRVUSD",
+    "name": "Curve.Fi USD Stablecoin",
+    "token": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+    "price": 0.993459846709783,
+    "liq": 7018315,
+    "vol24h": 3311423,
+    "age_d": 1317.0,
+    "chg24h": -0.071,
+    "chg7d": 0.0,
+    "mcap": 126574253.075841,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 46.8,
-    "url": "https://www.geckoterminal.com/base/pools/0xa9b0343031208a5f32cabe1353b9e42bc2a7532e"
+    "rsi": 51.1,
+    "url": "https://www.geckoterminal.com/eth/pools/0x4dece678ceceb27446b35c672dc7d61f30bad69e"
    },
    {
     "chain": "Base",
-    "symbol": "VVV",
-    "name": "Venice Token",
-    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-    "price": 32.3670463890652,
-    "liq": 930280,
-    "vol24h": 3263682,
-    "age_d": 64.6,
-    "chg24h": -5.201,
-    "chg7d": 17.3,
-    "mcap": 1609454018.5099,
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.406584342483997,
+    "liq": 17783815,
+    "vol24h": 1954736,
+    "age_d": 57.3,
+    "chg24h": 1.876,
+    "chg7d": 12.8,
+    "mcap": 323195674.353632,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
+    "trend_up": true,
+    "rsi": 51.6,
+    "url": "https://www.geckoterminal.com/base/pools/0xf634058dc94e6bf8e828e27621320c423bc8b18e"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "FIGHT",
+    "name": "FIGHT",
+    "token": "0xb2d97c4ed2d0ef452654f5cab3da3735b5e6f3ab",
+    "price": 0.0218966395324331,
+    "liq": 1488154,
+    "vol24h": 10992836,
+    "age_d": 337.5,
+    "chg24h": -9.397,
+    "chg7d": -41.6,
+    "mcap": 44890404.802,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
     "trend_up": false,
-    "rsi": 40.6,
-    "url": "https://www.geckoterminal.com/base/pools/0xc5de7f0514e7531dea5d71a30597c4cf131f533a"
+    "rsi": 39.6,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x4b9e1b813f7c31024df709f4f7a9c0903618be85f438be0726911669b60b429c"
    }
   ],
   "onchain_checked": 85,
@@ -8662,27 +8681,6 @@
     ]
    },
    {
-    "id": "lending-borrowing",
-    "name": "Lending Borrowing",
-    "chg7d": 2.62,
-    "top": [
-     "AAVE",
-     "MORPHO",
-     "OHM",
-     "CAP",
-     "KMNO"
-    ],
-    "tracked": [
-     "AAVE",
-     "CAP",
-     "MORPHO",
-     "CT",
-     "SPK",
-     "KMNO",
-     "COMP"
-    ]
-   },
-   {
     "id": "decentralized-perpetuals",
     "name": "Decentralized Perpetuals",
     "chg7d": 2.2,
@@ -8799,6 +8797,27 @@
      "APE",
      "BEAT",
      "ONE"
+    ]
+   },
+   {
+    "id": "lending-borrowing",
+    "name": "Lending Borrowing",
+    "chg7d": 0.53,
+    "top": [
+     "AAVE",
+     "MORPHO",
+     "OHM",
+     "CAP",
+     "KMNO"
+    ],
+    "tracked": [
+     "AAVE",
+     "CAP",
+     "MORPHO",
+     "CT",
+     "SPK",
+     "KMNO",
+     "COMP"
     ]
    },
    {
@@ -9022,8 +9041,8 @@
   ],
   "updated": {
    "unlocks": 1798211727,
-   "onchain": 1798215624,
-   "sectors": 1798218332,
+   "onchain": 1798219240,
+   "sectors": 1798219240,
    "listings": 1798217135,
    "fundamentals": 1798211727
   }
@@ -9062,6 +9081,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "a57969a1da01573153ff4a56f349e4cded7844b69bf3e4440b0ff81f8a85a7d6",
- "generated": "2026-12-25T17:15:34+00:00"
+ "digest": "78f93ecdf88eba953e9e69689af479a5d9d506336fe0ea4cedf0cafc30043f3e",
+ "generated": "2026-12-25T17:21:40+00:00"
 }
