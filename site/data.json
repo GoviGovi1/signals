@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.171,
-   "last_ts": "2026-12-25T03:55:25+00:00",
-   "move_pct": 12.65,
+   "last": 0.1713,
+   "last_ts": "2026-12-25T04:00:48+00:00",
+   "move_pct": 12.85,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0262,
+   "funding_pct": 0.0274,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002386,
-   "last_ts": "2026-12-25T03:55:25+00:00",
-   "move_pct": 4.83,
+   "last": 0.002388,
+   "last_ts": "2026-12-25T04:00:48+00:00",
+   "move_pct": 4.92,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -125,7 +125,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.002798,
-   "last_ts": "2026-12-25T03:55:25+00:00",
+   "last_ts": "2026-12-25T04:00:48+00:00",
    "move_pct": 3.63,
    "closed": false,
    "rsi": 62.9,
@@ -170,7 +170,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 1.454,
-   "last_ts": "2026-12-25T03:55:25+00:00",
+   "last_ts": "2026-12-25T04:00:48+00:00",
    "move_pct": -0.14,
    "closed": false,
    "rsi": 60.6,
@@ -206,7 +206,7 @@
     0.03465354088191191
    ],
    "lev": 1,
-   "funding_pct": -0.006,
+   "funding_pct": -0.0047,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-24T19:00:00+00:00",
@@ -215,7 +215,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0412,
-   "last_ts": "2026-12-25T03:55:25+00:00",
+   "last_ts": "2026-12-25T04:00:48+00:00",
    "move_pct": -0.78,
    "closed": false,
    "rsi": 40.2,
@@ -223,6 +223,51 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/PYTH-PERP-1798135200.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "TRB-SPOT-1798167600",
+   "kind": "TA",
+   "score": 2,
+   "reasons": [
+    "Chart: Break of structure: closed above the last swing high 12.270, after a higher low",
+    "Timeframes: 1d flat, 4h down, 4h structure higher highs/lows",
+    "Next resistance 13.065 (2.3R away, 4h swing)",
+    "Stop 12.028 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.7% over 7d",
+    "OI +17% 24h with breakout",
+    "Sector: Oracle +5.0% 7d (leading, #2 of 20)",
+    "Track record: +4.3R on TRB in the last 45 days (backtest)"
+   ],
+   "coin": "TRB",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 12.37,
+   "sl0": 12.057597742889865,
+   "sl": 12.057597742889865,
+   "tps": [
+    13.076559019764474,
+    13.315775536634963,
+    13.622883979245834
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-25T04:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 12.41,
+   "last_ts": "2026-12-25T04:00:48+00:00",
+   "move_pct": 0.32,
+   "closed": false,
+   "rsi": 63.9,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/TRB-SPOT-1798167600.png",
+   "setup": "BOS"
   }
  ],
  "closed": [
@@ -5095,7 +5140,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8991,6 +9036,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "ba53b356c11cd05f3948c9fc9b0b984389fcc391c203416db60dd2c9a569d85b",
- "generated": "2026-12-25T03:55:27+00:00"
+ "digest": "5a11db1ff41abcd9f9b8f1bb798938dc8eeab0816f0e4a097f17e68808584236",
+ "generated": "2026-12-25T04:01:22+00:00"
 }
