@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1664,
-   "last_ts": "2026-12-25T00:15:32+00:00",
-   "move_pct": 9.62,
+   "last": 0.1675,
+   "last_ts": "2026-12-25T00:21:32+00:00",
+   "move_pct": 10.34,
    "closed": false,
    "rsi": 71.0,
    "trade_on": "Spot",
@@ -71,7 +71,7 @@
     0.0026469625706327746
    ],
    "lev": 1,
-   "funding_pct": 0.0827,
+   "funding_pct": 0.0818,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-23T13:00:00+00:00",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002409,
-   "last_ts": "2026-12-25T00:15:32+00:00",
-   "move_pct": 5.84,
+   "last": 0.002411,
+   "last_ts": "2026-12-25T00:21:32+00:00",
+   "move_pct": 5.93,
    "closed": false,
    "rsi": 65.4,
    "trade_on": "Perps 1x",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002783,
-   "last_ts": "2026-12-25T00:15:32+00:00",
-   "move_pct": 3.07,
+   "last": 0.002789,
+   "last_ts": "2026-12-25T00:21:32+00:00",
+   "move_pct": 3.3,
    "closed": false,
    "rsi": 62.9,
    "trade_on": "Spot",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.454,
-   "last_ts": "2026-12-25T00:15:32+00:00",
-   "move_pct": -0.14,
+   "last": 1.456,
+   "last_ts": "2026-12-25T00:21:32+00:00",
+   "move_pct": 0.0,
    "closed": false,
    "rsi": 60.6,
    "trade_on": "Spot",
@@ -206,7 +206,7 @@
     0.03465354088191191
    ],
    "lev": 1,
-   "funding_pct": -0.0067,
+   "funding_pct": -0.0044,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-24T19:00:00+00:00",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04107,
-   "last_ts": "2026-12-25T00:15:32+00:00",
-   "move_pct": -0.46,
+   "last": 0.04123,
+   "last_ts": "2026-12-25T00:21:32+00:00",
+   "move_pct": -0.86,
    "closed": false,
    "rsi": 40.2,
    "trade_on": "Perps 1x",
@@ -8295,45 +8295,66 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Arbitrum",
-    "symbol": "ARB",
-    "name": "Arbitrum",
-    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "price": 0.108313888088227,
-    "liq": 1268368,
-    "vol24h": 5722090,
-    "age_d": 1378.9,
-    "chg24h": 1.191,
-    "chg7d": 1.4,
-    "mcap": 780419875.52305,
+    "chain": "BSC",
+    "symbol": "AGT",
+    "name": "Alaya Governance Token",
+    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
+    "price": 0.0387971746159849,
+    "liq": 1674616,
+    "vol24h": 6929701,
+    "age_d": 588.5,
+    "chg24h": 4.881,
+    "chg7d": 17.0,
+    "mcap": 0.0,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 50.1,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+    "rsi": 52.6,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
    },
    {
     "chain": "Ethereum",
     "symbol": "CIRBTC",
     "name": "Circle Wrapped Bitcoin",
     "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-    "price": 49124.3159187805,
-    "liq": 18513951,
-    "vol24h": 2198739,
-    "age_d": 99.9,
-    "chg24h": 4.503,
-    "chg7d": 7.3,
-    "mcap": 211545611.935172,
+    "price": 49172.6608302116,
+    "liq": 18525562,
+    "vol24h": 2207205,
+    "age_d": 100.0,
+    "chg24h": 4.679,
+    "chg7d": 10.3,
+    "mcap": 211753801.172648,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 62.1,
+    "rsi": 64.3,
     "url": "https://www.geckoterminal.com/eth/pools/0xcceef8a17d01e0097bd1ab51687754c86456363b"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "TRADOOR",
+    "name": "TRADOOR",
+    "token": "0x9123400446a56176eb1b6be9ee5cf703e409f492",
+    "price": 0.635421790568096,
+    "liq": 829218,
+    "vol24h": 1178212,
+    "age_d": 477.6,
+    "chg24h": -4.107,
+    "chg7d": 8.4,
+    "mcap": 9165328.2674493,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 56.4,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x924e62a3689e7b94f397e61ac796dabfea32e93b"
    }
   ],
-  "onchain_checked": 87,
+  "onchain_checked": 86,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8569,6 +8590,25 @@
     ]
    },
    {
+    "id": "real-world-assets-rwa",
+    "name": "Real World Assets RWA",
+    "chg7d": 0.09,
+    "top": [
+     "FIGR_HELOC",
+     "LINK",
+     "XLM",
+     "XAUT",
+     "USYC"
+    ],
+    "tracked": [
+     "LINK",
+     "ONDO",
+     "ALGO",
+     "INJ",
+     "XLM"
+    ]
+   },
+   {
     "id": "solana-meme-coins",
     "name": "Solana Meme Coins",
     "chg7d": 0.07,
@@ -8588,25 +8628,6 @@
      "MEW",
      "BOME",
      "MOODENG"
-    ]
-   },
-   {
-    "id": "real-world-assets-rwa",
-    "name": "Real World Assets RWA",
-    "chg7d": 0.05,
-    "top": [
-     "FIGR_HELOC",
-     "LINK",
-     "XLM",
-     "XAUT",
-     "USYC"
-    ],
-    "tracked": [
-     "LINK",
-     "ONDO",
-     "ALGO",
-     "INJ",
-     "XLM"
     ]
    },
    {
@@ -8914,8 +8935,8 @@
   ],
   "updated": {
    "unlocks": 1798146036,
-   "onchain": 1798154426,
-   "sectors": 1798157128,
+   "onchain": 1798158032,
+   "sectors": 1798158032,
    "listings": 1798156539,
    "fundamentals": 1798146037
   }
@@ -8954,6 +8975,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "d72869500791f571c0a41aef9ce6b367de3f127e11d8519c21b31b40ceecf162",
- "generated": "2026-12-25T00:15:36+00:00"
+ "digest": "33ef6fe38885529f2afa8e14128912724770503abc3d4a70e48e5b00e60a40d7",
+ "generated": "2026-12-25T00:21:34+00:00"
 }
