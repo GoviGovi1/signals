@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06316,
-   "last_ts": "2026-12-26T17:15:30+00:00",
+   "last_ts": "2026-12-26T17:21:30+00:00",
    "move_pct": -0.14,
    "closed": false,
    "rsi": 62.8,
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07897,
-   "last_ts": "2026-12-26T17:15:30+00:00",
-   "move_pct": 3.23,
+   "last": 0.0787,
+   "last_ts": "2026-12-26T17:21:30+00:00",
+   "move_pct": 2.88,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -170,9 +170,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1407,
-   "last_ts": "2026-12-26T17:15:30+00:00",
-   "move_pct": -0.85,
+   "last": 0.1408,
+   "last_ts": "2026-12-26T17:21:30+00:00",
+   "move_pct": -0.78,
    "closed": false,
    "rsi": 64.9,
    "trade_on": "Spot",
@@ -214,9 +214,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.057,
-   "last_ts": "2026-12-26T17:15:30+00:00",
-   "move_pct": 0.05,
+   "last": 2.054,
+   "last_ts": "2026-12-26T17:21:30+00:00",
+   "move_pct": 0.19,
    "closed": false,
    "rsi": 37.4,
    "trade_on": "Perps 1x",
@@ -8495,18 +8495,18 @@
     "symbol": "ARK",
     "name": "ARK",
     "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.35642110501565,
-    "liq": 58479899,
-    "vol24h": 6975499,
-    "age_d": 487.2,
-    "chg24h": -0.228,
-    "chg7d": 0.2,
+    "price": 6.37860576746903,
+    "liq": 58643109,
+    "vol24h": 7040390,
+    "age_d": 487.3,
+    "chg24h": 1.042,
+    "chg7d": -0.4,
     "mcap": 0.0,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 49.6,
+    "trend_up": false,
+    "rsi": 47.7,
     "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
    },
    {
@@ -8514,22 +8514,43 @@
     "symbol": "BIRB",
     "name": "Moonbirds",
     "token": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-    "price": 0.09660260522471413,
-    "liq": 1712712,
-    "vol24h": 2881364,
+    "price": 0.09754195348072243,
+    "liq": 1715408,
+    "vol24h": 2600222,
     "age_d": 239.7,
-    "chg24h": -11.06,
-    "chg7d": 15.6,
-    "mcap": 27561227.33655,
+    "chg24h": -6.689,
+    "chg7d": 8.2,
+    "mcap": 27802963.4559,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 40.0,
+    "rsi": 35.8,
     "url": "https://www.geckoterminal.com/solana/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1"
+   },
+   {
+    "chain": "Ethereum",
+    "symbol": "WFRAX",
+    "name": "Wrapped Frax",
+    "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
+    "price": 0.366565794232856,
+    "liq": 2222584,
+    "vol24h": 1641062,
+    "age_d": 429.9,
+    "chg24h": 2.755,
+    "chg7d": 7.0,
+    "mcap": 19518529.9791727,
+    "safety": "unknown",
+    "safety_notes": [
+     "safety not checked"
+    ],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 44.3,
+    "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87"
    }
   ],
-  "onchain_checked": 89,
+  "onchain_checked": 88,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8574,28 +8595,6 @@
      "MMT",
      "O",
      "RAY"
-    ]
-   },
-   {
-    "id": "zero-knowledge-zk",
-    "name": "Zero Knowledge ZK",
-    "chg7d": 0.3,
-    "top": [
-     "ZEC",
-     "NIGHT",
-     "POL",
-     "STRK",
-     "OZO"
-    ],
-    "tracked": [
-     "ZEC",
-     "STRK",
-     "MOVE",
-     "MAGIC",
-     "H",
-     "NIGHT",
-     "BREV",
-     "POL"
     ]
    },
    {
@@ -8720,6 +8719,28 @@
      "ONE",
      "APE",
      "AXS"
+    ]
+   },
+   {
+    "id": "zero-knowledge-zk",
+    "name": "Zero Knowledge ZK",
+    "chg7d": -1.08,
+    "top": [
+     "ZEC",
+     "NIGHT",
+     "POL",
+     "STRK",
+     "OZO"
+    ],
+    "tracked": [
+     "ZEC",
+     "STRK",
+     "MOVE",
+     "MAGIC",
+     "H",
+     "NIGHT",
+     "BREV",
+     "POL"
     ]
    },
    {
@@ -9113,8 +9134,8 @@
   ],
   "updated": {
    "unlocks": 1798298727,
-   "onchain": 1798302027,
-   "sectors": 1798304724,
+   "onchain": 1798305630,
+   "sectors": 1798305630,
    "listings": 1798303830,
    "fundamentals": 1798298727
   }
@@ -9153,6 +9174,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e60bdedda9ccaa6d9f64f92bcdbc59fa1170583ed079e5e54944f70395c0c56c",
- "generated": "2026-12-26T17:15:35+00:00"
+ "digest": "c90ed541031cc7b54238691b844d72d1ea0238c287667d2f006bec3bdc7d59d1",
+ "generated": "2026-12-26T17:21:35+00:00"
 }
