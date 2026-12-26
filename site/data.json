@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06346,
-   "last_ts": "2026-12-26T07:15:28+00:00",
-   "move_pct": 0.33,
+   "last": 0.06314,
+   "last_ts": "2026-12-26T07:21:27+00:00",
+   "move_pct": -0.17,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07945,
-   "last_ts": "2026-12-26T07:15:28+00:00",
-   "move_pct": 3.86,
+   "last": 0.07955,
+   "last_ts": "2026-12-26T07:21:27+00:00",
+   "move_pct": 3.99,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0502,
-   "last_ts": "2026-12-26T07:15:28+00:00",
-   "move_pct": -4.18,
+   "last": 0.05071,
+   "last_ts": "2026-12-26T07:21:27+00:00",
+   "move_pct": -3.21,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -8332,85 +8332,45 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "NVDAC",
-    "name": "NVIDIA Corporation",
-    "token": "0xb20000000000000000000078ee7ce2fe4908108c",
-    "price": 140.671503590607,
-    "liq": 4623597,
-    "vol24h": 14688015,
-    "age_d": 65.1,
-    "chg24h": 0.032,
-    "chg7d": 0.2,
-    "mcap": 16174517.8321893,
+    "chain": "Solana",
+    "symbol": "BIRB",
+    "name": "Moonbirds",
+    "token": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+    "price": 0.10071156301909719,
+    "liq": 1731947,
+    "vol24h": 5150647,
+    "age_d": 239.3,
+    "chg24h": 0.512,
+    "chg7d": 29.9,
+    "mcap": 28702795.455,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 52.7,
-    "url": "https://www.geckoterminal.com/base/pools/0xf668e21993f0acd7ab00bb1cfbaed0df28a3c8ec"
+    "rsi": 44.5,
+    "url": "https://www.geckoterminal.com/solana/pools/GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1"
    },
    {
-    "chain": "Base",
-    "symbol": "POD",
-    "name": "Dolphin",
-    "token": "0xed664536023d8e4b1640c394777d34abaff1df8f",
-    "price": 0.352210319994736,
-    "liq": 2903669,
-    "vol24h": 1805385,
-    "age_d": 298.5,
-    "chg24h": 5.656,
-    "chg7d": 24.2,
-    "mcap": 16499428.0381828,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 59.4,
-    "url": "https://www.geckoterminal.com/base/pools/0x7c84276e317f128b55bd270dbfba3ef94c84b984c124a1de7c4f72da90bfba45"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "ARK",
-    "name": "ARK",
-    "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
-    "price": 6.38130461594243,
-    "liq": 58586137,
-    "vol24h": 6740427,
-    "age_d": 486.8,
-    "chg24h": -0.223,
-    "chg7d": 0.0,
-    "mcap": 0.0,
+    "chain": "Arbitrum",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
+    "price": 0.106057292224143,
+    "liq": 1274238,
+    "vol24h": 2615126,
+    "age_d": 1380.2,
+    "chg24h": -1.852,
+    "chg7d": -5.1,
+    "mcap": 764160720.558934,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 53.5,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "AGT",
-    "name": "Alaya Governance Token",
-    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0384864429299761,
-    "liq": 1665901,
-    "vol24h": 2717766,
-    "age_d": 589.7,
-    "chg24h": -2.475,
-    "chg7d": 20.5,
-    "mcap": 0.0,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 37.9,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
+    "rsi": 43.3,
+    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
    }
   ],
-  "onchain_checked": 86,
+  "onchain_checked": 87,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8475,28 +8435,6 @@
      "MMT",
      "CRV",
      "RAY"
-    ]
-   },
-   {
-    "id": "zero-knowledge-zk",
-    "name": "Zero Knowledge ZK",
-    "chg7d": 0.38,
-    "top": [
-     "ZEC",
-     "NIGHT",
-     "POL",
-     "STRK",
-     "OZO"
-    ],
-    "tracked": [
-     "ZEC",
-     "STRK",
-     "NIGHT",
-     "MAGIC",
-     "POL",
-     "IMX",
-     "H",
-     "LA"
     ]
    },
    {
@@ -8620,6 +8558,28 @@
      "IOTA",
      "LPT",
      "GLM"
+    ]
+   },
+   {
+    "id": "zero-knowledge-zk",
+    "name": "Zero Knowledge ZK",
+    "chg7d": -0.57,
+    "top": [
+     "ZEC",
+     "NIGHT",
+     "POL",
+     "STRK",
+     "OZO"
+    ],
+    "tracked": [
+     "ZEC",
+     "STRK",
+     "NIGHT",
+     "MAGIC",
+     "POL",
+     "IMX",
+     "H",
+     "LA"
     ]
    },
    {
@@ -8992,8 +8952,8 @@
   ],
   "updated": {
    "unlocks": 1798255226,
-   "onchain": 1798266045,
-   "sectors": 1798268721,
+   "onchain": 1798269627,
+   "sectors": 1798269627,
    "listings": 1798266044,
    "fundamentals": 1798255226
   }
@@ -9032,6 +8992,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f793feac444bfe7d9d53c1be0b2f5de2fe5b29fb1c0486c530c95f5dabd40ec2",
- "generated": "2026-12-26T07:15:30+00:00"
+ "digest": "45cdf6c16f57b0349472c0ae1407ed7f6ef61e9671fd4a2d3ec654e044e308f1",
+ "generated": "2026-12-26T07:21:29+00:00"
 }
