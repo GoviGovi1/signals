@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06361,
-   "last_ts": "2026-12-26T21:15:31+00:00",
-   "move_pct": 0.57,
+   "last": 0.0636,
+   "last_ts": "2026-12-26T21:21:32+00:00",
+   "move_pct": 0.55,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07935,
-   "last_ts": "2026-12-26T21:15:31+00:00",
-   "move_pct": 3.73,
+   "last": 0.07917,
+   "last_ts": "2026-12-26T21:21:32+00:00",
+   "move_pct": 3.49,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -135,52 +135,6 @@
    "setup": null
   },
   {
-   "id": "CRV-SPOT-1798290000",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke out of a 10-day range at 0.1413 (range 0.1187\u20130.1413) on 1.4x volume",
-    "Timeframes: 1d flat, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.1503 (2.3R away, 4h swing)",
-    "Stop 0.13778 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 0.2% over 7d",
-    "OI +1% 24h",
-    "DEX volume -20% 7d",
-    "Sector: Decentralized Exchange -0.0% 7d (leading, #4 of 20)",
-    "Track record: +0.9R on CRV in the last 45 days (backtest)"
-   ],
-   "coin": "CRV",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.1419,
-   "sl0": 0.13806694994013796,
-   "sl": 0.13806694994013796,
-   "tps": [
-    0.15033095344890016,
-    0.16470133480483234,
-    0.16853438486469438
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-26T14:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.1385,
-   "last_ts": "2026-12-26T21:15:31+00:00",
-   "move_pct": -2.4,
-   "closed": false,
-   "rsi": 64.9,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/CRV-SPOT-1798290000.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "KSM-PERP-1798300800",
    "kind": "TA",
    "score": 1,
@@ -214,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.05,
-   "last_ts": "2026-12-26T21:15:31+00:00",
-   "move_pct": 0.39,
+   "last": 2.046,
+   "last_ts": "2026-12-26T21:21:32+00:00",
+   "move_pct": 0.58,
    "closed": false,
    "rsi": 37.4,
    "trade_on": "Perps 1x",
@@ -226,6 +180,52 @@
   }
  ],
  "closed": [
+  {
+   "id": "CRV-SPOT-1798290000",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 10-day range at 0.1413 (range 0.1187\u20130.1413) on 1.4x volume",
+    "Timeframes: 1d flat, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.1503 (2.3R away, 4h swing)",
+    "Stop 0.13778 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 0.2% over 7d",
+    "OI +1% 24h",
+    "DEX volume -20% 7d",
+    "Sector: Decentralized Exchange -0.0% 7d (leading, #4 of 20)",
+    "Track record: +0.9R on CRV in the last 45 days (backtest)"
+   ],
+   "coin": "CRV",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.1419,
+   "sl0": 0.13806694994013796,
+   "sl": 0.13806694994013796,
+   "tps": [
+    0.15033095344890016,
+    0.16470133480483234,
+    0.16853438486469438
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-26T14:00:00+00:00",
+   "closed_at": "2026-12-26T21:21:32+00:00",
+   "exit_price": 0.13806694994013796,
+   "result_r": -1.0,
+   "result_pct": -2.7,
+   "last": 0.1379,
+   "last_ts": "2026-12-26T21:21:32+00:00",
+   "move_pct": -2.4,
+   "closed": true,
+   "rsi": 64.9,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/CRV-SPOT-1798290000.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "CATI-SPOT-HOT-20813",
    "kind": "HOT",
@@ -1956,7 +1956,7 @@
    "rsi": 29.6,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/AEVO-PERP-1797840000.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2783,70 +2783,26 @@
    "market_reason": "trend not strong enough for leverage: spot has no liquidation or funding",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "HYPE-DEX-base-0x15d0e0c5-1797627600",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Base (GeckoTerminal), $3.8M volume 24h",
-    "Liquidity $303k, pool 58 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 64",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Base",
-   "token": "0x15d0e0c55a3e7ee67152ad7e89acf164253ff68d",
-   "url": "https://www.geckoterminal.com/base/pools/0x042adaf267e0ddb89cd1b264a16ada127e0285ce",
-   "coin": "HYPE",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 66.1440113502048,
-   "sl0": 64.18041735842898,
-   "sl": 64.18041735842898,
-   "tps": [
-    68.10760534198063,
-    70.07119933375645,
-    72.03479332553229
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "expired",
-   "hits": 0,
-   "opened": "2026-12-18T22:00:00+00:00",
-   "closed_at": "2026-12-20T22:00:34+00:00",
-   "exit_price": 66.8896512886189,
-   "result_r": 0.38,
-   "result_pct": 1.13,
-   "last": 66.8896512886189,
-   "last_ts": "2026-12-20T22:00:34+00:00",
-   "move_pct": 1.19,
-   "closed": true,
-   "rsi": 64.4,
-   "trade_on": "On-chain spot (Base DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 635,
+   "trades": 636,
    "wins": 272,
-   "losses": 363,
+   "losses": 364,
    "win_rate": 42.8,
-   "total_r": 24.22,
-   "avg_r": 0.038,
-   "total_pct": 65.82
+   "total_r": 23.22,
+   "avg_r": 0.037,
+   "total_pct": 63.12
   },
   "SPOT": {
-   "trades": 208,
+   "trades": 209,
    "wins": 66,
-   "losses": 142,
-   "win_rate": 31.7,
-   "total_r": -53.57,
-   "avg_r": -0.258,
-   "total_pct": -150.4
+   "losses": 143,
+   "win_rate": 31.6,
+   "total_r": -54.57,
+   "avg_r": -0.261,
+   "total_pct": -153.1
   },
   "PERP": {
    "trades": 391,
@@ -2886,13 +2842,13 @@
     "total_pct": 11.54
    },
    "TA": {
-    "trades": 419,
+    "trades": 420,
     "wins": 169,
-    "losses": 250,
-    "win_rate": 40.3,
-    "total_r": 27.51,
-    "avg_r": 0.066,
-    "total_pct": 115.68
+    "losses": 251,
+    "win_rate": 40.2,
+    "total_r": 26.51,
+    "avg_r": 0.063,
+    "total_pct": 112.98
    }
   },
   "coins": {
@@ -3536,13 +3492,13 @@
     "total_pct": -5.85
    },
    "CRV": {
-    "trades": 6,
+    "trades": 7,
     "wins": 3,
-    "losses": 3,
-    "win_rate": 50.0,
-    "total_r": 0.75,
-    "avg_r": 0.125,
-    "total_pct": 4.15
+    "losses": 4,
+    "win_rate": 42.9,
+    "total_r": -0.25,
+    "avg_r": -0.036,
+    "total_pct": 1.45
    },
    "CSPR": {
     "trades": 1,
@@ -5156,7 +5112,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8491,45 +8447,64 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Ethereum",
-    "symbol": "CIRBTC",
-    "name": "Circle Wrapped Bitcoin",
-    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-    "price": 49122.1578589757,
-    "liq": 5354155,
-    "vol24h": 1929819,
-    "age_d": 101.8,
-    "chg24h": -0.033,
-    "chg7d": 5.6,
-    "mcap": 212435254.10207,
+    "chain": "Base",
+    "symbol": "AERO",
+    "name": "Aero",
+    "token": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+    "price": 0.409413976274775,
+    "liq": 1130303,
+    "vol24h": 6660821,
+    "age_d": 65.8,
+    "chg24h": -1.031,
+    "chg7d": 1.4,
+    "mcap": 325444625.908046,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 50.6,
-    "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32"
+    "rsi": 49.6,
+    "url": "https://www.geckoterminal.com/base/pools/0x422df9aa896e883c9cdcbad309c0785b7364a1cf"
    },
    {
-    "chain": "BSC",
-    "symbol": "COLLECT",
-    "name": "Collect on Fanable",
-    "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
-    "price": 0.0327931753149908,
-    "liq": 2254203,
-    "vol24h": 6049939,
-    "age_d": 365.4,
-    "chg24h": 1.548,
-    "chg7d": 7.9,
-    "mcap": 17605801.70211,
+    "chain": "Base",
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "price": 33.0667410261215,
+    "liq": 963057,
+    "vol24h": 3391364,
+    "age_d": 65.8,
+    "chg24h": 1.408,
+    "chg7d": 17.6,
+    "mcap": 1647889099.52131,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 59.6,
+    "url": "https://www.geckoterminal.com/base/pools/0xc5de7f0514e7531dea5d71a30597c4cf131f533a"
+   },
+   {
+    "chain": "Base",
+    "symbol": "XDP",
+    "name": "Doppler Finance",
+    "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+    "price": 0.0100050536579241,
+    "liq": 595991,
+    "vol24h": 1721875,
+    "age_d": 89.4,
+    "chg24h": -20.998,
+    "chg7d": -3.2,
+    "mcap": 10005643.85,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": false,
-    "rsi": 40.0,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4"
+    "rsi": 8.7,
+    "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d"
    }
   ],
-  "onchain_checked": 87,
+  "onchain_checked": 88,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -9113,7 +9088,7 @@
   ],
   "updated": {
    "unlocks": 1798298727,
-   "onchain": 1798316429,
+   "onchain": 1798320030,
    "sectors": 1798319429,
    "listings": 1798319132,
    "fundamentals": 1798298727
@@ -9153,6 +9128,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "42ccfa79a7166b6588afd0ee7f65c2ea53a98345f3029c934efdbc9d2230e15d",
- "generated": "2026-12-26T21:15:35+00:00"
+ "digest": "a3277bd85fdbe874da169438b6b49116e7a1fc850671268207eb620eabb341f4",
+ "generated": "2026-12-26T21:21:39+00:00"
 }
