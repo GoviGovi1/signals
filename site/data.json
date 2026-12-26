@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06318,
-   "last_ts": "2026-12-26T16:55:28+00:00",
-   "move_pct": -0.11,
+   "last": 0.06311,
+   "last_ts": "2026-12-26T17:00:34+00:00",
+   "move_pct": -0.22,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07928,
-   "last_ts": "2026-12-26T16:55:28+00:00",
-   "move_pct": 3.63,
+   "last": 0.07906,
+   "last_ts": "2026-12-26T17:00:34+00:00",
+   "move_pct": 3.35,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11295951375512299,
-   "last_ts": "2026-12-26T16:55:28+00:00",
-   "move_pct": 12.93,
+   "last": 0.11285960698412999,
+   "last_ts": "2026-12-26T17:00:34+00:00",
+   "move_pct": 12.83,
    "closed": false,
    "rsi": 69.4,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -171,13 +171,57 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.1408,
-   "last_ts": "2026-12-26T16:55:28+00:00",
+   "last_ts": "2026-12-26T17:00:34+00:00",
    "move_pct": -0.78,
    "closed": false,
    "rsi": 64.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/CRV-SPOT-1798290000.png",
+   "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "KSM-PERP-1798300800",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke down from a 2-day range at 2.0600 (range 2.0600\u20132.1440) on 0.3x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next support 1.9585 (3.9R away, swing/volume node)",
+    "Stop 2.0832 (structure); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 9.3% over 7d",
+    "OI +6% 24h with breakout",
+    "Track record: +1.3R on KSM in the last 45 days (backtest)"
+   ],
+   "coin": "KSM",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 2.058,
+   "sl0": 2.0832375628576703,
+   "sl": 2.0832375628576703,
+   "tps": [
+    1.960812417792471,
+    1.9404110289035823,
+    1.9151734660459119
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-26T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 2.057,
+   "last_ts": "2026-12-26T17:00:34+00:00",
+   "move_pct": 0.05,
+   "closed": false,
+   "rsi": 37.4,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/KSM-PERP-1798300800.png",
    "setup": "RANGE_BREAK"
   }
  ],
@@ -5112,7 +5156,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9109,6 +9153,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "68fc5b49a5e239670bec0c42bbbb40898e6326028a2021054f9a7ebaee421e2f",
- "generated": "2026-12-26T16:55:33+00:00"
+ "digest": "ce102aa01f55dc3f88c368398ae8afc6c1a5ddd9e9ad767e3862767c2b8d005b",
+ "generated": "2026-12-26T17:01:09+00:00"
 }
