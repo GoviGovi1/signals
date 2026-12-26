@@ -53,13 +53,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "BIRB"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
@@ -68,10 +61,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "SOLC"
+   "symbol": "BIRB"
   },
   {
    "chain": "Solana",
@@ -79,6 +71,14 @@
     "no DEX candles"
    ],
    "symbol": "CLAUDIA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "SOLC"
   },
   {
    "chain": "Solana",
@@ -100,14 +100,6 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "24h volume under $250k"
-   ],
-   "symbol": "AGENC"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "SCANNY"
@@ -115,10 +107,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "JESUS"
+   "symbol": "AGENC"
   },
   {
    "chain": "Solana",
@@ -134,7 +125,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "STAMP"
+   "symbol": "FLYTRADER"
   },
   {
    "chain": "Solana",
@@ -142,7 +133,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "RACCT"
+   "symbol": "JESUS"
   },
   {
    "chain": "Solana",
@@ -157,7 +148,15 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "JELLYJELLY"
+   "symbol": "CATE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "FREENET"
   },
   {
    "chain": "Base",
@@ -165,13 +164,6 @@
     "owner can change balances"
    ],
    "symbol": "GEN"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "NOICE"
   },
   {
    "chain": "Base",
@@ -186,6 +178,20 @@
     "no DEX candles"
    ],
    "symbol": "AERO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "NOICE"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ANTS"
   },
   {
    "chain": "Base",
@@ -218,8 +224,28 @@
   {
    "chain": "Base",
    "fails": [
-    "hidden owner",
-    "owner can change balances"
+    "liquidity under $250k"
+   ],
+   "symbol": "QUADRA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "O"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "ELSA"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
    ],
    "symbol": "POD"
   },
@@ -235,21 +261,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "O"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "QUADRA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ELSA"
+   "symbol": "OVPP"
   },
   {
    "chain": "Base",
@@ -257,13 +269,6 @@
     "24h volume under $250k"
    ],
    "symbol": "AERO"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "OVPP"
   },
   {
    "chain": "Base",
@@ -293,103 +298,66 @@
     "no DEX candles"
    ],
    "symbol": "AT"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "ARK"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798280428,
+ "updated": 1798284029,
  "watchlist": [
   {
-   "age_d": 23.0,
-   "atr": 0.02385364372737685,
-   "bar_ts": 1798275600000,
+   "age_d": 65.4,
+   "atr": 1.1289824373197719,
+   "bar_ts": 1798279200000,
    "chain": "Base",
-   "chg24h": -9.654,
-   "chg7d": 59.5,
-   "close": 0.503602623817934,
-   "ema20": 0.5062320068196244,
-   "ema50": 0.4888933733018459,
-   "fails": [],
-   "gecko_id": "antseed",
-   "liq": 3545125,
-   "mcap": 22116938.5419631,
-   "name": "AntSeed",
-   "net": "base",
-   "pool": "0xa9b0343031208a5f32cabe1353b9e42bc2a7532e",
-   "price": 0.515564202624454,
-   "rsi": 49.3,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "ANTS",
-   "token": "0xa87ee81b2c0bc659307ca2d9ffdc38514dd85263",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0xa9b0343031208a5f32cabe1353b9e42bc2a7532e",
-   "vol24h": 1638034
-  },
-  {
-   "age_d": 65.3,
-   "atr": 1.103215413630908,
-   "bar_ts": 1798275600000,
-   "chain": "Base",
-   "chg24h": -2.901,
-   "chg7d": 3.5,
-   "close": 64.63997328251529,
-   "ema20": 65.63685991694544,
-   "ema50": 65.06796008848758,
+   "chg24h": -2.33,
+   "chg7d": 5.3,
+   "close": 65.4799369527543,
+   "ema20": 65.62191487154534,
+   "ema50": 65.08424516608879,
    "fails": [],
    "gecko_id": "microstrategy-coinbase-tokenized-stock",
-   "liq": 407772,
-   "mcap": 2054489.79510992,
+   "liq": 405282,
+   "mcap": 2072485.42191726,
    "name": "Strategy Inc.",
    "net": "base",
    "pool": "0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
-   "price": 65.140618642337,
-   "rsi": 40.1,
+   "price": 65.2885847083766,
+   "rsi": 48.9,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "MSTRC",
    "token": "0xb2000000000000000000004884b426556b92883d",
-   "trend_up": false,
+   "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/base/pools/0x66dcd42e6314b287110922ae36cb2a8bdeecc153",
-   "vol24h": 4909804
+   "vol24h": 4870434
   },
   {
    "age_d": 101.4,
-   "atr": 644.1862446910391,
-   "bar_ts": 1798275600000,
+   "atr": 652.0443823881096,
+   "bar_ts": 1798279200000,
    "chain": "Ethereum",
-   "chg24h": -2.127,
-   "chg7d": 3.3,
-   "close": 48819.914847350796,
-   "ema20": 49279.898312370955,
-   "ema50": 48983.72499841172,
+   "chg24h": -2.301,
+   "chg7d": 4.8,
+   "close": 49318.7552500946,
+   "ema20": 49283.59897276256,
+   "ema50": 48996.924763594994,
    "fails": [],
    "gecko_id": "circle-wrapped-btc",
-   "liq": 5349376,
-   "mcap": 212651063.822105,
+   "liq": 5358388,
+   "mcap": 212654924.397767,
    "name": "Circle Wrapped Bitcoin",
    "net": "eth",
    "pool": "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "price": 49172.0603065701,
-   "rsi": 42.1,
+   "price": 49172.9530011838,
+   "rsi": 50.7,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "CIRBTC",
    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-   "trend_up": false,
+   "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "vol24h": 2837434
+   "vol24h": 2686808
   }
  ]
 }
