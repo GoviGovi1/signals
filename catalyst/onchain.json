@@ -6,18 +6,18 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "pool younger than 7 days",
-    "24h volume under $250k"
+    "pool younger than 7 days"
    ],
-   "symbol": "JESUS"
+   "symbol": "SANT"
   },
   {
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "pool younger than 7 days"
+    "pool younger than 7 days",
+    "24h volume under $250k"
    ],
-   "symbol": "SANT"
+   "symbol": "JESUS"
   },
   {
    "chain": "Solana",
@@ -107,6 +107,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CLAUDIA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -118,13 +125,6 @@
     "liquidity under $250k"
    ],
    "symbol": "AGENC"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
@@ -144,17 +144,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "mint authority on"
    ],
-   "symbol": "WOBBLES"
+   "symbol": "ZEC"
   },
   {
    "chain": "Solana",
    "fails": [
-    "mint authority on"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "ZEC"
+   "symbol": "GOAT"
   },
   {
    "chain": "Base",
@@ -236,8 +236,7 @@
   {
    "chain": "Base",
    "fails": [
-    "hidden owner",
-    "owner can change balances"
+    "no DEX candles"
    ],
    "symbol": "POD"
   },
@@ -251,13 +250,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "B3"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "O"
@@ -266,6 +258,13 @@
    "chain": "Base",
    "fails": [
     "no DEX candles"
+   ],
+   "symbol": "B3"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k"
    ],
    "symbol": "QUADRA"
   },
@@ -300,63 +299,6 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798251626,
- "watchlist": [
-  {
-   "age_d": 101.0,
-   "atr": 713.3429343644101,
-   "bar_ts": 1798246800000,
-   "chain": "Ethereum",
-   "chg24h": 1.122,
-   "chg7d": 6.6,
-   "close": 49881.275483473495,
-   "ema20": 49600.12430355465,
-   "ema50": 48964.07192285221,
-   "fails": [],
-   "gecko_id": "circle-wrapped-btc",
-   "liq": 5401157,
-   "mcap": 215774872.151181,
-   "name": "Circle Wrapped Bitcoin",
-   "net": "eth",
-   "pool": "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "price": 49894.3895946662,
-   "rsi": 57.3,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "CIRBTC",
-   "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "vol24h": 3107372
-  },
-  {
-   "age_d": 61.0,
-   "atr": 0.004554112426963504,
-   "bar_ts": 1798246800000,
-   "chain": "Arbitrum",
-   "chg24h": 0.171,
-   "chg7d": -0.0,
-   "close": 0.9996428648208149,
-   "ema20": 1.0002972186369394,
-   "ema50": 1.0001950350878326,
-   "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 892972,
-   "mcap": 2557230672.47621,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 1.00089693964266,
-   "rsi": 48.1,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 2324417
-  }
- ]
+ "updated": 1798255259,
+ "watchlist": []
 }
