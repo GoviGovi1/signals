@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06344,
-   "last_ts": "2026-12-26T09:15:37+00:00",
+   "last_ts": "2026-12-26T09:21:54+00:00",
    "move_pct": 0.3,
    "closed": false,
    "rsi": 62.8,
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07996,
-   "last_ts": "2026-12-26T09:15:37+00:00",
-   "move_pct": 4.52,
+   "last": 0.07988,
+   "last_ts": "2026-12-26T09:21:54+00:00",
+   "move_pct": 4.42,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -120,15 +120,59 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.05099,
-   "last_ts": "2026-12-26T09:15:37+00:00",
-   "move_pct": -2.67,
+   "last": 0.04994,
+   "last_ts": "2026-12-26T09:21:54+00:00",
+   "move_pct": -4.68,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
    "chart": "charts/CATI-SPOT-HOT-20813.png",
    "setup": "HOT24"
+  },
+  {
+   "id": "SKYAI-DEX-bsc-0x92aa0313-1798272000",
+   "kind": "ONCHAIN",
+   "score": null,
+   "reasons": [
+    "Trending on BSC (GeckoTerminal), $14.3M volume 24h",
+    "Liquidity $7.9M, pool 615 days old",
+    "Safety: GoPlus OK",
+    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 69",
+    "Untested: no free history to backtest on-chain signals"
+   ],
+   "chain": "BSC",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "coin": "SKYAI",
+   "market": "DEX",
+   "side": "LONG",
+   "entry": 0.10002622227785299,
+   "sl0": 0.08868001793674168,
+   "sl": 0.08868001793674168,
+   "tps": [
+    0.1113724266189643,
+    0.1227186309600756,
+    0.1340648353011869
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-26T09:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.102062138049882,
+   "last_ts": "2026-12-26T09:21:54+00:00",
+   "move_pct": 2.04,
+   "closed": false,
+   "rsi": 69.4,
+   "trade_on": "On-chain spot (BSC DEX)",
+   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
+   "chart": null,
+   "setup": null
   }
  ],
  "closed": [
@@ -5056,7 +5100,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -7694,7 +7738,7 @@
     "tokens": 18241468,
     "tracked": true,
     "ts": 1798334601,
-    "usd": 145465,
+    "usd": 141769,
     "who": [
      "Team",
      "Private Sale",
@@ -7709,7 +7753,7 @@
     "tokens": 166666667,
     "tracked": true,
     "ts": 1798587888,
-    "usd": 625145,
+    "usd": 629748,
     "who": [
      "Investors",
      "Team",
@@ -7724,7 +7768,7 @@
     "tokens": 36820227,
     "tracked": true,
     "ts": 1798712031,
-    "usd": 2641842,
+    "usd": 2590070,
     "who": [
      "Investors",
      "Early Contributors"
@@ -7738,7 +7782,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1798761600,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7752,7 +7796,7 @@
     "tokens": 44260417,
     "tracked": true,
     "ts": 1798786605,
-    "usd": 1012014,
+    "usd": 1006119,
     "who": [
      "Core Contributors",
      "Protocol Treasury",
@@ -7767,7 +7811,7 @@
     "tokens": 10358084,
     "tracked": true,
     "ts": 1798912572,
-    "usd": 242986,
+    "usd": 240115,
     "who": [
      "Foundation",
      "Ecosystem & Incentives"
@@ -7781,7 +7825,7 @@
     "tokens": 93750000,
     "tracked": true,
     "ts": 1799107200,
-    "usd": 12301695,
+    "usd": 12054237,
     "who": [
      "Team"
     ]
@@ -7794,7 +7838,7 @@
     "tokens": 12328169,
     "tracked": true,
     "ts": 1799193600,
-    "usd": 307126,
+    "usd": 304327,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -7809,7 +7853,7 @@
     "tokens": 50661600,
     "tracked": true,
     "ts": 1799309094,
-    "usd": 222249,
+    "usd": 224419,
     "who": [
      "Ecosystem / Treasury",
      "Team",
@@ -7824,7 +7868,7 @@
     "tokens": 2277777778,
     "tracked": true,
     "ts": 1799338659,
-    "usd": 29157908,
+    "usd": 29041193,
     "who": [
      "Ecosystem & Community",
      "Team",
@@ -7839,7 +7883,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1799366400,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7853,7 +7897,7 @@
     "tokens": 50411392,
     "tracked": true,
     "ts": 1799366400,
-    "usd": 324145,
+    "usd": 328419,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -7868,7 +7912,7 @@
     "tokens": 30000000,
     "tracked": false,
     "ts": 1799366400,
-    "usd": 1436243,
+    "usd": 1399407,
     "who": [
      "Reserves",
      "Ecosystem"
@@ -7882,7 +7926,7 @@
     "tokens": 164583333,
     "tracked": true,
     "ts": 1799445975,
-    "usd": 670043,
+    "usd": 822176,
     "who": [
      "Early Backers",
      "Ecosystem & Community",
@@ -7897,7 +7941,7 @@
     "tokens": 10729470,
     "tracked": true,
     "ts": 1799532375,
-    "usd": 326484,
+    "usd": 394906,
     "who": [
      "Community & Ecosystem",
      "Strategic Participants",
@@ -7912,7 +7956,7 @@
     "tokens": 4543478,
     "tracked": true,
     "ts": 1799649693,
-    "usd": 1606357,
+    "usd": 1571694,
     "who": [
      "Community",
      "Foundation"
@@ -7926,7 +7970,7 @@
     "tokens": 6875000000,
     "tracked": true,
     "ts": 1799660584,
-    "usd": 21909028,
+    "usd": 21515274,
     "who": [
      "Team",
      "Existing Investors"
@@ -7940,7 +7984,7 @@
     "tokens": 119861110,
     "tracked": true,
     "ts": 1799790663,
-    "usd": 3711997,
+    "usd": 3676792,
     "who": [
      "Private Sale",
      "Team",
@@ -7955,7 +7999,7 @@
     "tokens": 226356431,
     "tracked": true,
     "ts": 1799872062,
-    "usd": 14211861,
+    "usd": 14160484,
     "who": [
      "Early Contributors",
      "Investors",
@@ -7963,14 +8007,14 @@
     ]
    },
    {
-    "big": true,
+    "big": false,
     "coin": "ARB",
     "insider_pct": 100,
     "pct": 1.24,
     "tokens": 92645833,
     "tracked": true,
     "ts": 1799962062,
-    "usd": 10061338,
+    "usd": 9835977,
     "who": [
      "Team, Contributors & Advisors",
      "Investors"
@@ -7984,7 +8028,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1799971200,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -7998,7 +8042,7 @@
     "tokens": 666666667,
     "tracked": true,
     "ts": 1799971200,
-    "usd": 5562718,
+    "usd": 5489960,
     "who": [
      "Backers",
      "Early Team Members"
@@ -8012,7 +8056,7 @@
     "tokens": 173038250,
     "tracked": true,
     "ts": 1800104443,
-    "usd": 1068887,
+    "usd": 1059876,
     "who": [
      "Investors",
      "Team"
@@ -8026,7 +8070,7 @@
     "tokens": 7091667,
     "tracked": true,
     "ts": 1800149001,
-    "usd": 1038344,
+    "usd": 1028648,
     "who": [
      "Ecosystem"
     ]
@@ -8039,7 +8083,7 @@
     "tokens": 2500000,
     "tracked": true,
     "ts": 1800172800,
-    "usd": 479550,
+    "usd": 471135,
     "who": [
      "Treasury"
     ]
@@ -8052,7 +8096,7 @@
     "tokens": 1710101380,
     "tracked": true,
     "ts": 1800206748,
-    "usd": 272426349,
+    "usd": 265561643,
     "who": [
      "Ecosystem Growth",
      "Protocol Development",
@@ -8067,7 +8111,7 @@
     "tokens": 17597619,
     "tracked": true,
     "ts": 1800320889,
-    "usd": 1981863,
+    "usd": 1956609,
     "who": [
      "Ecosystem & Network Growth",
      "Core Contributors",
@@ -8082,7 +8126,7 @@
     "tokens": 12328169,
     "tracked": true,
     "ts": 1800403200,
-    "usd": 307126,
+    "usd": 304327,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -8097,7 +8141,7 @@
     "tokens": 1941766,
     "tracked": true,
     "ts": 1800576000,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -8111,7 +8155,7 @@
     "tokens": 50411392,
     "tracked": true,
     "ts": 1800576000,
-    "usd": 324145,
+    "usd": 328419,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -8126,7 +8170,7 @@
     "tokens": 36583333,
     "tracked": true,
     "ts": 1800623745,
-    "usd": 26831542,
+    "usd": 26435901,
     "who": [
      "TON Believers Fund"
     ]
@@ -8139,7 +8183,7 @@
     "tokens": 56333333,
     "tracked": true,
     "ts": 1800623745,
-    "usd": 1307884,
+    "usd": 1323900,
     "who": [
      "Early Backers",
      "Community Incentives",
@@ -8154,7 +8198,7 @@
     "tokens": 292857143,
     "tracked": true,
     "ts": 1800688317,
-    "usd": 1210274,
+    "usd": 1184537,
     "who": [
      "Team",
      "Investors",
@@ -8169,7 +8213,7 @@
     "tokens": 492708333,
     "tracked": true,
     "ts": 1800758812,
-    "usd": 4438317,
+    "usd": 4331143,
     "who": [
      "Investors",
      "Category Labs Treasury"
@@ -8183,7 +8227,7 @@
     "tokens": 1667000,
     "tracked": true,
     "ts": 1800762468,
-    "usd": 9866184,
+    "usd": 9615892,
     "who": [
      "Foundation"
     ]
@@ -8196,7 +8240,7 @@
     "tokens": 227777778,
     "tracked": true,
     "ts": 1800834288,
-    "usd": 5831582,
+    "usd": 5576091,
     "who": [
      "Ecosystem & Growth",
      "Team",
@@ -8210,7 +8254,7 @@
     "pct": 4.37,
     "tokens": 227777778,
     "ts": 1798204545,
-    "usd": 5831582,
+    "usd": 5576091,
     "who": [
      "Ecosystem & Growth",
      "Team",
@@ -8223,7 +8267,7 @@
     "pct": 0.34,
     "tokens": 1941766,
     "ts": 1798156800,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -8235,7 +8279,7 @@
     "pct": 0.72,
     "tokens": 50411392,
     "ts": 1798156800,
-    "usd": 324145,
+    "usd": 328419,
     "who": [
      "Ecosystem & Incubation",
      "Strategic Network Participants",
@@ -8248,7 +8292,7 @@
     "pct": 0.72,
     "tokens": 492708333,
     "ts": 1798129069,
-    "usd": 4438317,
+    "usd": 4331143,
     "who": [
      "Investors",
      "Category Labs Treasury"
@@ -8260,7 +8304,7 @@
     "pct": 6.01,
     "tokens": 292857143,
     "ts": 1798058574,
-    "usd": 1210274,
+    "usd": 1184537,
     "who": [
      "Team",
      "Investors",
@@ -8273,7 +8317,7 @@
     "pct": 1.15,
     "tokens": 36583333,
     "ts": 1797994002,
-    "usd": 26831542,
+    "usd": 26435901,
     "who": [
      "TON Believers Fund"
     ],
@@ -8284,7 +8328,7 @@
     "pct": 0.26,
     "tokens": 12328169,
     "ts": 1797984000,
-    "usd": 307126,
+    "usd": 304327,
     "who": [
      "Tangle Ecosystem Association",
      "IOTA DLT Foundation",
@@ -8297,7 +8341,7 @@
     "pct": 3.32,
     "tokens": 17597619,
     "ts": 1797691146,
-    "usd": 1981863,
+    "usd": 1956609,
     "who": [
      "Ecosystem & Network Growth",
      "Core Contributors",
@@ -8310,7 +8354,7 @@
     "pct": 1.45,
     "tokens": 11250000,
     "ts": 1797552000,
-    "usd": 89543526,
+    "usd": 87691041,
     "who": [
      "Node Operators & Company"
     ],
@@ -8321,7 +8365,7 @@
     "pct": 0.34,
     "tokens": 1941766,
     "ts": 1797552000,
-    "usd": 15484,
+    "usd": 15091,
     "who": [
      "Ecosystem & Community",
      "Treasury"
@@ -8332,66 +8376,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Base",
-    "symbol": "METAC",
-    "name": "Meta Platforms Inc.",
-    "token": "0xb2000000000000000000008bc8786b856e61707c",
-    "price": 731.421868348245,
-    "liq": 1190619,
-    "vol24h": 5302298,
-    "age_d": 65.2,
-    "chg24h": -0.459,
-    "chg7d": 2.5,
-    "mcap": 8017636.95813043,
+    "chain": "BSC",
+    "symbol": "SKYAI",
+    "name": "SKYAI",
+    "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+    "price": 0.102062138049882,
+    "liq": 7883063,
+    "vol24h": 14291153,
+    "age_d": 615.2,
+    "chg24h": 40.06,
+    "chg7d": 48.7,
+    "mcap": 102128502.901254,
     "safety": "ok",
     "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 48.8,
-    "url": "https://www.geckoterminal.com/base/pools/0xd072410fa13d242e1d53721bcf7af02e3455dc96"
+    "trigger": true,
+    "trend_up": true,
+    "rsi": 69.4,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5"
    },
    {
     "chain": "BSC",
-    "symbol": "AGT",
-    "name": "Alaya Governance Token",
-    "token": "0x5dbde81fce337ff4bcaaee4ca3466c00aecae274",
-    "price": 0.0380356629826542,
-    "liq": 1662537,
-    "vol24h": 2652926,
-    "age_d": 589.8,
-    "chg24h": -3.068,
-    "chg7d": 15.2,
-    "mcap": 0.0,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 32.4,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xd3cffc6b02a34dfc72f1350339031043a854599f"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "POWER",
-    "name": "Power",
-    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
-    "price": 0.132452960447547,
-    "liq": 560867,
-    "vol24h": 1470978,
-    "age_d": 386.9,
-    "chg24h": -3.581,
-    "chg7d": 13.0,
-    "mcap": 27815121.684,
+    "symbol": "COLLECT",
+    "name": "Collect on Fanable",
+    "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
+    "price": 0.0358299263562123,
+    "liq": 2351641,
+    "vol24h": 3699574,
+    "age_d": 365.0,
+    "chg24h": 18.177,
+    "chg7d": 19.0,
+    "mcap": 19240479.22425,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
-    "trend_up": false,
-    "rsi": 43.3,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
+    "trend_up": true,
+    "rsi": 83.2,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4"
    }
   ],
-  "onchain_checked": 88,
+  "onchain_checked": 87,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -8577,28 +8602,6 @@
     ]
    },
    {
-    "id": "layer-1",
-    "name": "Layer 1",
-    "chg7d": -0.73,
-    "top": [
-     "BTC",
-     "ETH",
-     "BNB",
-     "XRP",
-     "SOL"
-    ],
-    "tracked": [
-     "BTC",
-     "ETH",
-     "SOL",
-     "XRP",
-     "SUI",
-     "BNB",
-     "AVAX",
-     "ZEC"
-    ]
-   },
-   {
     "id": "layer-2",
     "name": "Layer 2",
     "chg7d": -0.97,
@@ -8774,6 +8777,28 @@
     ]
    },
    {
+    "id": "layer-1",
+    "name": "Layer 1",
+    "chg7d": -1.93,
+    "top": [
+     "BTC",
+     "ETH",
+     "BNB",
+     "XRP",
+     "SOL"
+    ],
+    "tracked": [
+     "BTC",
+     "ETH",
+     "SOL",
+     "XRP",
+     "SUI",
+     "BNB",
+     "AVAX",
+     "ZEC"
+    ]
+   },
+   {
     "id": "interoperability",
     "name": "Interoperability",
     "chg7d": -2.98,
@@ -8908,7 +8933,7 @@
     "coin": "CVX",
     "metric": "Fees",
     "chg7d": 112.3,
-    "size": 252308
+    "size": 252242
    },
    {
     "coin": "AVNT",
@@ -8947,12 +8972,6 @@
     "size": 10088757
    },
    {
-    "coin": "YB",
-    "metric": "TVL",
-    "chg7d": 18.6,
-    "size": 61172642
-   },
-   {
     "coin": "ONDO",
     "metric": "DEX volume",
     "chg7d": 14.7,
@@ -8962,21 +8981,27 @@
     "coin": "HUMA",
     "metric": "TVL",
     "chg7d": 12.6,
-    "size": 427001638
+    "size": 427155012
    },
    {
     "coin": "SUI",
     "metric": "Chain TVL",
-    "chg7d": 12.2,
-    "size": 392438757
+    "chg7d": 11.0,
+    "size": 388246852
+   },
+   {
+    "coin": "OKB",
+    "metric": "Chain TVL",
+    "chg7d": 10.5,
+    "size": 264777963
    }
   ],
   "updated": {
-   "unlocks": 1798255226,
-   "onchain": 1798273231,
-   "sectors": 1798275923,
+   "unlocks": 1798276829,
+   "onchain": 1798276854,
+   "sectors": 1798276854,
    "listings": 1798273837,
-   "fundamentals": 1798255226
+   "fundamentals": 1798276829
   }
  },
  "filters": {
@@ -9013,6 +9038,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6318fee524ae74bfb948f4c8a105c5e5656fcf861fc3761192c4aa338c97edcf",
- "generated": "2026-12-26T09:15:40+00:00"
+ "digest": "18d871bbc63b99204346a1575625b5d6bf6426af598919519e5727cfb381ee84",
+ "generated": "2026-12-26T09:22:00+00:00"
 }
