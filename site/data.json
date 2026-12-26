@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06309,
-   "last_ts": "2026-12-26T14:15:43+00:00",
-   "move_pct": -0.25,
+   "last": 0.06312,
+   "last_ts": "2026-12-26T14:21:30+00:00",
+   "move_pct": -0.21,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07991,
-   "last_ts": "2026-12-26T14:15:43+00:00",
-   "move_pct": 4.46,
+   "last": 0.08007,
+   "last_ts": "2026-12-26T14:21:30+00:00",
+   "move_pct": 4.67,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -120,9 +120,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.04754,
-   "last_ts": "2026-12-26T14:15:43+00:00",
-   "move_pct": -9.26,
+   "last": 0.0476,
+   "last_ts": "2026-12-26T14:21:30+00:00",
+   "move_pct": -9.14,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -210,16 +210,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.1409,
-   "last_ts": "2026-12-26T14:15:43+00:00",
-   "move_pct": -0.7,
+   "last": 0.1406,
+   "last_ts": "2026-12-26T14:21:30+00:00",
+   "move_pct": -0.92,
    "closed": false,
    "rsi": 64.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/CRV-SPOT-1798290000.png",
    "setup": "RANGE_BREAK"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "CVX-SPOT-1798290000",
    "kind": "TA",
@@ -249,25 +251,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-26T14:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.93,
-   "last_ts": "2026-12-26T14:15:43+00:00",
+   "closed_at": "2026-12-26T14:21:30+00:00",
+   "exit_price": 0.9282270324491627,
+   "result_r": -1.0,
+   "result_pct": -1.07,
+   "last": 0.9295,
+   "last_ts": "2026-12-26T14:21:30+00:00",
    "move_pct": -0.88,
-   "closed": false,
+   "closed": true,
    "rsi": 76.5,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/CVX-SPOT-1798290000.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "ATH-SPOT-1798088400",
    "kind": "TA",
@@ -1997,7 +1997,7 @@
    "rsi": 32.4,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/BREV-PERP-1797915600.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2828,70 +2828,26 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "VVV-DEX-base-0xacfe6019-1797768000",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on Base (GeckoTerminal), $3.3M volume 24h",
-    "Liquidity $2.7M, pool 59 days old",
-    "Safety: GoPlus OK",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 69",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "Base",
-   "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
-   "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626",
-   "coin": "VVV",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 30.500094115049894,
-   "sl0": 29.504527266374875,
-   "sl": 30.500094115049894,
-   "tps": [
-    31.495660963724912,
-    32.49122781239993,
-    33.486794661074946
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped_be",
-   "hits": 2,
-   "opened": "2026-12-20T13:00:00+00:00",
-   "closed_at": "2026-12-20T17:40:34+00:00",
-   "exit_price": 30.500094115049894,
-   "result_r": 1.0,
-   "result_pct": 3.26,
-   "last": 30.439185129956694,
-   "last_ts": "2026-12-20T17:40:34+00:00",
-   "move_pct": 1.21,
-   "closed": true,
-   "rsi": 69.3,
-   "trade_on": "On-chain spot (Base DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 633,
+   "trades": 634,
    "wins": 272,
-   "losses": 361,
-   "win_rate": 43.0,
-   "total_r": 26.22,
-   "avg_r": 0.041,
-   "total_pct": 78.89
+   "losses": 362,
+   "win_rate": 42.9,
+   "total_r": 25.22,
+   "avg_r": 0.04,
+   "total_pct": 77.82
   },
   "SPOT": {
-   "trades": 206,
+   "trades": 207,
    "wins": 66,
-   "losses": 140,
-   "win_rate": 32.0,
-   "total_r": -51.57,
-   "avg_r": -0.25,
-   "total_pct": -137.33
+   "losses": 141,
+   "win_rate": 31.9,
+   "total_r": -52.57,
+   "avg_r": -0.254,
+   "total_pct": -138.4
   },
   "PERP": {
    "trades": 391,
@@ -2931,13 +2887,13 @@
     "total_pct": 11.54
    },
    "TA": {
-    "trades": 418,
+    "trades": 419,
     "wins": 169,
-    "losses": 249,
-    "win_rate": 40.4,
-    "total_r": 28.51,
-    "avg_r": 0.068,
-    "total_pct": 116.75
+    "losses": 250,
+    "win_rate": 40.3,
+    "total_r": 27.51,
+    "avg_r": 0.066,
+    "total_pct": 115.68
    }
   },
   "coins": {
@@ -3608,13 +3564,13 @@
     "total_pct": -7.4
    },
    "CVX": {
-    "trades": 3,
+    "trades": 4,
     "wins": 0,
-    "losses": 3,
+    "losses": 4,
     "win_rate": 0.0,
-    "total_r": -2.25,
-    "avg_r": -0.75,
-    "total_pct": -5.59
+    "total_r": -3.25,
+    "avg_r": -0.813,
+    "total_pct": -6.66
    },
    "DATA": {
     "trades": 9,
@@ -5192,7 +5148,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8470,62 +8426,60 @@
   "onchain": [
    {
     "chain": "BSC",
-    "symbol": "IDOL",
-    "name": "MEET48 Token",
-    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-    "price": 0.0316616540564896,
-    "liq": 1163192,
-    "vol24h": 5612907,
-    "age_d": 564.0,
-    "chg24h": 26.597,
-    "chg7d": 21.7,
-    "mcap": 72081853.1894915,
+    "symbol": "COLLECT",
+    "name": "Collect on Fanable",
+    "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
+    "price": 0.036566448652227,
+    "liq": 2381531,
+    "vol24h": 5141073,
+    "age_d": 365.2,
+    "chg24h": 18.711,
+    "chg7d": 21.0,
+    "mcap": 19636182.92505,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 80.0,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
+    "rsi": 73.8,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4"
    },
    {
-    "chain": "Arbitrum",
-    "symbol": "USDG",
-    "name": "Global Dollar",
-    "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-    "price": 1.00071774475136,
-    "liq": 891616,
-    "vol24h": 3326292,
-    "age_d": 61.4,
-    "chg24h": -0.143,
-    "chg7d": 0.2,
-    "mcap": 2556773021.79753,
+    "chain": "Ethereum",
+    "symbol": "CIRBTC",
+    "name": "Circle Wrapped Bitcoin",
+    "token": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+    "price": 49531.9403675663,
+    "liq": 5372307,
+    "vol24h": 2416452,
+    "age_d": 101.5,
+    "chg24h": -0.414,
+    "chg7d": 5.2,
+    "mcap": 214207412.637714,
     "safety": "ok",
     "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 52.1,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162"
+    "rsi": 55.0,
+    "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32"
    },
    {
-    "chain": "Base",
-    "symbol": "NOICE",
-    "name": "noice",
-    "token": "0x9cb41fd9dc6891bae8187029461bfaadf6cc0c69",
-    "price": 1.87850620021196e-05,
-    "liq": 271726,
-    "vol24h": 1812074,
-    "age_d": 583.8,
-    "chg24h": 97.226,
-    "chg7d": 205.4,
-    "mcap": 1715016.72408218,
-    "safety": "unknown",
-    "safety_notes": [
-     "safety not checked"
-    ],
+    "chain": "Ethereum",
+    "symbol": "WFRAX",
+    "name": "Wrapped Frax",
+    "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
+    "price": 0.362895485666582,
+    "liq": 2213557,
+    "vol24h": 1627689,
+    "age_d": 429.7,
+    "chg24h": 4.021,
+    "chg7d": 6.3,
+    "mcap": 19323429.0304427,
+    "safety": "ok",
+    "safety_notes": [],
     "trigger": false,
     "trend_up": true,
-    "rsi": 66.7,
-    "url": "https://www.geckoterminal.com/base/pools/0xeff7f8fe083d7a446717b992bf84391253e54789"
+    "rsi": 49.3,
+    "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87"
    }
   ],
   "onchain_checked": 89,
@@ -8826,7 +8780,7 @@
    {
     "id": "layer-1",
     "name": "Layer 1",
-    "chg7d": -1.93,
+    "chg7d": -2.07,
     "top": [
      "BTC",
      "ETH",
@@ -9112,8 +9066,8 @@
   ],
   "updated": {
    "unlocks": 1798276829,
-   "onchain": 1798291231,
-   "sectors": 1798293931,
+   "onchain": 1798294829,
+   "sectors": 1798294829,
    "listings": 1798292729,
    "fundamentals": 1798276829
   }
@@ -9152,6 +9106,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "0bd697653eeb27f6ee085dd9d5fbce9363005acb45f20cc01fbb52b3cd6dabc0",
- "generated": "2026-12-26T14:15:47+00:00"
+ "digest": "9a25b9c1c2f04e58174cf383b10f7ba3e8aa27adc819d8dd23bb0f79daf0dd77",
+ "generated": "2026-12-26T14:21:35+00:00"
 }
