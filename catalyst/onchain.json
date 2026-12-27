@@ -44,14 +44,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "FMM"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k"
    ],
    "symbol": "DEXDATA"
@@ -76,7 +68,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "ZANT"
+   "symbol": "FMM"
   },
   {
    "chain": "Solana",
@@ -107,7 +99,23 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "$1PILLY"
+   "symbol": "1SOL"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "486"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "UNPAID"
   },
   {
    "chain": "Solana",
@@ -130,15 +138,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "1SOL"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "UNPAID"
+   "symbol": "BLASTED"
   },
   {
    "chain": "Solana",
@@ -151,17 +151,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "BLASTED"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "no DEX candles"
    ],
-   "symbol": "NOICE"
+   "symbol": "TRUMP"
   },
   {
    "chain": "Base",
@@ -169,6 +161,13 @@
     "liquidity under $250k"
    ],
    "symbol": "SAIRI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "NOICE"
   },
   {
    "chain": "Base",
@@ -279,16 +278,16 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "QUADRA"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "ELSA"
+   "symbol": "AETH"
   },
   {
    "chain": "BSC",
@@ -301,57 +300,55 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798345226,
+ "updated": 1798348829,
  "watchlist": [
   {
    "age_d": 365.8,
-   "atr": 0.0006830440702258275,
-   "bar_ts": 1798340400000,
+   "atr": 0.0006508453252348195,
+   "bar_ts": 1798344000000,
    "chain": "BSC",
-   "chg24h": -7.526,
-   "chg7d": 8.6,
-   "close": 0.032566622404868295,
-   "ema20": 0.03322813727488545,
-   "ema50": 0.03293081163813109,
+   "chg24h": -8.105,
+   "chg7d": 8.4,
+   "close": 0.0324315140741622,
+   "ema20": 0.033152268398794475,
+   "ema50": 0.03291118246452913,
    "fails": [],
    "gecko_id": "collect-on-fanable",
-   "liq": 2247675,
-   "mcap": 17464092.1116,
+   "liq": 2242445,
+   "mcap": 17406611.76585,
    "name": "Collect on Fanable",
    "net": "bsc",
    "pool": "0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
-   "price": 0.032521586804192,
-   "rsi": 42.4,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
+   "price": 0.0324145470549868,
+   "rsi": 41.2,
+   "safety": "ok",
+   "safety_notes": [],
    "symbol": "COLLECT",
    "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
-   "vol24h": 4480988
+   "vol24h": 4233665
   },
   {
    "age_d": 387.8,
-   "atr": 0.003786270515826196,
-   "bar_ts": 1798340400000,
+   "atr": 0.004215224155626563,
+   "bar_ts": 1798344000000,
    "chain": "BSC",
-   "chg24h": 3.028,
-   "chg7d": 14.5,
-   "close": 0.133746154753115,
-   "ema20": 0.13684962206284976,
-   "ema50": 0.13755703206618364,
+   "chg24h": 1.305,
+   "chg7d": 19.0,
+   "close": 0.137051523235938,
+   "ema20": 0.1368688507432792,
+   "ema50": 0.1375363691420423,
    "fails": [],
    "gecko_id": "power-protocol",
-   "liq": 573605,
-   "mcap": 29269351.776,
+   "liq": 565868,
+   "mcap": 28518935.592,
    "name": "Power",
    "net": "bsc",
    "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "price": 0.139377865571086,
-   "rsi": 41.5,
+   "price": 0.135907784694577,
+   "rsi": 50.2,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "POWER",
@@ -359,7 +356,37 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "vol24h": 2426212
+   "vol24h": 2625998
+  },
+  {
+   "age_d": 308.0,
+   "atr": 0.0004940266161117932,
+   "bar_ts": 1798344000000,
+   "chain": "Ethereum",
+   "chg24h": 0.92,
+   "chg7d": -0.5,
+   "close": 0.037815723849882896,
+   "ema20": 0.03806204122754344,
+   "ema50": 0.03793565745422972,
+   "fails": [],
+   "gecko_id": "grow",
+   "liq": 2640928,
+   "mcap": 0.0,
+   "name": "Grow",
+   "net": "eth",
+   "pool": "0x7bd030be33f14c5460ac03a73adfa7f589235da566944ad0b34596f38465f336",
+   "price": 0.0379932206815196,
+   "rsi": 45.5,
+   "safety": "unknown",
+   "safety_notes": [
+    "safety not checked"
+   ],
+   "symbol": "GROW",
+   "token": "0x1223334444a7466fbf985b14e1f4edaf3883bca6",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/eth/pools/0x7bd030be33f14c5460ac03a73adfa7f589235da566944ad0b34596f38465f336",
+   "vol24h": 1236786
   }
  ]
 }
