@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "KITE-SPOT-1798174800",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.06247, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.066322 (2.1R away, 4h swing/swing)",
-    "Stop 0.061826 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 7.0% over 7d",
-    "OI +3% 24h",
-    "Sector: AI Agents +5.0% 7d (leading, #3 of 20)",
-    "Track record: +0.9R on KITE in the last 45 days (backtest)"
-   ],
-   "coin": "KITE",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.06325,
-   "sl0": 0.06178653926454357,
-   "sl": 0.06178653926454357,
-   "tps": [
-    0.06616968691915448,
-    0.07050900617769477,
-    0.07184387627678514
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-25T06:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06402,
-   "last_ts": "2026-12-27T05:55:28+00:00",
-   "move_pct": 1.22,
-   "closed": false,
-   "rsi": 62.8,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/KITE-SPOT-1798174800.png",
-   "setup": "BOS"
-  },
-  {
    "id": "MAGIC-SPOT-1798189200",
    "kind": "TA",
    "score": 2,
@@ -80,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07884,
-   "last_ts": "2026-12-27T05:55:28+00:00",
-   "move_pct": 3.06,
+   "last": 0.07869,
+   "last_ts": "2026-12-27T06:00:35+00:00",
+   "move_pct": 2.86,
    "closed": false,
    "rsi": 63.5,
    "trade_on": "Spot",
@@ -124,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11280603707466799,
-   "last_ts": "2026-12-27T05:55:28+00:00",
-   "move_pct": 12.78,
+   "last": 0.11302762994284199,
+   "last_ts": "2026-12-27T06:00:35+00:00",
+   "move_pct": 13.0,
    "closed": false,
    "rsi": 69.4,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -169,7 +124,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 2.045,
-   "last_ts": "2026-12-27T05:55:28+00:00",
+   "last_ts": "2026-12-27T06:00:35+00:00",
    "move_pct": 0.63,
    "closed": false,
    "rsi": 37.4,
@@ -212,9 +167,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02249,
-   "last_ts": "2026-12-27T05:55:28+00:00",
-   "move_pct": 0.31,
+   "last": 0.02251,
+   "last_ts": "2026-12-27T06:00:35+00:00",
+   "move_pct": 0.22,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
@@ -224,6 +179,51 @@
   }
  ],
  "closed": [
+  {
+   "id": "KITE-SPOT-1798174800",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Break of structure: closed above the last swing high 0.06247, after a higher low",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.066322 (2.1R away, 4h swing/swing)",
+    "Stop 0.061826 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.0% over 7d",
+    "OI +3% 24h",
+    "Sector: AI Agents +5.0% 7d (leading, #3 of 20)",
+    "Track record: +0.9R on KITE in the last 45 days (backtest)"
+   ],
+   "coin": "KITE",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.06325,
+   "sl0": 0.06178653926454357,
+   "sl": 0.06178653926454357,
+   "tps": [
+    0.06616968691915448,
+    0.07050900617769477,
+    0.07184387627678514
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "expired",
+   "hits": 0,
+   "opened": "2026-12-25T06:00:00+00:00",
+   "closed_at": "2026-12-27T06:00:35+00:00",
+   "exit_price": 0.06385,
+   "result_r": 0.41,
+   "result_pct": 0.95,
+   "last": 0.06385,
+   "last_ts": "2026-12-27T06:00:35+00:00",
+   "move_pct": 1.22,
+   "closed": true,
+   "rsi": 62.8,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/KITE-SPOT-1798174800.png",
+   "setup": "BOS"
+  },
   {
    "id": "SAHARA-SPOT-HOT-20814",
    "kind": "HOT",
@@ -1942,7 +1942,7 @@
    "rsi": 37.8,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/AEVO-PERP-1797962400.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2777,66 +2777,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "XDP-SPOT-HOT-20808",
-   "kind": "HOT",
-   "score": 248.77,
-   "reasons": [
-    "24h hot mover +22% with volume spike (1.9x the prior 3 days)",
-    "24h volume $745k on the OKX spot book, listed 84 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.012246 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "XDP",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.012766,
-   "sl0": 0.012245788760865626,
-   "sl": 0.012245788760865626,
-   "tps": [
-    0.013286211239134373,
-    0.013806422478268748,
-    0.014326633717403121
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-21T04:15:33+00:00",
-   "closed_at": "2026-12-21T06:45:26+00:00",
-   "exit_price": 0.012245788760865626,
-   "result_r": -1.0,
-   "result_pct": -4.07,
-   "last": 0.012228,
-   "last_ts": "2026-12-21T06:45:26+00:00",
-   "move_pct": -1.08,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 639,
-   "wins": 273,
+   "trades": 640,
+   "wins": 274,
    "losses": 366,
-   "win_rate": 42.7,
-   "total_r": 23.47,
+   "win_rate": 42.8,
+   "total_r": 23.88,
    "avg_r": 0.037,
-   "total_pct": 57.88
+   "total_pct": 58.83
   },
   "SPOT": {
-   "trades": 212,
-   "wins": 67,
+   "trades": 213,
+   "wins": 68,
    "losses": 145,
-   "win_rate": 31.6,
-   "total_r": -54.32,
-   "avg_r": -0.256,
-   "total_pct": -158.34
+   "win_rate": 31.9,
+   "total_r": -53.91,
+   "avg_r": -0.253,
+   "total_pct": -157.39
   },
   "PERP": {
    "trades": 391,
@@ -2876,13 +2836,13 @@
     "total_pct": 11.54
    },
    "TA": {
-    "trades": 420,
-    "wins": 169,
+    "trades": 421,
+    "wins": 170,
     "losses": 251,
-    "win_rate": 40.2,
-    "total_r": 26.51,
-    "avg_r": 0.063,
-    "total_pct": 112.98
+    "win_rate": 40.4,
+    "total_r": 26.92,
+    "avg_r": 0.064,
+    "total_pct": 113.93
    }
   },
   "coins": {
@@ -4048,13 +4008,13 @@
     "total_pct": 4.16
    },
    "KITE": {
-    "trades": 1,
-    "wins": 0,
+    "trades": 2,
+    "wins": 1,
     "losses": 1,
-    "win_rate": 0.0,
-    "total_r": -1.0,
-    "avg_r": -1.0,
-    "total_pct": -1.79
+    "win_rate": 50.0,
+    "total_r": -0.59,
+    "avg_r": -0.295,
+    "total_pct": -0.84
    },
    "KMNO": {
     "trades": 6,
@@ -5146,7 +5106,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9149,6 +9109,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "6cc6749a6d07177ca05a0e2919d9bebc5811c05f13d5ae3cff05995642bb16d8",
- "generated": "2026-12-27T05:55:32+00:00"
+ "digest": "5404ef0fac64ce14e822e4d9f89488dd5f0d427d34e50254b444764a1b88c1e0",
+ "generated": "2026-12-27T06:01:12+00:00"
 }
