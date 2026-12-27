@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06406,
-   "last_ts": "2026-12-26T23:55:24+00:00",
-   "move_pct": 1.28,
+   "last": 0.06405,
+   "last_ts": "2026-12-27T00:00:40+00:00",
+   "move_pct": 1.26,
    "closed": false,
    "rsi": 62.8,
    "trade_on": "Spot",
@@ -81,7 +81,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.07976,
-   "last_ts": "2026-12-26T23:55:24+00:00",
+   "last_ts": "2026-12-27T00:00:40+00:00",
    "move_pct": 4.26,
    "closed": false,
    "rsi": 63.5,
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.109959346556827,
-   "last_ts": "2026-12-26T23:55:24+00:00",
-   "move_pct": 9.93,
+   "last": 0.11051597835158299,
+   "last_ts": "2026-12-27T00:00:40+00:00",
+   "move_pct": 10.49,
    "closed": false,
    "rsi": 69.4,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -168,9 +168,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.055,
-   "last_ts": "2026-12-26T23:55:24+00:00",
-   "move_pct": 0.15,
+   "last": 2.053,
+   "last_ts": "2026-12-27T00:00:40+00:00",
+   "move_pct": 0.24,
    "closed": false,
    "rsi": 37.4,
    "trade_on": "Perps 1x",
@@ -204,7 +204,7 @@
     0.021098521125096477
    ],
    "lev": 1,
-   "funding_pct": -0.012,
+   "funding_pct": -0.0104,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-26T22:00:00+00:00",
@@ -212,15 +212,55 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02278,
-   "last_ts": "2026-12-26T23:55:24+00:00",
-   "move_pct": -0.98,
+   "last": 0.02275,
+   "last_ts": "2026-12-27T00:00:40+00:00",
+   "move_pct": -0.84,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/WCT-PERP-1798318800.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "MOVE-SPOT-HOT-20814",
+   "kind": "HOT",
+   "score": 1193.91,
+   "reasons": [
+    "24h hot mover +31% with volume spike (20x+ the prior 3 days)",
+    "24h volume $2.2M on the OKX spot book, listed 748 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.0043594 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "MOVE",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.004806,
+   "sl0": 0.004359437806277629,
+   "sl": 0.004359437806277629,
+   "tps": [
+    0.005252562193722372,
+    0.005699124387444744,
+    0.006145686581167115
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-27T00:00:40+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.004806,
+   "last_ts": "2026-12-27T00:00:40+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/MOVE-SPOT-HOT-20814.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -5156,7 +5196,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 5
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9155,6 +9195,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "03b7e91f85bf578973833169121086bfbd99ddb69385acdf2e09680c1aa5baee",
- "generated": "2026-12-26T23:55:29+00:00"
+ "digest": "4b7a91fd3db983da63f8e50103e9fab53e2bcca2fedb915dfacc1f21de196e77",
+ "generated": "2026-12-27T00:01:18+00:00"
 }
