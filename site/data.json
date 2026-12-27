@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.0633,
-   "last_ts": "2026-12-27T01:55:40+00:00",
+   "last_ts": "2026-12-27T02:00:36+00:00",
    "move_pct": 0.08,
    "closed": false,
    "rsi": 62.8,
@@ -81,7 +81,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.07904,
-   "last_ts": "2026-12-27T01:55:40+00:00",
+   "last_ts": "2026-12-27T02:00:36+00:00",
    "move_pct": 3.32,
    "closed": false,
    "rsi": 63.5,
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10654514438654598,
-   "last_ts": "2026-12-27T01:55:40+00:00",
-   "move_pct": 6.52,
+   "last": 0.10659229808144399,
+   "last_ts": "2026-12-27T02:00:36+00:00",
+   "move_pct": 6.56,
    "closed": false,
    "rsi": 69.4,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -169,7 +169,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 2.051,
-   "last_ts": "2026-12-27T01:55:40+00:00",
+   "last_ts": "2026-12-27T02:00:36+00:00",
    "move_pct": 0.34,
    "closed": false,
    "rsi": 37.4,
@@ -204,7 +204,7 @@
     0.021098521125096477
    ],
    "lev": 1,
-   "funding_pct": -0.0157,
+   "funding_pct": -0.0145,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-26T22:00:00+00:00",
@@ -212,16 +212,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02267,
-   "last_ts": "2026-12-27T01:55:40+00:00",
-   "move_pct": -0.49,
+   "last": 0.02265,
+   "last_ts": "2026-12-27T02:00:36+00:00",
+   "move_pct": -0.4,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/WCT-PERP-1798318800.png",
    "setup": "BREAKOUT20"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "BIGTIME-SPOT-HOT-20814",
    "kind": "HOT",
@@ -237,7 +239,7 @@
    "side": "LONG",
    "entry": 0.004949,
    "sl0": 0.004725340039274248,
-   "sl": 0.004725340039274248,
+   "sl": 0.004949,
    "tps": [
     0.005172659960725753,
     0.005396319921451505,
@@ -245,25 +247,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
-   "hits": 0,
+   "status": "tp3",
+   "hits": 3,
    "opened": "2026-12-27T01:00:33+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.005676,
-   "last_ts": "2026-12-27T01:55:40+00:00",
+   "closed_at": "2026-12-27T02:00:36+00:00",
+   "exit_price": 0.005619979882177257,
+   "result_r": 2.25,
+   "result_pct": 10.17,
+   "last": 0.006378,
+   "last_ts": "2026-12-27T02:00:36+00:00",
    "move_pct": 14.69,
-   "closed": false,
+   "closed": true,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/BIGTIME-SPOT-HOT-20814.png",
    "setup": "HOT24"
-  }
- ],
- "closed": [
+  },
   {
    "id": "MOVE-SPOT-HOT-20814",
    "kind": "HOT",
@@ -1991,7 +1991,7 @@
    "rsi": 71.8,
    "trade_on": "On-chain spot (BSC DEX)",
    "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": "charts/POWER-DEX-bsc-0x9dc44ae5-1797962400.png",
+   "chart": null,
    "setup": null
   },
   {
@@ -2817,70 +2817,26 @@
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "LIGHT-PERP-1797645600",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.2372, after a higher low",
-    "Timeframes: 1d up, 4h up, 4h structure higher highs/lows",
-    "Next resistance 0.25638 (2.3R away, 4h swing/swing)",
-    "Stop 0.23209 (structure); targets at the next 1 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 5.4% over 7d",
-    "OI +9% 24h with breakout",
-    "Track record: +4.4R on LIGHT in the last 45 days (backtest)"
-   ],
-   "coin": "LIGHT",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.2395,
-   "sl0": 0.2320864726024418,
-   "sl": 0.2320864726024418,
-   "tps": [
-    0.2558757590876792,
-    0.26328928648523736,
-    0.27070281388279555
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "expired",
-   "hits": 0,
-   "opened": "2026-12-19T03:00:00+00:00",
-   "closed_at": "2026-12-21T03:00:11+00:00",
-   "exit_price": 0.2528,
-   "result_r": 1.794,
-   "result_pct": 5.55,
-   "last": 0.2528,
-   "last_ts": "2026-12-21T03:00:11+00:00",
-   "move_pct": 4.93,
-   "closed": true,
-   "rsi": 64.2,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 637,
-   "wins": 272,
+   "trades": 638,
+   "wins": 273,
    "losses": 365,
-   "win_rate": 42.7,
-   "total_r": 22.22,
-   "avg_r": 0.035,
-   "total_pct": 53.83
+   "win_rate": 42.8,
+   "total_r": 24.47,
+   "avg_r": 0.038,
+   "total_pct": 64.0
   },
   "SPOT": {
-   "trades": 210,
-   "wins": 66,
+   "trades": 211,
+   "wins": 67,
    "losses": 144,
-   "win_rate": 31.4,
-   "total_r": -55.57,
-   "avg_r": -0.265,
-   "total_pct": -162.39
+   "win_rate": 31.8,
+   "total_r": -53.32,
+   "avg_r": -0.253,
+   "total_pct": -152.22
   },
   "PERP": {
    "trades": 391,
@@ -2902,13 +2858,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 181,
-    "wins": 85,
+    "trades": 182,
+    "wins": 86,
     "losses": 96,
-    "win_rate": 47.0,
-    "total_r": -1.44,
-    "avg_r": -0.008,
-    "total_pct": -70.69
+    "win_rate": 47.3,
+    "total_r": 0.81,
+    "avg_r": 0.004,
+    "total_pct": -60.52
    },
    "ONCHAIN": {
     "trades": 36,
@@ -3363,13 +3319,13 @@
     "total_pct": -2.44
    },
    "BIGTIME": {
-    "trades": 11,
-    "wins": 2,
+    "trades": 12,
+    "wins": 3,
     "losses": 9,
-    "win_rate": 18.2,
-    "total_r": -4.77,
-    "avg_r": -0.434,
-    "total_pct": -6.91
+    "win_rate": 25.0,
+    "total_r": -2.52,
+    "avg_r": -0.21,
+    "total_pct": 3.26
    },
    "BILL": {
     "trades": 4,
@@ -5190,7 +5146,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9191,6 +9147,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "487de346e9e28fa2ad6ee4f8e554370f30096a86d1c84900aa69979e3a1239ba",
- "generated": "2026-12-27T01:55:45+00:00"
+ "digest": "f0174f654d8a7d95074126f5c697b51f3111166be8a018b40f134afa8b30d576",
+ "generated": "2026-12-27T02:01:13+00:00"
 }
