@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "MAGIC-SPOT-1798189200",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.07628 (range 0.07177\u20130.07628) on 0.5x volume",
-    "Timeframes: 1d flat, 4h up, 4h structure higher highs/lows",
-    "Next resistance 0.08231 (2.1R away, 4h swing/swing/volume node)",
-    "Stop 0.073644 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.3% over 7d",
-    "OI +9% 24h with breakout",
-    "Sector: AI Agents +7.3% 7d (leading, #2 of 20)",
-    "Track record: +4.5R on MAGIC in the last 45 days (backtest)"
-   ],
-   "coin": "MAGIC",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.0765,
-   "sl0": 0.07373039660666898,
-   "sl": 0.0765,
-   "tps": [
-    0.082246389878127,
-    0.08441528446753836,
-    0.08590036495438565
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "tp1",
-   "hits": 1,
-   "opened": "2026-12-25T10:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.07847,
-   "last_ts": "2026-12-27T09:55:33+00:00",
-   "move_pct": 2.58,
-   "closed": false,
-   "rsi": 63.5,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/MAGIC-SPOT-1798189200.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "SKYAI-DEX-bsc-0x92aa0313-1798272000",
    "kind": "ONCHAIN",
    "score": null,
@@ -79,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.114203735268248,
-   "last_ts": "2026-12-27T09:55:33+00:00",
-   "move_pct": 14.17,
+   "last": 0.116984542636755,
+   "last_ts": "2026-12-27T10:00:33+00:00",
+   "move_pct": 16.95,
    "closed": false,
    "rsi": 69.4,
    "trade_on": "On-chain spot (BSC DEX)",
@@ -123,9 +78,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.049,
-   "last_ts": "2026-12-27T09:55:33+00:00",
-   "move_pct": 0.44,
+   "last": 2.047,
+   "last_ts": "2026-12-27T10:00:33+00:00",
+   "move_pct": 0.53,
    "closed": false,
    "rsi": 37.4,
    "trade_on": "Perps 1x",
@@ -159,7 +114,7 @@
     0.021098521125096477
    ],
    "lev": 1,
-   "funding_pct": -0.0051,
+   "funding_pct": -0.0056,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-26T22:00:00+00:00",
@@ -167,18 +122,108 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02253,
-   "last_ts": "2026-12-27T09:55:33+00:00",
-   "move_pct": 0.13,
+   "last": 0.02254,
+   "last_ts": "2026-12-27T10:00:33+00:00",
+   "move_pct": 0.09,
    "closed": false,
    "rsi": 40.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/WCT-PERP-1798318800.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "TRX-SPOT-1798362000",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.2869 (range 0.28543\u20130.2869) on 4.0x volume",
+    "Timeframes: 1d up, 4h down, 4h structure mixed",
+    "Next resistance 0.29222 (10.6R away, 4h swing)",
+    "Stop 0.28667 (below the breakout level); targets at 1R/2R/3R",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.1% over 7d",
+    "OI +1% 24h",
+    "Sector: Layer 1 -1.5% 7d (middle, #15 of 20)",
+    "Track record: +1.9R on TRX in the last 45 days (backtest)"
+   ],
+   "coin": "TRX",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.28735,
+   "sl0": 0.28687277118562,
+   "sl": 0.28687277118562,
+   "tps": [
+    0.28782722881438005,
+    0.28830445762876006,
+    0.2887816864431401
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-27T10:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.2873,
+   "last_ts": "2026-12-27T10:00:33+00:00",
+   "move_pct": -0.02,
+   "closed": false,
+   "rsi": 67.6,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/TRX-SPOT-1798362000.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
+  {
+   "id": "MAGIC-SPOT-1798189200",
+   "kind": "TA",
+   "score": 2,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.07628 (range 0.07177\u20130.07628) on 0.5x volume",
+    "Timeframes: 1d flat, 4h up, 4h structure higher highs/lows",
+    "Next resistance 0.08231 (2.1R away, 4h swing/swing/volume node)",
+    "Stop 0.073644 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.3% over 7d",
+    "OI +9% 24h with breakout",
+    "Sector: AI Agents +7.3% 7d (leading, #2 of 20)",
+    "Track record: +4.5R on MAGIC in the last 45 days (backtest)"
+   ],
+   "coin": "MAGIC",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.0765,
+   "sl0": 0.07373039660666898,
+   "sl": 0.0765,
+   "tps": [
+    0.082246389878127,
+    0.08441528446753836,
+    0.08590036495438565
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "expired",
+   "hits": 1,
+   "opened": "2026-12-25T10:00:00+00:00",
+   "closed_at": "2026-12-27T10:00:33+00:00",
+   "exit_price": 0.07847,
+   "result_r": 1.052,
+   "result_pct": 3.81,
+   "last": 0.07847,
+   "last_ts": "2026-12-27T10:00:33+00:00",
+   "move_pct": 2.58,
+   "closed": true,
+   "rsi": 63.5,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/MAGIC-SPOT-1798189200.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "KITE-SPOT-1798174800",
    "kind": "TA",
@@ -1897,7 +1942,7 @@
    "rsi": 36.5,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/CVX-PERP-1797840000.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2731,72 +2776,26 @@
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "BIGTIME-SPOT-1797822000",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Retest of the 0.004257 breakout level held (2h after the break)",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.0048 (4.0R away, 4h swing)",
-    "Stop 0.0042112 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 10.3% over 7d",
-    "OI +32% 24h with breakout",
-    "funding -0.735%/8h: other side crowded",
-    "Sector: Gaming +0.8% 7d (leading, #4 of 20)",
-    "Track record: +3.0R on BIGTIME in the last 45 days (backtest)"
-   ],
-   "coin": "BIGTIME",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.00435,
-   "sl0": 0.004230611790823268,
-   "sl": 0.004230611790823268,
-   "tps": [
-    0.004810658144010667,
-    0.005027655834541844,
-    0.005147044043718575
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-21T04:00:00+00:00",
-   "closed_at": "2026-12-21T09:55:25+00:00",
-   "exit_price": 0.004230611790823268,
-   "result_r": -1.0,
-   "result_pct": -2.74,
-   "last": 0.00423,
-   "last_ts": "2026-12-21T09:55:25+00:00",
-   "move_pct": -0.23,
-   "closed": true,
-   "rsi": 69.9,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RETEST"
   }
  ],
  "stats": {
   "all": {
-   "trades": 640,
-   "wins": 274,
+   "trades": 641,
+   "wins": 275,
    "losses": 366,
-   "win_rate": 42.8,
-   "total_r": 23.88,
-   "avg_r": 0.037,
-   "total_pct": 58.83
+   "win_rate": 42.9,
+   "total_r": 24.93,
+   "avg_r": 0.039,
+   "total_pct": 62.64
   },
   "SPOT": {
-   "trades": 213,
-   "wins": 68,
+   "trades": 214,
+   "wins": 69,
    "losses": 145,
-   "win_rate": 31.9,
-   "total_r": -53.91,
-   "avg_r": -0.253,
-   "total_pct": -157.39
+   "win_rate": 32.2,
+   "total_r": -52.86,
+   "avg_r": -0.247,
+   "total_pct": -153.58
   },
   "PERP": {
    "trades": 391,
@@ -2836,13 +2835,13 @@
     "total_pct": 11.54
    },
    "TA": {
-    "trades": 421,
-    "wins": 170,
+    "trades": 422,
+    "wins": 171,
     "losses": 251,
-    "win_rate": 40.4,
-    "total_r": 26.92,
-    "avg_r": 0.064,
-    "total_pct": 113.93
+    "win_rate": 40.5,
+    "total_r": 27.98,
+    "avg_r": 0.066,
+    "total_pct": 117.74
    }
   },
   "coins": {
@@ -4105,6 +4104,15 @@
     "total_r": 3.8,
     "avg_r": 1.9,
     "total_pct": 3.74
+   },
+   "MAGIC": {
+    "trades": 1,
+    "wins": 1,
+    "losses": 0,
+    "win_rate": 100.0,
+    "total_r": 1.05,
+    "avg_r": 1.052,
+    "total_pct": 3.81
    },
    "MANA": {
     "trades": 1,
@@ -9090,6 +9098,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "1634db1cbe96e2ee3920faaf804aac68a7b73b88354b9d9fc3022c0f6fa2cbf1",
- "generated": "2026-12-27T09:55:38+00:00"
+ "digest": "4c7130a7b16911f0e42520d2bdeac6ef0bd5203392f15d516d49ea785d92a475",
+ "generated": "2026-12-27T10:01:11+00:00"
 }
