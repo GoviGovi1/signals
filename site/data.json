@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 2.042,
-   "last_ts": "2026-12-27T16:55:37+00:00",
-   "move_pct": 0.78,
+   "last": 2.043,
+   "last_ts": "2026-12-27T17:00:38+00:00",
+   "move_pct": 0.73,
    "closed": false,
    "rsi": 37.4,
    "trade_on": "Perps 1x",
@@ -79,7 +79,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.02246,
-   "last_ts": "2026-12-27T16:55:37+00:00",
+   "last_ts": "2026-12-27T17:00:38+00:00",
    "move_pct": 0.44,
    "closed": false,
    "rsi": 40.5,
@@ -115,7 +115,7 @@
     0.5837513042519402
    ],
    "lev": 1,
-   "funding_pct": 0.005,
+   "funding_pct": 0.0035,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-27T14:00:00+00:00",
@@ -124,7 +124,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.6907,
-   "last_ts": "2026-12-27T16:55:37+00:00",
+   "last_ts": "2026-12-27T17:00:38+00:00",
    "move_pct": -0.06,
    "closed": false,
    "rsi": 33.3,
@@ -168,15 +168,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.2125,
-   "last_ts": "2026-12-27T16:55:37+00:00",
-   "move_pct": -0.43,
+   "last": 0.2126,
+   "last_ts": "2026-12-27T17:00:38+00:00",
+   "move_pct": -0.47,
    "closed": false,
    "rsi": 37.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/UMA-PERP-1798376400.png",
    "setup": "BOS"
+  },
+  {
+   "id": "GRT-PERP-1798387200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Retest of the 0.01377 breakoutdown level held (3h after the break)",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next support 0.013326 (2.3R away, 4h swing/swing/volume node)",
+    "Stop 0.013862 (above the breakdown level); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 11.6% over 7d",
+    "OI +10% 24h with breakout",
+    "Sector: Artificial Intelligence -0.9% 7d (middle, #14 of 20)",
+    "Track record: +0.4R on GRT in the last 45 days (backtest)"
+   ],
+   "coin": "GRT",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.0137,
+   "sl0": 0.013861737816763541,
+   "sl": 0.013861737816763541,
+   "tps": [
+    0.01334892647546748,
+    0.01318718865870394,
+    0.013025450841940399
+   ],
+   "lev": 1,
+   "funding_pct": -0.0301,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-27T17:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.01368,
+   "last_ts": "2026-12-27T17:00:38+00:00",
+   "move_pct": 0.15,
+   "closed": false,
+   "rsi": 35.7,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/GRT-PERP-1798387200.png",
+   "setup": "RETEST"
   }
  ],
  "closed": [
@@ -5138,7 +5183,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9092,7 +9137,7 @@
    "unlocks": 1798386332,
    "onchain": 1798388424,
    "sectors": 1798390536,
-   "listings": 1798387235,
+   "listings": 1798390838,
    "fundamentals": 1798386332
   }
  },
@@ -9130,6 +9175,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "c3f6665ada8650e1815548b2df8be67bff39e0b9d6a07f51ac318fec04895280",
- "generated": "2026-12-27T16:55:39+00:00"
+ "digest": "585b36dbe71372a6785154b8057e99b22e8a1bbb46a6e1e100f44bf18b09dba5",
+ "generated": "2026-12-27T17:01:15+00:00"
 }
