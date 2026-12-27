@@ -5,13 +5,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "$1"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
@@ -36,21 +29,6 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "FREENET"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "DEXDATA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "no DEX candles"
    ],
    "symbol": "CLAUDIA"
@@ -68,6 +46,13 @@
    "fails": [
     "liquidity under $250k"
    ],
+   "symbol": "DEXDATA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
    "symbol": "JOB"
   },
   {
@@ -76,7 +61,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "JELLYT"
+   "symbol": "SOLC"
   },
   {
    "chain": "Solana",
@@ -92,7 +77,15 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SOLC"
+   "symbol": "JELLYT"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "FREENET"
   },
   {
    "chain": "Solana",
@@ -186,16 +179,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "KTA"
+   "symbol": "XDP"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "AERO"
+   "symbol": "KTA"
   },
   {
    "chain": "Base",
@@ -228,9 +221,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "O"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -242,9 +235,9 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "ANTS"
+   "symbol": "O"
   },
   {
    "chain": "Base",
@@ -257,16 +250,23 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "NVDAC"
+   "symbol": "BNKR"
   },
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "PLAY"
+   "symbol": "ANTS"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "NVDAC"
   },
   {
    "chain": "Base",
@@ -280,7 +280,7 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "AETH"
+   "symbol": "PLAY"
   },
   {
    "chain": "BSC",
@@ -300,91 +300,63 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798370430,
+ "updated": 1798374029,
  "watchlist": [
   {
-   "age_d": 18.5,
-   "atr": 0.0022223015331890553,
-   "bar_ts": 1798365600000,
+   "age_d": 430.4,
+   "atr": 0.002174132908300159,
+   "bar_ts": 1798369200000,
    "chain": "BSC",
-   "chg24h": 8.13,
-   "chg7d": -19.4,
-   "close": 0.0499513968551156,
-   "ema20": 0.05069737867641257,
-   "ema50": 0.04965853105209264,
+   "chg24h": 3.838,
+   "chg7d": 13.2,
+   "close": 0.0526172246980801,
+   "ema20": 0.05263471735674627,
+   "ema50": 0.05119529389841132,
    "fails": [],
-   "gecko_id": "saturn",
-   "liq": 1111695,
-   "mcap": 7798806.02335,
-   "name": "Saturn",
+   "gecko_id": "apro",
+   "liq": 775726,
+   "mcap": 17533724.1062043,
+   "name": "APRO oracle Token",
    "net": "bsc",
-   "pool": "0xc387743f4e9482eb45322f5ff8a4e6704824420c312f81b77891132bf1de1c0c",
-   "price": 0.0504492168293787,
-   "rsi": 48.2,
+   "pool": "0x0022f0dcd574a1e646250eebd086781823434504",
+   "price": 0.0525998446476594,
+   "rsi": 51.2,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "STRN",
-   "token": "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+   "symbol": "AT",
+   "token": "0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xc387743f4e9482eb45322f5ff8a4e6704824420c312f81b77891132bf1de1c0c",
-   "vol24h": 4558535
+   "url": "https://www.geckoterminal.com/bsc/pools/0x0022f0dcd574a1e646250eebd086781823434504",
+   "vol24h": 3268009
   },
   {
-   "age_d": 250.0,
-   "atr": 0.0003272763481061589,
-   "bar_ts": 1798365600000,
-   "chain": "Arbitrum",
-   "chg24h": 0.95,
-   "chg7d": 11.7,
-   "close": 0.019690474962330097,
-   "ema20": 0.019710335697022543,
-   "ema50": 0.019476307031079148,
+   "age_d": 763.0,
+   "atr": 0.00019979073961430425,
+   "bar_ts": 1798369200000,
+   "chain": "Solana",
+   "chg24h": 110.11,
+   "chg7d": 476.7,
+   "close": 0.0014560886542380354,
+   "ema20": 0.001444212051246507,
+   "ema50": 0.0010932034841462594,
    "fails": [],
-   "gecko_id": "chip-2",
-   "liq": 1128324,
-   "mcap": 39457714.22,
-   "name": "Chip",
-   "net": "arbitrum",
-   "pool": "0x49340dbb8fb5ece2f9b594e77ab774e65725e9d8",
-   "price": 0.0197288571066836,
-   "rsi": 50.3,
+   "gecko_id": "just-buy-1-worth-of-this-coin",
+   "liq": 355609,
+   "mcap": 1394810.42404887,
+   "name": "just buy $1 worth of this coin",
+   "net": "solana",
+   "pool": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+   "price": 0.0013866953065411628,
+   "rsi": 54.3,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "CHIP",
-   "token": "0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+   "symbol": "$1",
+   "token": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x49340dbb8fb5ece2f9b594e77ab774e65725e9d8",
-   "vol24h": 1186299
-  },
-  {
-   "age_d": 89.9,
-   "atr": 0.0003765703330604604,
-   "bar_ts": 1798365600000,
-   "chain": "Base",
-   "chg24h": -5.856,
-   "chg7d": 2.2,
-   "close": 0.0110617076727445,
-   "ema20": 0.011186977507648967,
-   "ema50": 0.011629986363556975,
-   "fails": [],
-   "gecko_id": "doppler-finance",
-   "liq": 628469,
-   "mcap": 11065092.45,
-   "name": "Doppler Finance",
-   "net": "base",
-   "pool": "0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
-   "price": 0.0110625134311181,
-   "rsi": 45.7,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "XDP",
-   "token": "0x07b3d902783c3c12b077508c3b5c00113d1291d0",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/base/pools/0x2df380544b88adb3ad0a94100dcc45fd705aae2d",
-   "vol24h": 2695416
+   "url": "https://www.geckoterminal.com/solana/pools/HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez",
+   "vol24h": 1648345
   }
  ]
 }
