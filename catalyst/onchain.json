@@ -36,6 +36,13 @@
   {
    "chain": "Solana",
    "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "CLAUDIA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
@@ -44,9 +51,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "HEDWIG"
   },
   {
    "chain": "Solana",
@@ -76,14 +84,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "HEDWIG"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "JELLYT"
   },
   {
@@ -93,6 +93,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "1SOL"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "CRYPTOKOIN"
   },
   {
    "chain": "Solana",
@@ -115,14 +123,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "CRYPTOKOIN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "FREENET"
   },
   {
@@ -132,13 +132,6 @@
     "24h volume under $250k"
    ],
    "symbol": "ZOGE"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "NEET"
   },
   {
    "chain": "Solana",
@@ -157,6 +150,13 @@
    "symbol": "HAPPYFEET"
   },
   {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k"
+   ],
+   "symbol": "OPIUMBIRD"
+  },
+  {
    "chain": "Base",
    "fails": [
     "liquidity under $250k"
@@ -173,9 +173,16 @@
   {
    "chain": "Base",
    "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "DOGINME"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "no DEX candles"
    ],
-   "symbol": "SURPLUS"
+   "symbol": "BNKR"
   },
   {
    "chain": "Base",
@@ -183,13 +190,6 @@
     "24h volume under $250k"
    ],
    "symbol": "KTA"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "DOGINME"
   },
   {
    "chain": "Base",
@@ -203,7 +203,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "BNKR"
+   "symbol": "SURPLUS"
   },
   {
    "chain": "Base",
@@ -215,9 +215,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "24h volume under $250k"
    ],
-   "symbol": "OVPP"
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
@@ -229,16 +229,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "liquidity under $250k"
    ],
-   "symbol": "DRB"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "REPPO"
+   "symbol": "OVPP"
   },
   {
    "chain": "Base",
@@ -250,6 +243,13 @@
   {
    "chain": "Base",
    "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "REPPO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "no DEX candles"
    ],
    "symbol": "AERO"
@@ -257,10 +257,16 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
     "24h volume under $250k"
    ],
-   "symbol": "WOLF"
+   "symbol": "AERO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "MIGGLES"
   },
   {
    "chain": "Base",
@@ -268,13 +274,6 @@
     "no DEX candles"
    ],
    "symbol": "ANTS"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -301,27 +300,27 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798377625,
+ "updated": 1798381224,
  "watchlist": [
   {
    "age_d": 430.5,
-   "atr": 0.002110951587767269,
-   "bar_ts": 1798372800000,
+   "atr": 0.0020721630408149067,
+   "bar_ts": 1798376400000,
    "chain": "BSC",
-   "chg24h": -0.088,
-   "chg7d": 14.0,
-   "close": 0.0526555980138415,
-   "ema20": 0.05263670599117321,
-   "ema50": 0.051252552484677444,
+   "chg24h": 1.998,
+   "chg7d": 9.5,
+   "close": 0.051753763756972396,
+   "ema20": 0.05255261625528805,
+   "ema50": 0.05127221548943496,
    "fails": [],
    "gecko_id": "apro",
-   "liq": 769332,
-   "mcap": 17312728.8971067,
+   "liq": 764078,
+   "mcap": 17095127.4180464,
    "name": "APRO oracle Token",
    "net": "bsc",
    "pool": "0x0022f0dcd574a1e646250eebd086781823434504",
-   "price": 0.0519381861222397,
-   "rsi": 51.3,
+   "price": 0.0512727664888447,
+   "rsi": 47.1,
    "safety": "unknown",
    "safety_notes": [
     "safety not checked"
@@ -331,27 +330,27 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x0022f0dcd574a1e646250eebd086781823434504",
-   "vol24h": 3182194
+   "vol24h": 3083600
   },
   {
    "age_d": 102.5,
-   "atr": 573.1570934728815,
-   "bar_ts": 1798372800000,
+   "atr": 590.4273557419339,
+   "bar_ts": 1798376400000,
    "chain": "Ethereum",
-   "chg24h": 0.683,
-   "chg7d": 6.1,
-   "close": 49549.4325558731,
-   "ema20": 49448.44462177594,
-   "ema50": 49260.20674005083,
+   "chg24h": 0.004,
+   "chg7d": 5.0,
+   "close": 49503.67256899249,
+   "ema20": 49453.7044265729,
+   "ema50": 49269.79433310977,
    "fails": [],
    "gecko_id": "circle-wrapped-btc",
-   "liq": 5387885,
-   "mcap": 216458946.682637,
+   "liq": 5379650,
+   "mcap": 216005553.85055,
    "name": "Circle Wrapped Bitcoin",
    "net": "eth",
    "pool": "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "price": 49637.0757654035,
-   "rsi": 52.0,
+   "price": 49533.1064229359,
+   "rsi": 51.3,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "CIRBTC",
@@ -359,7 +358,7 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/eth/pools/0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
-   "vol24h": 1398034
+   "vol24h": 1496441
   }
  ]
 }
