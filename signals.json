@@ -41709,5 +41709,72 @@
   "trade_on": "On-chain spot (Base DEX)",
   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
   "chart": "charts/ELSA-DEX-base-0x29cc30f9-1798441200.png"
+ },
+ {
+  "dir": -1,
+  "entry": 0.001828,
+  "sl": 0.001891300713876648,
+  "sl0": 0.001891300713876648,
+  "R": 6.330071387664797e-05,
+  "tps": [
+   0.0016997586814064092,
+   0.001505758681406409,
+   0.001442457967529761
+  ],
+  "hits": 0,
+  "be_from": null,
+  "opened": 1798473600000,
+  "status": "open",
+  "closed": false,
+  "exit_price": null,
+  "result_r": null,
+  "lev": 1,
+  "id": "OFC-PERP-1798470000",
+  "kind": "TA",
+  "coin": "OFC",
+  "market": "PERP",
+  "bar_ts": 1798470000000,
+  "side": "SHORT",
+  "next_bar": 1798473600000,
+  "last": 0.001818,
+  "last_ts": 1798473661926,
+  "rsi": 39.1,
+  "atr": 2.5057876042726145e-05,
+  "result_pct": null,
+  "closed_at": null,
+  "move_pct": 0.55,
+  "score": 1,
+  "trade_on": "Perps 1x",
+  "market_reason": "shorts need perps; thin perp market, so 1x",
+  "setup": "BOS",
+  "reasons": [
+   "Chart: Break of structure: closed below the last swing low 0.00183, after a lower high",
+   "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+   "Next support 0.001696 (2.1R away, 4h swing/swing)",
+   "Stop 0.0018913 (structure); targets at the next 2 level(s)",
+   "OI +5% 24h with breakout",
+   "Track record: +2.5R on OFC in the last 45 days (backtest)"
+  ],
+  "w": [
+   0.25,
+   0.25,
+   0.5
+  ],
+  "strategy": "v4.1",
+  "levels": [
+   0.001502,
+   0.00168,
+   0.001696,
+   0.0018837834,
+   0.0020133325,
+   0.002077,
+   0.0021171,
+   0.00216,
+   0.002178,
+   0.002201
+  ],
+  "range_box": null,
+  "funding_pct": 0.005,
+  "chart": "charts/OFC-PERP-1798470000.png"
  }
 ]

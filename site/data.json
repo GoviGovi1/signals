@@ -621,6 +621,48 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/W-PERP-1798441200.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "OFC-PERP-1798470000",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Break of structure: closed below the last swing low 0.00183, after a lower high",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.001696 (2.1R away, 4h swing/swing)",
+    "Stop 0.0018913 (structure); targets at the next 2 level(s)",
+    "OI +5% 24h with breakout",
+    "Track record: +2.5R on OFC in the last 45 days (backtest)"
+   ],
+   "coin": "OFC",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.001828,
+   "sl0": 0.001891300713876648,
+   "sl": 0.001891300713876648,
+   "tps": [
+    0.0016997586814064092,
+    0.001505758681406409,
+    0.001442457967529761
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-28T16:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.001818,
+   "last_ts": "2026-12-28T16:01:01+00:00",
+   "move_pct": 0.55,
+   "closed": false,
+   "rsi": 39.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/OFC-PERP-1798470000.png",
+   "setup": "BOS"
   }
  ],
  "closed": [
@@ -5574,7 +5616,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 14
+  "open": 15
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9577,6 +9619,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "3e3e71759d240ee39008a7cbd78b8e6fc7d24c79b41116ae4b0614873bd3ec44",
- "generated": "2026-12-28T15:56:03+00:00"
+ "digest": "f228fcd2fb845da06cf4e7b8a5eb2c467465749dfbb44bdb7110cdec4eede14b",
+ "generated": "2026-12-28T16:03:48+00:00"
 }
