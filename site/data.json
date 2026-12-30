@@ -1,50 +1,6 @@
 {
  "open": [
   {
-   "id": "BIO-PERP-1798437600",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 0.8x volume",
-    "Timeframes: 1d up, 4h down, 4h structure mixed",
-    "Next support 0.011141 (3.0R away, swing/volume node)",
-    "Stop 0.012979 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.0% over 7d",
-    "OI +8% 24h with breakout",
-    "Track record: +7.1R on BIO in the last 45 days (backtest)"
-   ],
-   "coin": "BIO",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.01252,
-   "sl0": 0.012978955211996853,
-   "sl": 0.012978955211996853,
-   "tps": [
-    0.011175446640899764,
-    0.010831564498042621,
-    0.010209421640899764
-   ],
-   "lev": 1,
-   "funding_pct": 0.0128,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-28T07:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.01256,
-   "last_ts": "2026-12-30T06:55:28+00:00",
-   "move_pct": -0.32,
-   "closed": false,
-   "rsi": 38.8,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/BIO-PERP-1798437600.png",
-   "setup": "BREAKOUT20"
-  },
-  {
    "id": "BLUR-PERP-1798552800",
    "kind": "TA",
    "score": 1,
@@ -70,7 +26,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.037,
+   "funding_pct": 0.0395,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -78,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002627,
-   "last_ts": "2026-12-30T06:55:28+00:00",
-   "move_pct": -0.34,
+   "last": 0.002634,
+   "last_ts": "2026-12-30T07:00:36+00:00",
+   "move_pct": -0.61,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -124,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.17292,
-   "last_ts": "2026-12-30T06:55:28+00:00",
+   "last_ts": "2026-12-30T07:00:36+00:00",
    "move_pct": -0.72,
    "closed": false,
    "rsi": 63.1,
@@ -167,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10693,
-   "last_ts": "2026-12-30T06:55:28+00:00",
-   "move_pct": -0.74,
+   "last": 0.10656,
+   "last_ts": "2026-12-30T07:00:36+00:00",
+   "move_pct": -1.09,
    "closed": false,
    "rsi": 76.7,
    "trade_on": "Spot",
@@ -179,6 +135,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "BIO-PERP-1798437600",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 0.8x volume",
+    "Timeframes: 1d up, 4h down, 4h structure mixed",
+    "Next support 0.011141 (3.0R away, swing/volume node)",
+    "Stop 0.012979 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 5.0% over 7d",
+    "OI +8% 24h with breakout",
+    "Track record: +7.1R on BIO in the last 45 days (backtest)"
+   ],
+   "coin": "BIO",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.01252,
+   "sl0": 0.012978955211996853,
+   "sl": 0.012978955211996853,
+   "tps": [
+    0.011175446640899764,
+    0.010831564498042621,
+    0.010209421640899764
+   ],
+   "lev": 1,
+   "funding_pct": 0.0128,
+   "status": "expired",
+   "hits": 0,
+   "opened": "2026-12-28T07:00:00+00:00",
+   "closed_at": "2026-12-30T07:00:36+00:00",
+   "exit_price": 0.01256,
+   "result_r": -0.087,
+   "result_pct": -0.32,
+   "last": 0.01256,
+   "last_ts": "2026-12-30T07:00:36+00:00",
+   "move_pct": -0.32,
+   "closed": true,
+   "rsi": 38.8,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/BIO-PERP-1798437600.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "LPT-PERP-1798552800",
    "kind": "TA",
@@ -1912,7 +1912,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/BIGTIME-SPOT-HOT-20814.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2735,61 +2735,17 @@
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": null,
    "setup": "BREAKOUT20"
-  },
-  {
-   "id": "4-DEX-bsc-0x0a43fc31-1798178400",
-   "kind": "ONCHAIN",
-   "score": null,
-   "reasons": [
-    "Trending on BSC (GeckoTerminal), $1.5M volume 24h",
-    "Liquidity $918k, pool 450 days old",
-    "Safety: GoPlus had no data, be careful",
-    "Chart: 20-hour breakout above EMA50 on the DEX, RSI 74",
-    "Untested: no free history to backtest on-chain signals"
-   ],
-   "chain": "BSC",
-   "token": "0x0a43fc31a73013089df59194872ecae4cae14444",
-   "url": "https://www.geckoterminal.com/bsc/pools/0xf0a949d3d93b833c183a27ee067165b6f2c9625e",
-   "coin": "4",
-   "market": "DEX",
-   "side": "LONG",
-   "entry": 0.010806507201770099,
-   "sl0": 0.009924571686277337,
-   "sl": 0.009924571686277337,
-   "tps": [
-    0.01168844271726286,
-    0.012570378232755622,
-    0.013452313748248384
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-25T07:00:00+00:00",
-   "closed_at": "2026-12-25T09:05:39+00:00",
-   "exit_price": 0.009924571686277337,
-   "result_r": -1.0,
-   "result_pct": -8.16,
-   "last": 0.00993625633700878,
-   "last_ts": "2026-12-25T09:05:39+00:00",
-   "move_pct": -7.49,
-   "closed": true,
-   "rsi": 74.3,
-   "trade_on": "On-chain spot (BSC DEX)",
-   "market_reason": "not listed on OKX; buy on a DEX, small size, no leverage",
-   "chart": null,
-   "setup": null
   }
  ],
  "stats": {
   "all": {
-   "trades": 677,
+   "trades": 678,
    "wins": 293,
-   "losses": 384,
-   "win_rate": 43.3,
-   "total_r": 33.42,
+   "losses": 385,
+   "win_rate": 43.2,
+   "total_r": 33.34,
    "avg_r": 0.049,
-   "total_pct": 107.66
+   "total_pct": 107.34
   },
   "SPOT": {
    "trades": 223,
@@ -2801,13 +2757,13 @@
    "total_pct": -115.05
   },
   "PERP": {
-   "trades": 415,
+   "trades": 416,
    "wins": 200,
-   "losses": 215,
-   "win_rate": 48.2,
-   "total_r": 89.47,
-   "avg_r": 0.216,
-   "total_pct": 209.81
+   "losses": 216,
+   "win_rate": 48.1,
+   "total_r": 89.38,
+   "avg_r": 0.215,
+   "total_pct": 209.49
   },
   "DEX": {
    "trades": 39,
@@ -2838,13 +2794,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 446,
+    "trades": 447,
     "wins": 181,
-    "losses": 265,
-    "win_rate": 40.6,
-    "total_r": 34.3,
+    "losses": 266,
+    "win_rate": 40.5,
+    "total_r": 34.22,
     "avg_r": 0.077,
-    "total_pct": 116.6
+    "total_pct": 116.28
    }
   },
   "coins": {
@@ -3306,6 +3262,15 @@
     "total_r": 4.65,
     "avg_r": 1.163,
     "total_pct": 9.88
+   },
+   "BIO": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -0.09,
+    "avg_r": -0.087,
+    "total_pct": -0.32
    },
    "BLEND": {
     "trades": 2,
@@ -5171,7 +5136,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9149,6 +9114,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "48afdb286c8fcd8bf78cedddf98f7489f0f3d131c204f5a9366054f60cd97773",
- "generated": "2026-12-30T06:55:31+00:00"
+ "digest": "15cfb13aaeaa7538880bbc79dad4eea9bbbd39129b6057ad8c253598fbbb8b32",
+ "generated": "2026-12-30T07:01:11+00:00"
 }
