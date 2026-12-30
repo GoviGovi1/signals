@@ -27,7 +27,7 @@
     0.050117374238644756
    ],
    "lev": 1,
-   "funding_pct": 0.001,
+   "funding_pct": 0.0018,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-28T03:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06132,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": -0.16,
+   "last": 0.06146,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": -0.39,
    "closed": false,
    "rsi": 26.6,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03731,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": 1.71,
+   "last": 0.03737,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": 1.55,
    "closed": false,
    "rsi": 22.4,
    "trade_on": "Perps 1x",
@@ -116,7 +116,7 @@
     0.010209421640899764
    ],
    "lev": 1,
-   "funding_pct": -0.0042,
+   "funding_pct": -0.0034,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-28T07:00:00+00:00",
@@ -124,9 +124,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01241,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": 0.88,
+   "last": 0.01242,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": 0.8,
    "closed": false,
    "rsi": 38.8,
    "trade_on": "Perps 1x",
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.6562,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": -2.32,
+   "last": 0.6554,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": -2.2,
    "closed": false,
    "rsi": 38.0,
    "trade_on": "Perps 1x",
@@ -205,7 +205,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.0016,
+   "funding_pct": 0.0014,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00262,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": -0.08,
+   "last": 0.002617,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": 0.04,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17486,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": 0.39,
+   "last": 0.17436,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": 0.1,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
@@ -298,16 +298,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.334,
-   "last_ts": "2026-12-30T01:25:24+00:00",
-   "move_pct": 0.42,
+   "last": 3.323,
+   "last_ts": "2026-12-30T01:30:35+00:00",
+   "move_pct": 0.09,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
    "chart": "charts/BANANA-SPOT-HOT-20817.png",
    "setup": "HOT24"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "APR-PERP-HOT-20817",
    "kind": "HOT",
@@ -331,25 +333,23 @@
    ],
    "lev": 1,
    "funding_pct": 0.005,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-30T00:00:39+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.02497,
-   "last_ts": "2026-12-30T01:25:24+00:00",
+   "closed_at": "2026-12-30T01:30:35+00:00",
+   "exit_price": 0.02473883874783977,
+   "result_r": -1.0,
+   "result_pct": -5.4,
+   "last": 0.02484,
+   "last_ts": "2026-12-30T01:30:35+00:00",
    "move_pct": -4.51,
-   "closed": false,
+   "closed": true,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/APR-PERP-HOT-20817.png",
    "setup": "HOT24"
-  }
- ],
- "closed": [
+  },
   {
    "id": "CTC-SPOT-HOT-20817",
    "kind": "HOT",
@@ -2085,7 +2085,7 @@
    "rsi": 62.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/ATH-SPOT-1798088400.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2899,61 +2899,17 @@
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "AGLD-SPOT-1798088400",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 10-day range at 0.10753 (range 0.09339\u20130.10753) on 6.7x volume",
-    "Timeframes: 1d flat, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.1147 (2.8R away, 4h swing)",
-    "Stop 0.10557 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 1.6% over 7d",
-    "OI +4% 24h",
-    "Track record: +2.9R on AGLD in the last 45 days (backtest)"
-   ],
-   "coin": "AGLD",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.10832,
-   "sl0": 0.10589442844360496,
-   "sl": 0.10589442844360496,
-   "tps": [
-    0.11486858680962928,
-    0.12008447716984783,
-    0.12251004872624285
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-24T06:00:00+00:00",
-   "closed_at": "2026-12-24T10:40:28+00:00",
-   "exit_price": 0.10589442844360496,
-   "result_r": -1.0,
-   "result_pct": -2.24,
-   "last": 0.10585,
-   "last_ts": "2026-12-24T10:40:28+00:00",
-   "move_pct": -1.38,
-   "closed": true,
-   "rsi": 69.8,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 672,
+   "trades": 673,
    "wins": 290,
-   "losses": 382,
-   "win_rate": 43.2,
-   "total_r": 32.19,
-   "avg_r": 0.048,
-   "total_pct": 87.92
+   "losses": 383,
+   "win_rate": 43.1,
+   "total_r": 31.19,
+   "avg_r": 0.046,
+   "total_pct": 82.52
   },
   "SPOT": {
    "trades": 222,
@@ -2965,13 +2921,13 @@
    "total_pct": -142.05
   },
   "PERP": {
-   "trades": 411,
+   "trades": 412,
    "wins": 198,
-   "losses": 213,
-   "win_rate": 48.2,
-   "total_r": 90.49,
-   "avg_r": 0.22,
-   "total_pct": 217.07
+   "losses": 214,
+   "win_rate": 48.1,
+   "total_r": 89.49,
+   "avg_r": 0.217,
+   "total_pct": 211.67
   },
   "DEX": {
    "trades": 39,
@@ -2984,13 +2940,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 190,
+    "trades": 191,
     "wins": 91,
-    "losses": 99,
-    "win_rate": 47.9,
-    "total_r": 1.06,
-    "avg_r": 0.006,
-    "total_pct": -43.44
+    "losses": 100,
+    "win_rate": 47.6,
+    "total_r": 0.06,
+    "avg_r": 0.0,
+    "total_pct": -48.84
    },
    "ONCHAIN": {
     "trades": 39,
@@ -3220,13 +3176,13 @@
     "total_pct": -3.19
    },
    "APR": {
-    "trades": 2,
+    "trades": 3,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "win_rate": 0.0,
-    "total_r": -2.0,
+    "total_r": -3.0,
     "avg_r": -1.0,
-    "total_pct": -17.43
+    "total_pct": -22.83
    },
    "AR": {
     "trades": 1,
@@ -5326,7 +5282,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 7
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9290,6 +9246,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "f5f9d5f1a799a98ca0a918c897a6811ff8f5b75ab0698b1e40d0ad365d8d722f",
- "generated": "2026-12-30T01:25:28+00:00"
+ "digest": "9b8a692b38b0ea9a6b9c141de34dfd60dfc7d9b30094efe814b226caf3569b25",
+ "generated": "2026-12-30T01:30:39+00:00"
 }
