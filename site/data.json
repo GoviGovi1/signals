@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06303,
-   "last_ts": "2026-12-30T18:50:31+00:00",
+   "last_ts": "2026-12-30T18:55:27+00:00",
    "move_pct": 0.21,
    "closed": false,
    "rsi": 64.7,
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3903,
-   "last_ts": "2026-12-30T18:50:31+00:00",
-   "move_pct": -1.93,
+   "last": 0.3892,
+   "last_ts": "2026-12-30T18:55:27+00:00",
+   "move_pct": -2.21,
    "closed": false,
    "rsi": 68.5,
    "trade_on": "Spot",
@@ -126,7 +126,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.000922,
-   "last_ts": "2026-12-30T18:50:31+00:00",
+   "last_ts": "2026-12-30T18:55:27+00:00",
    "move_pct": -0.11,
    "closed": false,
    "rsi": 65.5,
@@ -134,7 +134,9 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/RSR-SPOT-1798617600.png",
    "setup": "RANGE_BREAK"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "XPL-SPOT-1798621200",
    "kind": "TA",
@@ -164,25 +166,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-30T10:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.02434,
-   "last_ts": "2026-12-30T18:50:31+00:00",
+   "closed_at": "2026-12-30T18:55:27+00:00",
+   "exit_price": 0.0243103363593875,
+   "result_r": -1.0,
+   "result_pct": -2.05,
+   "last": 0.02425,
+   "last_ts": "2026-12-30T18:55:27+00:00",
    "move_pct": -1.93,
-   "closed": false,
+   "closed": true,
    "rsi": 73.1,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/XPL-SPOT-1798621200.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "GMT-SPOT-1798624800",
    "kind": "TA",
@@ -1924,7 +1924,7 @@
    "rsi": 35.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/GRT-PERP-1798387200.png",
+   "chart": null,
    "setup": "RETEST"
   },
   {
@@ -2745,71 +2745,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "COAI-PERP-1798182000",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.1703 (range 0.1631\u20130.1703) on 0.2x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next resistance 0.17979 (2.6R away, 4h swing/swing)",
-    "Stop 0.16694 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 14.6% over 7d",
-    "OI +1% 24h",
-    "Sector: Artificial Intelligence +2.4% 7d (middle, #7 of 20)",
-    "Track record: +1.9R on COAI in the last 45 days (backtest)"
-   ],
-   "coin": "COAI",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.1705,
-   "sl0": 0.16694167339179575,
-   "sl": 0.16694167339179575,
-   "tps": [
-    0.1795215870428462,
-    0.18271004858130777,
-    0.18731883979009895
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-25T08:00:00+00:00",
-   "closed_at": "2026-12-25T15:15:44+00:00",
-   "exit_price": 0.16694167339179575,
-   "result_r": -1.0,
-   "result_pct": -2.09,
-   "last": 0.1672,
-   "last_ts": "2026-12-25T15:15:44+00:00",
-   "move_pct": -1.99,
-   "closed": true,
-   "rsi": 63.4,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 683,
+   "trades": 684,
    "wins": 293,
-   "losses": 390,
-   "win_rate": 42.9,
-   "total_r": 28.34,
-   "avg_r": 0.041,
-   "total_pct": 94.97
+   "losses": 391,
+   "win_rate": 42.8,
+   "total_r": 27.34,
+   "avg_r": 0.04,
+   "total_pct": 92.92
   },
   "SPOT": {
-   "trades": 227,
+   "trades": 228,
    "wins": 73,
-   "losses": 154,
-   "win_rate": 32.2,
-   "total_r": -56.86,
-   "avg_r": -0.25,
-   "total_pct": -123.87
+   "losses": 155,
+   "win_rate": 32.0,
+   "total_r": -57.86,
+   "avg_r": -0.254,
+   "total_pct": -125.92
   },
   "PERP": {
    "trades": 417,
@@ -2849,13 +2804,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 452,
+    "trades": 453,
     "wins": 181,
-    "losses": 271,
+    "losses": 272,
     "win_rate": 40.0,
-    "total_r": 29.22,
-    "avg_r": 0.065,
-    "total_pct": 103.91
+    "total_r": 28.22,
+    "avg_r": 0.062,
+    "total_pct": 101.86
    }
   },
   "coins": {
@@ -5083,13 +5038,13 @@
     "total_pct": -2.2
    },
    "XPL": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": 1.25,
-    "avg_r": 0.625,
-    "total_pct": 3.79
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": 0.25,
+    "avg_r": 0.083,
+    "total_pct": 1.74
    },
    "XRP": {
     "trades": 3,
@@ -5191,7 +5146,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8902,28 +8857,6 @@
     ]
    },
    {
-    "id": "layer-2",
-    "name": "Layer 2",
-    "chg7d": -0.07,
-    "top": [
-     "OKB",
-     "ARB",
-     "MNT",
-     "POL",
-     "STRK"
-    ],
-    "tracked": [
-     "STRK",
-     "OKB",
-     "ARB",
-     "OP",
-     "MAGIC",
-     "MEGA",
-     "AEVO",
-     "POL"
-    ]
-   },
-   {
     "id": "lending-borrowing",
     "name": "Lending Borrowing",
     "chg7d": -0.08,
@@ -8981,6 +8914,28 @@
      "FIL",
      "AR",
      "WAL"
+    ]
+   },
+   {
+    "id": "layer-2",
+    "name": "Layer 2",
+    "chg7d": -0.59,
+    "top": [
+     "OKB",
+     "ARB",
+     "MNT",
+     "POL",
+     "STRK"
+    ],
+    "tracked": [
+     "STRK",
+     "OKB",
+     "ARB",
+     "OP",
+     "MAGIC",
+     "MEGA",
+     "AEVO",
+     "POL"
     ]
    },
    {
@@ -9180,7 +9135,7 @@
   "updated": {
    "unlocks": 1798647629,
    "onchain": 1798654847,
-   "sectors": 1798656029,
+   "sectors": 1798656927,
    "listings": 1798655726,
    "fundamentals": 1798647629
   }
@@ -9219,6 +9174,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "4d393df11aa03fc8defb1961eb4aba011ce10b589b7d92ec207c19ba529aa6ea",
- "generated": "2026-12-30T18:50:35+00:00"
+ "digest": "3ddef2eb5693506a7d777a90e757135768f891b388b9c6b53bb4efdb76bfa5d8",
+ "generated": "2026-12-30T18:55:31+00:00"
 }
