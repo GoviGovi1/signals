@@ -48,14 +48,14 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "TROLL"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "TROLL"
   },
   {
    "chain": "Solana",
@@ -107,7 +107,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "CLANK"
+   "symbol": "2028"
   },
   {
    "chain": "Solana",
@@ -115,7 +115,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "2028"
+   "symbol": "CLANK"
   },
   {
    "chain": "Solana",
@@ -135,17 +135,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "mint authority on"
    ],
-   "symbol": "2027"
+   "symbol": "ZEC"
   },
   {
    "chain": "Solana",
    "fails": [
-    "mint authority on"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "ZEC"
+   "symbol": "2027"
   },
   {
    "chain": "Solana",
@@ -169,14 +169,14 @@
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "TRUST"
+   "symbol": "ICNT"
   },
   {
    "chain": "Base",
    "fails": [
     "liquidity under $250k"
    ],
-   "symbol": "ICNT"
+   "symbol": "TRUST"
   },
   {
    "chain": "Base",
@@ -300,63 +300,63 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798597226,
+ "updated": 1798600827,
  "watchlist": [
   {
-   "age_d": 567.5,
-   "atr": 0.000756245348932088,
-   "bar_ts": 1798592400000,
+   "age_d": 490.7,
+   "atr": 0.10499782904743139,
+   "bar_ts": 1798596000000,
    "chain": "BSC",
-   "chg24h": 7.376,
-   "chg7d": 10.7,
-   "close": 0.028556079999772496,
-   "ema20": 0.028756347228042482,
-   "ema50": 0.028530712089947542,
+   "chg24h": 0.966,
+   "chg7d": 0.5,
+   "close": 6.4127185401067,
+   "ema20": 6.365570248347763,
+   "ema50": 6.357343286770622,
+   "fails": [],
+   "gecko_id": "ark-3",
+   "liq": 58897674,
+   "mcap": 0.0,
+   "name": "ARK",
+   "net": "bsc",
+   "pool": "0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "price": 6.37805031063229,
+   "rsi": 57.1,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "ARK",
+   "token": "0xcae117ca6bc8a341d2e7207f30e180f0e5618b9d",
+   "trend_up": true,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xcaaf3c41a40103a23eeaa4bba468af3cf5b0e0d8",
+   "vol24h": 7263507
+  },
+  {
+   "age_d": 567.6,
+   "atr": 0.0007337383004741522,
+   "bar_ts": 1798596000000,
+   "chain": "BSC",
+   "chg24h": 7.93,
+   "chg7d": 10.1,
+   "close": 0.0283029255104441,
+   "ema20": 0.028713164206744305,
+   "ema50": 0.02852183543288439,
    "fails": [],
    "gecko_id": "meet48",
-   "liq": 1101765,
-   "mcap": 65168839.2178241,
+   "liq": 1093779,
+   "mcap": 64044267.1070205,
    "name": "MEET48 Token",
    "net": "bsc",
    "pool": "0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "price": 0.0286360434767236,
-   "rsi": 48.7,
+   "price": 0.0281311778249031,
+   "rsi": 46.0,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "IDOL",
    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "vol24h": 3873319
-  },
-  {
-   "age_d": 433.2,
-   "atr": 0.008609147648902088,
-   "bar_ts": 1798592400000,
-   "chain": "Ethereum",
-   "chg24h": -19.811,
-   "chg7d": -10.6,
-   "close": 0.329259194228334,
-   "ema20": 0.3445121511296344,
-   "ema50": 0.367188513979827,
-   "fails": [],
-   "gecko_id": "wrapped-frax",
-   "liq": 2106129,
-   "mcap": 18036117.5062973,
-   "name": "Wrapped Frax",
-   "net": "eth",
-   "pool": "0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
-   "price": 0.329396005231799,
-   "rsi": 34.4,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "WFRAX",
-   "token": "0x04acaf8d2865c0714f79da09645c13fd2888977f",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0x0fe046a9027d8ce9a909f0c93ea2ddcfd8090f87",
-   "vol24h": 7198401
+   "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
+   "vol24h": 3969632
   }
  ]
 }
