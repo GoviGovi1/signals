@@ -26,7 +26,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.0859,
+   "funding_pct": 0.0855,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002651,
-   "last_ts": "2026-12-30T07:55:26+00:00",
-   "move_pct": -1.26,
+   "last": 0.002655,
+   "last_ts": "2026-12-30T08:00:36+00:00",
+   "move_pct": -1.41,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17315,
-   "last_ts": "2026-12-30T07:55:26+00:00",
-   "move_pct": -0.59,
+   "last": 0.17322,
+   "last_ts": "2026-12-30T08:00:36+00:00",
+   "move_pct": -0.55,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
@@ -123,15 +123,60 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.106,
-   "last_ts": "2026-12-30T07:55:26+00:00",
-   "move_pct": -1.61,
+   "last": 0.10615,
+   "last_ts": "2026-12-30T08:00:36+00:00",
+   "move_pct": -1.47,
    "closed": false,
    "rsi": 76.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/AGLD-SPOT-1798603200.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "BREV-SPOT-1798614000",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke the 20-hour high on 0.7x volume",
+    "Timeframes: 1d up, 4h up, 4h structure lower highs/lows",
+    "Next resistance 0.068224 (2.7R away, 4h swing/swing)",
+    "Stop 0.06095 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 7.6% over 7d",
+    "OI +6% 24h with breakout",
+    "Sector: Zero Knowledge ZK +0.5% 7d (middle, #7 of 20)",
+    "Track record: +5.2R on BREV in the last 45 days (backtest)"
+   ],
+   "coin": "BREV",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.0629,
+   "sl0": 0.060921080143097384,
+   "sl": 0.060921080143097384,
+   "tps": [
+    0.06804334283225735,
+    0.07139745738130278,
+    0.0733763772382054
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-30T08:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.06284,
+   "last_ts": "2026-12-30T08:00:36+00:00",
+   "move_pct": -0.1,
+   "closed": false,
+   "rsi": 64.7,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/BREV-SPOT-1798614000.png",
+   "setup": "BREAKOUT20"
   }
  ],
  "closed": [
@@ -5136,7 +5181,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9114,6 +9159,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "d5a102130321386a124d7509af1ce65b126999b4789d53b882eace5a875869a9",
- "generated": "2026-12-30T07:55:29+00:00"
+ "digest": "8fc7fdaae0ce5eb69edeea33864cffef144379befb3903e5825842d3f5cad4ca",
+ "generated": "2026-12-30T08:01:15+00:00"
 }
