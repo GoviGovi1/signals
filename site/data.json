@@ -36,59 +36,13 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06275,
-   "last_ts": "2026-12-30T19:00:37+00:00",
+   "last_ts": "2026-12-30T19:05:27+00:00",
    "move_pct": -0.24,
    "closed": false,
    "rsi": 64.7,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/BREV-SPOT-1798614000.png",
-   "setup": "BREAKOUT20"
-  },
-  {
-   "id": "AERO-SPOT-1798617600",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke the 20-hour high on 1.0x volume",
-    "Timeframes: 1d flat, 4h up, 4h structure lower highs/lows",
-    "Next resistance 0.42242 (2.3R away, 4h swing/swing)",
-    "Stop 0.38788 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Stronger than BTC by 3.3% over 7d",
-    "OI +2% 24h",
-    "Fees -20% 7d",
-    "Sector: Exchange Based Tokens +1.1% 7d (leading, #5 of 20)",
-    "Track record: +2.0R on AERO in the last 45 days (backtest)"
-   ],
-   "coin": "AERO",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.398,
-   "sl0": 0.38768909817212305,
-   "sl": 0.38768909817212305,
-   "tps": [
-    0.4214345176215732,
-    0.4306848692036928,
-    0.44535249853568676
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-30T09:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.3887,
-   "last_ts": "2026-12-30T19:00:37+00:00",
-   "move_pct": -2.34,
-   "closed": false,
-   "rsi": 68.5,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/AERO-SPOT-1798617600.png",
    "setup": "BREAKOUT20"
   },
   {
@@ -125,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.000919,
-   "last_ts": "2026-12-30T19:00:37+00:00",
-   "move_pct": -0.43,
+   "last": 0.000918,
+   "last_ts": "2026-12-30T19:05:27+00:00",
+   "move_pct": -0.54,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -137,6 +91,52 @@
   }
  ],
  "closed": [
+  {
+   "id": "AERO-SPOT-1798617600",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke the 20-hour high on 1.0x volume",
+    "Timeframes: 1d flat, 4h up, 4h structure lower highs/lows",
+    "Next resistance 0.42242 (2.3R away, 4h swing/swing)",
+    "Stop 0.38788 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 3.3% over 7d",
+    "OI +2% 24h",
+    "Fees -20% 7d",
+    "Sector: Exchange Based Tokens +1.1% 7d (leading, #5 of 20)",
+    "Track record: +2.0R on AERO in the last 45 days (backtest)"
+   ],
+   "coin": "AERO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.398,
+   "sl0": 0.38768909817212305,
+   "sl": 0.38768909817212305,
+   "tps": [
+    0.4214345176215732,
+    0.4306848692036928,
+    0.44535249853568676
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-30T09:00:00+00:00",
+   "closed_at": "2026-12-30T19:05:27+00:00",
+   "exit_price": 0.38768909817212305,
+   "result_r": -1.0,
+   "result_pct": -2.59,
+   "last": 0.3874,
+   "last_ts": "2026-12-30T19:05:27+00:00",
+   "move_pct": -2.34,
+   "closed": true,
+   "rsi": 68.5,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/AERO-SPOT-1798617600.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "XPL-SPOT-1798621200",
    "kind": "TA",
@@ -1879,7 +1879,7 @@
    "rsi": 33.3,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/LPT-PERP-1798376400.png",
+   "chart": null,
    "setup": "BREAKOUT20"
   },
   {
@@ -2701,70 +2701,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RETEST"
-  },
-  {
-   "id": "ETHW-SPOT-1798182000",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke out of a 7-day range at 0.1355 (range 0.123\u20130.1355) on 1.4x volume",
-    "Timeframes: 1d flat, 4h down, 4h structure mixed",
-    "Next resistance 0.1454 (3.3R away, 4h swing)",
-    "Stop 0.1346 (below the breakout level); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 4.1% over 7d",
-    "OI +10% 24h with breakout",
-    "Track record: +6.8R on ETHW in the last 45 days (backtest)"
-   ],
-   "coin": "ETHW",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.1375,
-   "sl0": 0.13499222542036443,
-   "sl": 0.13499222542036443,
-   "tps": [
-    0.1455984392872574,
-    0.1495098178430561,
-    0.15096404833175048
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-25T08:00:00+00:00",
-   "closed_at": "2026-12-25T15:15:44+00:00",
-   "exit_price": 0.13499222542036443,
-   "result_r": -1.0,
-   "result_pct": -1.82,
-   "last": 0.1349,
-   "last_ts": "2026-12-25T15:15:44+00:00",
-   "move_pct": -1.53,
-   "closed": true,
-   "rsi": 68.9,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 684,
+   "trades": 685,
    "wins": 293,
-   "losses": 391,
+   "losses": 392,
    "win_rate": 42.8,
-   "total_r": 27.34,
-   "avg_r": 0.04,
-   "total_pct": 92.92
+   "total_r": 26.34,
+   "avg_r": 0.038,
+   "total_pct": 90.33
   },
   "SPOT": {
-   "trades": 228,
+   "trades": 229,
    "wins": 73,
-   "losses": 155,
-   "win_rate": 32.0,
-   "total_r": -57.86,
-   "avg_r": -0.254,
-   "total_pct": -125.92
+   "losses": 156,
+   "win_rate": 31.9,
+   "total_r": -58.86,
+   "avg_r": -0.257,
+   "total_pct": -128.51
   },
   "PERP": {
    "trades": 417,
@@ -2804,13 +2760,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 453,
+    "trades": 454,
     "wins": 181,
-    "losses": 272,
-    "win_rate": 40.0,
-    "total_r": 28.22,
-    "avg_r": 0.062,
-    "total_pct": 101.86
+    "losses": 273,
+    "win_rate": 39.9,
+    "total_r": 27.22,
+    "avg_r": 0.06,
+    "total_pct": 99.27
    }
   },
   "coins": {
@@ -2905,13 +2861,13 @@
     "total_pct": -2.79
    },
    "AERO": {
-    "trades": 6,
+    "trades": 7,
     "wins": 3,
-    "losses": 3,
-    "win_rate": 50.0,
-    "total_r": 0.07,
-    "avg_r": 0.012,
-    "total_pct": -0.12
+    "losses": 4,
+    "win_rate": 42.9,
+    "total_r": -0.93,
+    "avg_r": -0.133,
+    "total_pct": -2.71
    },
    "AEVO": {
     "trades": 3,
@@ -5146,7 +5102,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 2
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9174,6 +9130,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "acb6ea6022a049ec51869578a45eb357fe4276570418ad746586013a119dda90",
- "generated": "2026-12-30T19:01:11+00:00"
+ "digest": "e4fb9cfb79af3a6f3ec392573715dda6ed45b36d10a3cc0812811a49afd25459",
+ "generated": "2026-12-30T19:05:32+00:00"
 }
