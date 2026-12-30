@@ -27,7 +27,7 @@
     0.050117374238644756
    ],
    "lev": 1,
-   "funding_pct": 0.0029,
+   "funding_pct": 0.003,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-28T03:00:00+00:00",
@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06129,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": -0.11,
+   "last": 0.06125,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": -0.05,
    "closed": false,
    "rsi": 26.6,
    "trade_on": "Perps 1x",
@@ -80,9 +80,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.03725,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": 1.87,
+   "last": 0.03723,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": 1.92,
    "closed": false,
    "rsi": 22.4,
    "trade_on": "Perps 1x",
@@ -116,7 +116,7 @@
     0.010209421640899764
    ],
    "lev": 1,
-   "funding_pct": -0.0052,
+   "funding_pct": -0.0039,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-28T07:00:00+00:00",
@@ -125,7 +125,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.01236,
-   "last_ts": "2026-12-30T00:45:27+00:00",
+   "last_ts": "2026-12-30T00:50:25+00:00",
    "move_pct": 1.28,
    "closed": false,
    "rsi": 38.8,
@@ -169,9 +169,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.6533,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": -1.87,
+   "last": 0.653,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": -1.82,
    "closed": false,
    "rsi": 38.0,
    "trade_on": "Perps 1x",
@@ -213,9 +213,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002619,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": -0.04,
+   "last": 0.002621,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": -0.11,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -258,9 +258,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17541,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": 0.71,
+   "last": 0.17513,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": 0.55,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
@@ -298,9 +298,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 3.293,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": -0.81,
+   "last": 3.295,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": -0.75,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -330,7 +330,7 @@
     0.030383483756480697
    ],
    "lev": 1,
-   "funding_pct": 0.005,
+   "funding_pct": 0.0055,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-30T00:00:39+00:00",
@@ -338,14 +338,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02524,
-   "last_ts": "2026-12-30T00:45:27+00:00",
-   "move_pct": -3.48,
+   "last": 0.02535,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": -3.06,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/APR-PERP-HOT-20817.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "CTC-SPOT-HOT-20817",
+   "kind": "HOT",
+   "score": 387.08,
+   "reasons": [
+    "24h hot mover +20% with volume spike (3.2x the prior 3 days)",
+    "24h volume $1.2M on the OKX spot book, listed 2161 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.055202 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "CTC",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.06273,
+   "sl0": 0.0552024,
+   "sl": 0.0552024,
+   "tps": [
+    0.07025759999999999,
+    0.0777852,
+    0.0853128
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-30T00:50:25+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.09462,
+   "last_ts": "2026-12-30T00:50:25+00:00",
+   "move_pct": 50.84,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "only spot is listed",
+   "chart": "charts/CTC-SPOT-HOT-20817.png",
    "setup": "HOT24"
   }
  ],
@@ -5326,7 +5366,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 8
+  "open": 9
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8834,21 +8874,6 @@
     ]
    },
    {
-    "id": "privacy-coins",
-    "name": "Privacy Coins",
-    "chg7d": -0.18,
-    "top": [
-     "ZEC",
-     "XMR",
-     "DCR",
-     "MWC",
-     "ZANO"
-    ],
-    "tracked": [
-     "ZEC"
-    ]
-   },
-   {
     "id": "ai-agents",
     "name": "AI Agents",
     "chg7d": -0.3,
@@ -9081,6 +9106,21 @@
     ]
    },
    {
+    "id": "privacy-coins",
+    "name": "Privacy Coins",
+    "chg7d": -2.73,
+    "top": [
+     "ZEC",
+     "XMR",
+     "DCR",
+     "MWC",
+     "ZANO"
+    ],
+    "tracked": [
+     "ZEC"
+    ]
+   },
+   {
     "id": "decentralized-perpetuals",
     "name": "Decentralized Perpetuals",
     "chg7d": -4.0,
@@ -9272,7 +9312,7 @@
   "updated": {
    "unlocks": 1798582531,
    "onchain": 1798590031,
-   "sectors": 1798590930,
+   "sectors": 1798591825,
    "listings": 1798588244,
    "fundamentals": 1798582532
   }
@@ -9311,6 +9351,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "eb912e01a7854a2f5e11b388f0aeb8877db7791f94f7b99ff2580514d87bbc80",
- "generated": "2026-12-30T00:45:30+00:00"
+ "digest": "ea53fb164a4a6f05c29bf57e3181d19a59e07ae25e9901041ace8d939df3febb",
+ "generated": "2026-12-30T00:50:31+00:00"
 }
