@@ -26,7 +26,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.0686,
+   "funding_pct": 0.0693,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002646,
-   "last_ts": "2026-12-30T08:55:39+00:00",
-   "move_pct": -1.07,
+   "last": 0.002655,
+   "last_ts": "2026-12-30T09:00:53+00:00",
+   "move_pct": -1.41,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17333,
-   "last_ts": "2026-12-30T08:55:39+00:00",
-   "move_pct": -0.49,
+   "last": 0.1732,
+   "last_ts": "2026-12-30T09:00:53+00:00",
+   "move_pct": -0.56,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
@@ -124,7 +124,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.10651,
-   "last_ts": "2026-12-30T08:55:39+00:00",
+   "last_ts": "2026-12-30T09:00:53+00:00",
    "move_pct": -1.13,
    "closed": false,
    "rsi": 76.7,
@@ -169,7 +169,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06281,
-   "last_ts": "2026-12-30T08:55:39+00:00",
+   "last_ts": "2026-12-30T09:00:53+00:00",
    "move_pct": -0.14,
    "closed": false,
    "rsi": 64.7,
@@ -177,6 +177,96 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/BREV-SPOT-1798614000.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "AERO-SPOT-1798617600",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke the 20-hour high on 1.0x volume",
+    "Timeframes: 1d flat, 4h up, 4h structure lower highs/lows",
+    "Next resistance 0.42242 (2.3R away, 4h swing/swing)",
+    "Stop 0.38788 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 3.3% over 7d",
+    "OI +2% 24h",
+    "Fees -20% 7d",
+    "Sector: Exchange Based Tokens +1.1% 7d (leading, #5 of 20)",
+    "Track record: +2.0R on AERO in the last 45 days (backtest)"
+   ],
+   "coin": "AERO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.398,
+   "sl0": 0.38768909817212305,
+   "sl": 0.38768909817212305,
+   "tps": [
+    0.4214345176215732,
+    0.4306848692036928,
+    0.44535249853568676
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-30T09:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.4009,
+   "last_ts": "2026-12-30T09:00:53+00:00",
+   "move_pct": 0.73,
+   "closed": false,
+   "rsi": 68.5,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/AERO-SPOT-1798617600.png",
+   "setup": "BREAKOUT20"
+  },
+  {
+   "id": "RSR-SPOT-1798617600",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.0009253 (range 0.0008827\u20130.0009253) on 0.9x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 0.00098274 (2.5R away, 4h swing/swing/volume node)",
+    "Stop 0.00090759 (structure); targets at the next 1 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 8.2% over 7d",
+    "OI +4% 24h",
+    "Track record: +0.8R on RSR in the last 45 days (backtest)"
+   ],
+   "coin": "RSR",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.000923,
+   "sl0": 0.0009017290520593825,
+   "sl": 0.0009017290520593825,
+   "tps": [
+    0.0009749100097143414,
+    0.0009961809576549587,
+    0.0010174519055955763
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-30T09:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.00093,
+   "last_ts": "2026-12-30T09:00:53+00:00",
+   "move_pct": 0.76,
+   "closed": false,
+   "rsi": 65.5,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/RSR-SPOT-1798617600.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
@@ -5181,7 +5271,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9159,6 +9249,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "39847ae10273d9f379648462e89d40d3a077c80b4a70565e6699a6c669642e67",
- "generated": "2026-12-30T08:55:43+00:00"
+ "digest": "e89bf1cbce3af285e9fe8f2f193c1e55ab278fd30048deca563af011d469c3dc",
+ "generated": "2026-12-30T09:01:42+00:00"
 }
