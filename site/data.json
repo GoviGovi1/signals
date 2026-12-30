@@ -1,51 +1,6 @@
 {
  "open": [
   {
-   "id": "PYTH-PERP-1798430400",
-   "kind": "TA",
-   "score": -1,
-   "reasons": [
-    "Chart: Broke down from a 7-day range at 0.0381 (range 0.0381\u20130.04316) on 1.0x volume",
-    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
-    "Next support 0.03566 (2.2R away, 4h swing)",
-    "Stop 0.039001 (2 ATR); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 17.0% over 7d",
-    "OI +2% 24h",
-    "Sector: Oracle +2.0% 7d (leading, #1 of 20)",
-    "Track record: +3.0R on PYTH in the last 45 days (backtest)"
-   ],
-   "coin": "PYTH",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.03796,
-   "sl0": 0.03900084459565298,
-   "sl": 0.03900084459565298,
-   "tps": [
-    0.03573806334467397,
-    0.03353806334467397,
-    0.03249721874902099
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-28T05:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.03706,
-   "last_ts": "2026-12-30T04:55:25+00:00",
-   "move_pct": 2.37,
-   "closed": false,
-   "rsi": 22.4,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/PYTH-PERP-1798430400.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
    "id": "BIO-PERP-1798437600",
    "kind": "TA",
    "score": 1,
@@ -79,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01229,
-   "last_ts": "2026-12-30T04:55:25+00:00",
-   "move_pct": 1.84,
+   "last": 0.01231,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": 1.68,
    "closed": false,
    "rsi": 38.8,
    "trade_on": "Perps 1x",
@@ -124,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.6542,
-   "last_ts": "2026-12-30T04:55:25+00:00",
-   "move_pct": -2.01,
+   "last": 0.6539,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": -1.96,
    "closed": false,
    "rsi": 38.0,
    "trade_on": "Perps 1x",
@@ -160,7 +115,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.005,
+   "funding_pct": 0.0058,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -168,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002601,
-   "last_ts": "2026-12-30T04:55:25+00:00",
-   "move_pct": 0.65,
+   "last": 0.0026,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": 0.69,
    "closed": false,
    "rsi": 34.7,
    "trade_on": "Perps 1x",
@@ -213,18 +168,107 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17517,
-   "last_ts": "2026-12-30T04:55:25+00:00",
-   "move_pct": 0.57,
+   "last": 0.17523,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": 0.6,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/ALLO-SPOT-1798585200.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "AGLD-SPOT-1798603200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 2-day range at 0.10586 (range 0.09904\u20130.10586) on 0.6x volume",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.11338 (2.1R away, 4h swing/swing)",
+    "Stop 0.10501 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Stronger than BTC by 4.0% over 7d",
+    "OI +20% 24h with breakout",
+    "Track record: +1.8R on AGLD in the last 45 days (backtest)"
+   ],
+   "coin": "AGLD",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.10773,
+   "sl0": 0.10504250741235645,
+   "sl": 0.10504250741235645,
+   "tps": [
+    0.11319983715949579,
+    0.11972165331548465,
+    0.1224091459031282
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-30T05:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.108,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": 0.25,
+   "closed": false,
+   "rsi": 76.7,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/AGLD-SPOT-1798603200.png",
+   "setup": "RANGE_BREAK"
   }
  ],
  "closed": [
+  {
+   "id": "PYTH-PERP-1798430400",
+   "kind": "TA",
+   "score": -1,
+   "reasons": [
+    "Chart: Broke down from a 7-day range at 0.0381 (range 0.0381\u20130.04316) on 1.0x volume",
+    "Timeframes: 1d down, 4h down, 4h structure lower highs/lows",
+    "Next support 0.03566 (2.2R away, 4h swing)",
+    "Stop 0.039001 (2 ATR); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 17.0% over 7d",
+    "OI +2% 24h",
+    "Sector: Oracle +2.0% 7d (leading, #1 of 20)",
+    "Track record: +3.0R on PYTH in the last 45 days (backtest)"
+   ],
+   "coin": "PYTH",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.03796,
+   "sl0": 0.03900084459565298,
+   "sl": 0.03900084459565298,
+   "tps": [
+    0.03573806334467397,
+    0.03353806334467397,
+    0.03249721874902099
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "expired",
+   "hits": 0,
+   "opened": "2026-12-28T05:00:00+00:00",
+   "closed_at": "2026-12-30T05:00:36+00:00",
+   "exit_price": 0.03697,
+   "result_r": 0.951,
+   "result_pct": 2.61,
+   "last": 0.03697,
+   "last_ts": "2026-12-30T05:00:36+00:00",
+   "move_pct": 2.37,
+   "closed": true,
+   "rsi": 22.4,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/PYTH-PERP-1798430400.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "BANANA-SPOT-HOT-20817",
    "kind": "HOT",
@@ -1954,7 +1998,7 @@
    "rsi": 64.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/CRV-SPOT-1798290000.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2779,57 +2823,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "BABY-SPOT-HOT-20811",
-   "kind": "HOT",
-   "score": 669.64,
-   "reasons": [
-    "24h hot mover +23% with volume spike (4.9x the prior 3 days)",
-    "24h volume $1.1M on the OKX spot book, listed 623 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0053203 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "BABY",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.00566,
-   "sl0": 0.005320264768484697,
-   "sl": 0.005320264768484697,
-   "tps": [
-    0.005999735231515303,
-    0.006339470463030606,
-    0.006679205694545909
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-24T15:00:37+00:00",
-   "closed_at": "2026-12-24T16:00:38+00:00",
-   "exit_price": 0.005320264768484697,
-   "result_r": -1.0,
-   "result_pct": -6.0,
-   "last": 0.0052,
-   "last_ts": "2026-12-24T16:00:38+00:00",
-   "move_pct": -5.46,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 675,
-   "wins": 292,
+   "trades": 676,
+   "wins": 293,
    "losses": 383,
    "win_rate": 43.3,
-   "total_r": 33.47,
-   "avg_r": 0.05,
-   "total_pct": 109.63
+   "total_r": 34.42,
+   "avg_r": 0.051,
+   "total_pct": 112.24
   },
   "SPOT": {
    "trades": 223,
@@ -2841,13 +2845,13 @@
    "total_pct": -115.05
   },
   "PERP": {
-   "trades": 413,
-   "wins": 199,
+   "trades": 414,
+   "wins": 200,
    "losses": 214,
-   "win_rate": 48.2,
-   "total_r": 89.52,
-   "avg_r": 0.217,
-   "total_pct": 211.78
+   "win_rate": 48.3,
+   "total_r": 90.47,
+   "avg_r": 0.219,
+   "total_pct": 214.39
   },
   "DEX": {
    "trades": 39,
@@ -2878,13 +2882,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 444,
-    "wins": 180,
+    "trades": 445,
+    "wins": 181,
     "losses": 264,
-    "win_rate": 40.5,
-    "total_r": 34.35,
-    "avg_r": 0.077,
-    "total_pct": 118.57
+    "win_rate": 40.7,
+    "total_r": 35.3,
+    "avg_r": 0.079,
+    "total_pct": 121.18
    }
   },
   "coins": {
@@ -4581,13 +4585,13 @@
     "total_pct": -4.09
    },
    "PYTH": {
-    "trades": 5,
-    "wins": 1,
+    "trades": 6,
+    "wins": 2,
     "losses": 4,
-    "win_rate": 20.0,
-    "total_r": -1.75,
-    "avg_r": -0.35,
-    "total_pct": -0.8
+    "win_rate": 33.3,
+    "total_r": -0.8,
+    "avg_r": -0.133,
+    "total_pct": 1.81
    },
    "QUANT": {
     "trades": 2,
@@ -9210,6 +9214,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "070a77c17ef1ea45e1c831e07cc5f4f313195f4fb075bf6e25ee9d7f3fe03438",
- "generated": "2026-12-30T04:55:27+00:00"
+ "digest": "0f437d8aa87f2ab9f7d7d394dea7fed34d746fad970926a73605cbd66381764c",
+ "generated": "2026-12-30T05:01:11+00:00"
 }
