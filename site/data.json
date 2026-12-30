@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06236,
-   "last_ts": "2026-12-30T17:00:38+00:00",
-   "move_pct": -0.86,
+   "last": 0.06212,
+   "last_ts": "2026-12-30T17:05:29+00:00",
+   "move_pct": -1.24,
    "closed": false,
    "rsi": 64.7,
    "trade_on": "Spot",
@@ -81,9 +81,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.3953,
-   "last_ts": "2026-12-30T17:00:38+00:00",
-   "move_pct": -0.68,
+   "last": 0.3955,
+   "last_ts": "2026-12-30T17:05:29+00:00",
+   "move_pct": -0.63,
    "closed": false,
    "rsi": 68.5,
    "trade_on": "Spot",
@@ -125,9 +125,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00093,
-   "last_ts": "2026-12-30T17:00:38+00:00",
-   "move_pct": 0.76,
+   "last": 0.000928,
+   "last_ts": "2026-12-30T17:05:29+00:00",
+   "move_pct": 0.54,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -171,9 +171,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02512,
-   "last_ts": "2026-12-30T17:00:38+00:00",
-   "move_pct": 1.21,
+   "last": 0.02493,
+   "last_ts": "2026-12-30T17:05:29+00:00",
+   "move_pct": 0.44,
    "closed": false,
    "rsi": 73.1,
    "trade_on": "Spot",
@@ -216,16 +216,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0043,
-   "last_ts": "2026-12-30T17:00:38+00:00",
-   "move_pct": -0.21,
+   "last": 0.004275,
+   "last_ts": "2026-12-30T17:05:29+00:00",
+   "move_pct": -0.79,
    "closed": false,
    "rsi": 66.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/GMT-SPOT-1798624800.png",
    "setup": "RANGE_BREAK"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "OP-SPOT-1798628400",
    "kind": "TA",
@@ -254,25 +256,23 @@
    ],
    "lev": null,
    "funding_pct": null,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-30T12:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.06419,
-   "last_ts": "2026-12-30T17:00:38+00:00",
+   "closed_at": "2026-12-30T17:05:29+00:00",
+   "exit_price": 0.06401127400294955,
+   "result_r": -1.0,
+   "result_pct": -2.09,
+   "last": 0.06408,
+   "last_ts": "2026-12-30T17:05:29+00:00",
    "move_pct": -1.82,
-   "closed": false,
+   "closed": true,
    "rsi": 77.9,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/OP-SPOT-1798628400.png",
    "setup": "RANGE_BREAK"
-  }
- ],
- "closed": [
+  },
   {
    "id": "AGLD-SPOT-1798603200",
    "kind": "TA",
@@ -2013,7 +2013,7 @@
    "rsi": 67.6,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/TRX-SPOT-1798362000.png",
+   "chart": null,
    "setup": "RANGE_BREAK"
   },
   {
@@ -2836,71 +2836,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "TRIA-PERP-1798027200",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Break of structure: closed above the last swing high 0.002254, after a higher low",
-    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
-    "Next resistance 0.0025278 (3.7R away, 4h swing/swing)",
-    "Stop 0.0022088 (2 ATR); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 10.2% over 7d",
-    "OI +14% 24h with breakout",
-    "funding +0.189%/8h: longs crowded",
-    "Track record: +2.2R on TRIA in the last 45 days (backtest)"
-   ],
-   "coin": "TRIA",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.002276,
-   "sl0": 0.002208834275103662,
-   "sl": 0.002208834275103662,
-   "tps": [
-    0.002522712570632775,
-    0.002582962570632775,
-    0.0026469625706327746
-   ],
-   "lev": 1,
-   "funding_pct": 0.0803,
-   "status": "expired",
-   "hits": 0,
-   "opened": "2026-12-23T13:00:00+00:00",
-   "closed_at": "2026-12-25T13:00:40+00:00",
-   "exit_price": 0.002408,
-   "result_r": 1.965,
-   "result_pct": 5.8,
-   "last": 0.002408,
-   "last_ts": "2026-12-25T13:00:40+00:00",
-   "move_pct": 5.89,
-   "closed": true,
-   "rsi": 65.4,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "BOS"
   }
  ],
  "stats": {
   "all": {
-   "trades": 681,
+   "trades": 682,
    "wins": 293,
-   "losses": 388,
+   "losses": 389,
    "win_rate": 43.0,
-   "total_r": 30.34,
-   "avg_r": 0.045,
-   "total_pct": 98.64
+   "total_r": 29.34,
+   "avg_r": 0.043,
+   "total_pct": 96.55
   },
   "SPOT": {
-   "trades": 225,
+   "trades": 226,
    "wins": 73,
-   "losses": 152,
-   "win_rate": 32.4,
-   "total_r": -54.86,
-   "avg_r": -0.244,
-   "total_pct": -120.2
+   "losses": 153,
+   "win_rate": 32.3,
+   "total_r": -55.86,
+   "avg_r": -0.247,
+   "total_pct": -122.29
   },
   "PERP": {
    "trades": 417,
@@ -2940,13 +2895,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 450,
+    "trades": 451,
     "wins": 181,
-    "losses": 269,
-    "win_rate": 40.2,
-    "total_r": 31.22,
-    "avg_r": 0.069,
-    "total_pct": 107.58
+    "losses": 270,
+    "win_rate": 40.1,
+    "total_r": 30.22,
+    "avg_r": 0.067,
+    "total_pct": 105.49
    }
   },
   "coins": {
@@ -4481,13 +4436,13 @@
     "total_pct": 14.14
    },
    "OP": {
-    "trades": 2,
+    "trades": 3,
     "wins": 1,
-    "losses": 1,
-    "win_rate": 50.0,
-    "total_r": -0.97,
-    "avg_r": -0.485,
-    "total_pct": -4.59
+    "losses": 2,
+    "win_rate": 33.3,
+    "total_r": -1.97,
+    "avg_r": -0.657,
+    "total_pct": -6.68
    },
    "OPG": {
     "trades": 2,
@@ -5282,7 +5237,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 6
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9310,6 +9265,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "e221dfe95f8184a7ab6d95ea78ced509605dcf5bcf184f40c6aa8c3c75a303cd",
- "generated": "2026-12-30T17:01:11+00:00"
+ "digest": "8c99f060d4795dbd4a750077ec02a206ec91015d2a90e7e0ee3a9d6f8e738407",
+ "generated": "2026-12-30T17:05:34+00:00"
 }
