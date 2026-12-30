@@ -26,7 +26,7 @@
     0.010209421640899764
    ],
    "lev": 1,
-   "funding_pct": 0.0137,
+   "funding_pct": 0.0147,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-28T07:00:00+00:00",
@@ -34,9 +34,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.01264,
-   "last_ts": "2026-12-30T06:21:27+00:00",
-   "move_pct": -0.96,
+   "last": 0.0126,
+   "last_ts": "2026-12-30T06:25:25+00:00",
+   "move_pct": -0.64,
    "closed": false,
    "rsi": 38.8,
    "trade_on": "Perps 1x",
@@ -70,7 +70,7 @@
     0.0023392489837782402
    ],
    "lev": 1,
-   "funding_pct": 0.0332,
+   "funding_pct": 0.0329,
    "status": "open",
    "hits": 0,
    "opened": "2026-12-29T15:00:00+00:00",
@@ -79,7 +79,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.002636,
-   "last_ts": "2026-12-30T06:21:27+00:00",
+   "last_ts": "2026-12-30T06:25:25+00:00",
    "move_pct": -0.69,
    "closed": false,
    "rsi": 34.7,
@@ -123,9 +123,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.17452,
-   "last_ts": "2026-12-30T06:21:27+00:00",
-   "move_pct": 0.2,
+   "last": 0.17462,
+   "last_ts": "2026-12-30T06:25:25+00:00",
+   "move_pct": 0.25,
    "closed": false,
    "rsi": 63.1,
    "trade_on": "Spot",
@@ -168,7 +168,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.10793,
-   "last_ts": "2026-12-30T06:21:27+00:00",
+   "last_ts": "2026-12-30T06:25:25+00:00",
    "move_pct": 0.19,
    "closed": false,
    "rsi": 76.7,
@@ -8529,6 +8529,28 @@
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
+    "id": "oracle",
+    "name": "Oracle",
+    "chg7d": 2.62,
+    "top": [
+     "LINK",
+     "PYTH",
+     "WIN",
+     "RED",
+     "TRB"
+    ],
+    "tracked": [
+     "LINK",
+     "PYTH",
+     "AT",
+     "BAND",
+     "TRB",
+     "API3",
+     "UMA",
+     "ZKP"
+    ]
+   },
+   {
     "id": "ai-agents",
     "name": "AI Agents",
     "chg7d": 1.5,
@@ -8736,28 +8758,6 @@
      "MMT",
      "ZRX",
      "PENDLE"
-    ]
-   },
-   {
-    "id": "oracle",
-    "name": "Oracle",
-    "chg7d": -0.21,
-    "top": [
-     "LINK",
-     "PYTH",
-     "WIN",
-     "RED",
-     "TRB"
-    ],
-    "tracked": [
-     "LINK",
-     "PYTH",
-     "AT",
-     "BAND",
-     "TRB",
-     "API3",
-     "UMA",
-     "ZKP"
     ]
    },
    {
@@ -9110,7 +9110,7 @@
   "updated": {
    "unlocks": 1798604143,
    "onchain": 1798611628,
-   "sectors": 1798611029,
+   "sectors": 1798611925,
    "listings": 1798610729,
    "fundamentals": 1798604143
   }
@@ -9149,6 +9149,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "d5c5891c3435797cc668b1b8dcf6f214fc3d9dcc1325846c7b5b26585cc44053",
- "generated": "2026-12-30T06:21:30+00:00"
+ "digest": "bd9d6ff59b8b0c946ec1879ebedea5e92caac37b8dec2d075304b7b33333debd",
+ "generated": "2026-12-30T06:25:28+00:00"
 }
