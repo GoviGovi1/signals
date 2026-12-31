@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06485,
-   "last_ts": "2026-12-31T00:00:39+00:00",
-   "move_pct": 3.1,
+   "last": 0.06466,
+   "last_ts": "2026-12-31T00:05:24+00:00",
+   "move_pct": 2.8,
    "closed": false,
    "rsi": 64.7,
    "trade_on": "Spot",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.00095,
-   "last_ts": "2026-12-31T00:00:39+00:00",
-   "move_pct": 2.93,
+   "last": 0.000954,
+   "last_ts": "2026-12-31T00:05:24+00:00",
+   "move_pct": 3.36,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10493,
-   "last_ts": "2026-12-31T00:00:39+00:00",
-   "move_pct": 0.0,
+   "last": 0.10609,
+   "last_ts": "2026-12-31T00:05:24+00:00",
+   "move_pct": 1.11,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -159,14 +159,54 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02004,
-   "last_ts": "2026-12-31T00:00:39+00:00",
-   "move_pct": -0.69,
+   "last": 0.02078,
+   "last_ts": "2026-12-31T00:05:24+00:00",
+   "move_pct": 2.97,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/ENJ-SPOT-HOT-20818.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "STRK-SPOT-HOT-20818",
+   "kind": "HOT",
+   "score": 315.22,
+   "reasons": [
+    "24h hot mover +23% with volume spike (1.8x the prior 3 days)",
+    "24h volume $20.8M on the OKX spot book, listed 1044 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.067415 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "STRK",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.07318,
+   "sl0": 0.06741533789189076,
+   "sl": 0.06741533789189076,
+   "tps": [
+    0.07894466210810923,
+    0.08470932421621846,
+    0.0904739863243277
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-31T00:05:24+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.07318,
+   "last_ts": "2026-12-31T00:05:24+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/STRK-SPOT-HOT-20818.png",
    "setup": "HOT24"
   }
  ],
@@ -5182,7 +5222,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9189,6 +9229,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "839e1169834a124b6d60cbe819f9fbb89e1eb1ceed0c1c24e92c738037d83ecd",
- "generated": "2026-12-31T00:01:21+00:00"
+ "digest": "9606777c59d5a6b65a9613973ca0ecd50a2e9d91d0395f6b8f24b683fa59f524",
+ "generated": "2026-12-31T00:05:30+00:00"
 }
