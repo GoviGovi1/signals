@@ -1,5 +1,5 @@
 {
- "checked": 83,
+ "checked": 84,
  "errors": [],
  "rejected": [
   {
@@ -47,7 +47,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "2027"
+   "symbol": "SIR"
   },
   {
    "chain": "Solana",
@@ -55,7 +55,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SIR"
+   "symbol": "2027"
   },
   {
    "chain": "Solana",
@@ -91,16 +91,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
    "symbol": "$1"
   },
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "POPCAT"
+   "symbol": "$LEANBOY"
   },
   {
    "chain": "Solana",
@@ -122,7 +123,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "VIRUS"
+   "symbol": "GABL"
   },
   {
    "chain": "Solana",
@@ -130,7 +131,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "$LEANBOY"
+   "symbol": "VIRUS"
   },
   {
    "chain": "Solana",
@@ -143,16 +144,9 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
-    "pool younger than 7 days"
+    "24h volume under $250k"
    ],
-   "symbol": "GABL"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "mint authority on"
-   ],
-   "symbol": "ZEC"
+   "symbol": "PUNCH"
   },
   {
    "chain": "Base",
@@ -199,13 +193,6 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "REPPO"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "liquidity under $250k",
     "24h volume under $250k"
    ],
@@ -216,7 +203,7 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "KTA"
+   "symbol": "REPPO"
   },
   {
    "chain": "Base",
@@ -237,14 +224,14 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "TIBBIR"
+   "symbol": "KTA"
   },
   {
    "chain": "Base",
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "MIGGLES"
+   "symbol": "TIBBIR"
   },
   {
    "chain": "Base",
@@ -252,13 +239,6 @@
     "liquidity under $250k"
    ],
    "symbol": "O"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "KEYCAT"
   },
   {
    "chain": "Base",
@@ -273,6 +253,27 @@
     "24h volume under $250k"
    ],
    "symbol": "DOT"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "KEYCAT"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "MIGGLES"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "BNKR"
   },
   {
    "chain": "BSC",
@@ -299,63 +300,63 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798752023,
+ "updated": 1798755626,
  "watchlist": [
   {
-   "age_d": 773.5,
-   "atr": 0.00012871352609740652,
-   "bar_ts": 1798747200000,
-   "chain": "BSC",
-   "chg24h": 7.769,
-   "chg7d": 15.5,
-   "close": 0.0056065985154172,
-   "ema20": 0.005663043557438217,
-   "ema50": 0.005433274275764553,
+   "age_d": 1115.0,
+   "atr": 0.0008729159159166312,
+   "bar_ts": 1798750800000,
+   "chain": "Solana",
+   "chg24h": 3.388,
+   "chg7d": 11.8,
+   "close": 0.026187828983299688,
+   "ema20": 0.02594111255347071,
+   "ema50": 0.025208973382039195,
    "fails": [],
-   "gecko_id": "banana-for-scale-2",
-   "liq": 2799023,
-   "mcap": 55897163.63,
-   "name": "Banana For Scale",
-   "net": "bsc",
-   "pool": "0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
-   "price": 0.00558971636315655,
-   "rsi": 50.0,
+   "gecko_id": "popcat",
+   "liq": 2090220,
+   "mcap": 25902997.9231921,
+   "name": "POPCAT",
+   "net": "solana",
+   "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+   "price": 0.026429254609486027,
+   "rsi": 54.0,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "$BANANA",
-   "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+   "symbol": "POPCAT",
+   "token": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
    "trend_up": true,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
-   "vol24h": 4169994
+   "url": "https://www.geckoterminal.com/solana/pools/FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
+   "vol24h": 4429026
   },
   {
-   "age_d": 1430.8,
-   "atr": 5.5957017158660225,
-   "bar_ts": 1798747200000,
-   "chain": "Ethereum",
-   "chg24h": 4.595,
-   "chg7d": -12.6,
-   "close": 152.361400348748,
-   "ema20": 151.32622315016224,
-   "ema50": 152.57338622529252,
+   "age_d": 465.7,
+   "atr": 0.080749440558308,
+   "bar_ts": 1798750800000,
+   "chain": "BSC",
+   "chg24h": -27.024,
+   "chg7d": -6.1,
+   "close": 1.1957216173529,
+   "ema20": 1.3818849094919603,
+   "ema50": 1.4652681513230015,
    "fails": [],
-   "gecko_id": "wrapped-tao",
-   "liq": 1510732,
-   "mcap": 26918896.3132345,
-   "name": "Wrapped TAO",
-   "net": "eth",
-   "pool": "0x433a00819c771b33fa7223a5b3499b24fbcd1bbc",
-   "price": 151.913915429231,
-   "rsi": 51.8,
+   "gecko_id": "river",
+   "liq": 642295,
+   "mcap": 49423365.1266918,
+   "name": "River",
+   "net": "bsc",
+   "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "price": 1.19725531623884,
+   "rsi": 28.0,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "WTAO",
-   "token": "0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
+   "symbol": "RIVER",
+   "token": "0xda7ad9dea9397cffddae2f8a052b82f1484252b3",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0x433a00819c771b33fa7223a5b3499b24fbcd1bbc",
-   "vol24h": 2161638
+   "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
+   "vol24h": 2614336
   }
  ]
 }
