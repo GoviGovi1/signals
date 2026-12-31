@@ -36,7 +36,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.06607,
-   "last_ts": "2026-12-31T14:15:29+00:00",
+   "last_ts": "2026-12-31T14:21:25+00:00",
    "move_pct": 5.04,
    "closed": false,
    "rsi": 64.7,
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.000966,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 4.66,
+   "last": 0.000963,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 4.33,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11316,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 7.84,
+   "last": 0.11315,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 7.83,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -159,9 +159,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.08311,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 13.57,
+   "last": 0.08212,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 12.22,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -204,9 +204,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.004417,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 1.4,
+   "last": 0.004404,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 1.1,
    "closed": false,
    "rsi": 70.3,
    "trade_on": "Spot",
@@ -249,7 +249,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.5729,
-   "last_ts": "2026-12-31T14:15:29+00:00",
+   "last_ts": "2026-12-31T14:21:25+00:00",
    "move_pct": 0.33,
    "closed": false,
    "rsi": 73.1,
@@ -293,9 +293,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.02478,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 0.57,
+   "last": 0.02472,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 0.32,
    "closed": false,
    "rsi": 67.1,
    "trade_on": "Spot",
@@ -337,9 +337,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.001071,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": 0.47,
+   "last": 0.001068,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": 0.19,
    "closed": false,
    "rsi": 69.7,
    "trade_on": "Spot",
@@ -381,16 +381,18 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002882,
-   "last_ts": "2026-12-31T14:15:29+00:00",
-   "move_pct": -0.89,
+   "last": 0.002887,
+   "last_ts": "2026-12-31T14:21:25+00:00",
+   "move_pct": -0.72,
    "closed": false,
    "rsi": 80.4,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/BLUR-SPOT-1798693200.png",
    "setup": "RANGE_BREAK"
-  },
+  }
+ ],
+ "closed": [
   {
    "id": "ENSO-PERP-1798696800",
    "kind": "TA",
@@ -418,25 +420,23 @@
    ],
    "lev": 1,
    "funding_pct": 0.005,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2026-12-31T07:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.3323,
-   "last_ts": "2026-12-31T14:15:29+00:00",
+   "closed_at": "2026-12-31T14:21:25+00:00",
+   "exit_price": 0.3310016833225749,
+   "result_r": -1.0,
+   "result_pct": -1.63,
+   "last": 0.3306,
+   "last_ts": "2026-12-31T14:21:25+00:00",
    "move_pct": -1.25,
-   "closed": false,
+   "closed": true,
    "rsi": 70.2,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/ENSO-PERP-1798696800.png",
    "setup": "BOS"
-  }
- ],
- "closed": [
+  },
   {
    "id": "SIGN-PERP-1798700400",
    "kind": "TA",
@@ -2184,7 +2184,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": "charts/CORE-SPOT-HOT-20815.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -3010,57 +3010,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "WET-SPOT-HOT-20813",
-   "kind": "HOT",
-   "score": 309.6,
-   "reasons": [
-    "24h hot mover +28% with volume spike (1.9x the prior 3 days)",
-    "24h volume $983k on the OKX spot book, listed 381 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.043689 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "WET",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.04614,
-   "sl0": 0.04368915849714964,
-   "sl": 0.04368915849714964,
-   "tps": [
-    0.04859084150285036,
-    0.051041683005700715,
-    0.053492524508551076
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-26T01:00:34+00:00",
-   "closed_at": "2026-12-26T02:00:38+00:00",
-   "exit_price": 0.04368915849714964,
-   "result_r": -1.0,
-   "result_pct": -5.31,
-   "last": 0.04208,
-   "last_ts": "2026-12-26T02:00:38+00:00",
-   "move_pct": -7.8,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 688,
+   "trades": 689,
    "wins": 296,
-   "losses": 392,
+   "losses": 393,
    "win_rate": 43.0,
-   "total_r": 30.19,
-   "avg_r": 0.044,
-   "total_pct": 120.43
+   "total_r": 29.19,
+   "avg_r": 0.042,
+   "total_pct": 118.8
   },
   "SPOT": {
    "trades": 231,
@@ -3072,13 +3032,13 @@
    "total_pct": -100.09
   },
   "PERP": {
-   "trades": 418,
+   "trades": 419,
    "wins": 201,
-   "losses": 217,
-   "win_rate": 48.1,
-   "total_r": 89.43,
-   "avg_r": 0.214,
-   "total_pct": 207.62
+   "losses": 218,
+   "win_rate": 48.0,
+   "total_r": 88.43,
+   "avg_r": 0.211,
+   "total_pct": 205.99
   },
   "DEX": {
    "trades": 39,
@@ -3109,13 +3069,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 456,
+    "trades": 457,
     "wins": 183,
-    "losses": 273,
-    "win_rate": 40.1,
-    "total_r": 28.82,
-    "avg_r": 0.063,
-    "total_pct": 102.37
+    "losses": 274,
+    "win_rate": 40.0,
+    "total_r": 27.82,
+    "avg_r": 0.061,
+    "total_pct": 100.74
    }
   },
   "coins": {
@@ -3939,13 +3899,13 @@
     "total_pct": 1.73
    },
    "ENSO": {
-    "trades": 6,
+    "trades": 7,
     "wins": 5,
-    "losses": 1,
-    "win_rate": 83.3,
-    "total_r": 8.79,
-    "avg_r": 1.465,
-    "total_pct": 14.41
+    "losses": 2,
+    "win_rate": 71.4,
+    "total_r": 7.79,
+    "avg_r": 1.112,
+    "total_pct": 12.78
    },
    "ESP": {
     "trades": 2,
@@ -5460,7 +5420,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 10
+  "open": 9
  },
  "backtest": {
   "from": "2026-07-24",
@@ -8800,66 +8760,47 @@
   "unlock_rule": "big = cliff unlock >= 2.0% of circulating supply, or >= $10M and >= 0.5%",
   "onchain": [
    {
-    "chain": "Arbitrum",
-    "symbol": "ARB",
-    "name": "Arbitrum",
-    "token": "0x912ce59144191c1204e64559fe8253a0e49e6548",
-    "price": 0.0982658405114829,
-    "liq": 1146143,
-    "vol24h": 1895651,
-    "age_d": 1385.5,
-    "chg24h": 1.043,
-    "chg7d": -10.7,
-    "mcap": 708021993.894078,
+    "chain": "BSC",
+    "symbol": "$BANANA",
+    "name": "Banana For Scale",
+    "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+    "price": 0.00588955016617252,
+    "liq": 2905080,
+    "vol24h": 3402048,
+    "age_d": 773.2,
+    "chg24h": 14.288,
+    "chg7d": 19.5,
+    "mcap": 58870587.49,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": true,
+    "rsi": 70.5,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d"
+   },
+   {
+    "chain": "Base",
+    "symbol": "VVV",
+    "name": "Venice Token",
+    "token": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+    "price": 35.9001540636991,
+    "liq": 3009212,
+    "vol24h": 6242182,
+    "age_d": 70.5,
+    "chg24h": -1.317,
+    "chg7d": 6.0,
+    "mcap": 1789514137.05329,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
-    "trend_up": true,
-    "rsi": 54.4,
-    "url": "https://www.geckoterminal.com/arbitrum/pools/0xc6f780497a95e246eb9449f5e4770916dcd6396a"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "CLO",
-    "name": "Yei Finance",
-    "token": "0x81d3a238b02827f62b9f390f947d36d4a5bf89d2",
-    "price": 0.0542809789850093,
-    "liq": 933906,
-    "vol24h": 8224027,
-    "age_d": 444.3,
-    "chg24h": -13.172,
-    "chg7d": 22.7,
-    "mcap": 21797131.6959324,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
     "trend_up": false,
-    "rsi": 39.8,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x8d23f1230c18b8a6e2c7fd5f74fb5b11e3c023018438328022278fd8cd015263"
-   },
-   {
-    "chain": "Ethereum",
-    "symbol": "WTAO",
-    "name": "Wrapped TAO",
-    "token": "0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
-    "price": 153.896640093845,
-    "liq": 1611970,
-    "vol24h": 4927180,
-    "age_d": 1430.5,
-    "chg24h": 16.46,
-    "chg7d": -12.9,
-    "mcap": 27868272.6351692,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 56.2,
-    "url": "https://www.geckoterminal.com/eth/pools/0x433a00819c771b33fa7223a5b3499b24fbcd1bbc"
+    "rsi": 47.6,
+    "url": "https://www.geckoterminal.com/base/pools/0xdebaebe5b2729f7d62072b2ea40472d78d2c1626"
    }
   ],
-  "onchain_checked": 83,
+  "onchain_checked": 84,
   "onchain_rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
   "sectors": [
    {
@@ -9413,7 +9354,7 @@
   ],
   "updated": {
    "unlocks": 1798712729,
-   "onchain": 1798723230,
+   "onchain": 1798726826,
    "sectors": 1798726228,
    "listings": 1798724726,
    "fundamentals": 1798712730
@@ -9453,6 +9394,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "53a21a33c0dbb8da26da51666de33b573263b9359ac7d86603939d45ae160465",
- "generated": "2026-12-31T14:15:32+00:00"
+ "digest": "df35bd6dae72ffdabe53736eef20475ce1b8b5c9fe1d66de7fde3d9d65f9d8ff",
+ "generated": "2026-12-31T14:21:29+00:00"
 }
