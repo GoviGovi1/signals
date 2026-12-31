@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06482,
-   "last_ts": "2026-12-30T23:55:27+00:00",
-   "move_pct": 3.05,
+   "last": 0.06485,
+   "last_ts": "2026-12-31T00:00:39+00:00",
+   "move_pct": 3.1,
    "closed": false,
    "rsi": 64.7,
    "trade_on": "Spot",
@@ -80,7 +80,7 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.00095,
-   "last_ts": "2026-12-30T23:55:27+00:00",
+   "last_ts": "2026-12-31T00:00:39+00:00",
    "move_pct": 2.93,
    "closed": false,
    "rsi": 65.5,
@@ -88,6 +88,86 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/RSR-SPOT-1798617600.png",
    "setup": "RANGE_BREAK"
+  },
+  {
+   "id": "ACU-PERP-HOT-20818",
+   "kind": "HOT",
+   "score": 1691.48,
+   "reasons": [
+    "24h hot mover +35% with volume spike (20x+ the prior 3 days)",
+    "24h volume $100.0M on the OKX perp book, listed 342 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.092338 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ACU",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.10493,
+   "sl0": 0.0923384,
+   "sl": 0.0923384,
+   "tps": [
+    0.11752159999999999,
+    0.13011319999999998,
+    0.1427048
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-31T00:00:39+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.10493,
+   "last_ts": "2026-12-31T00:00:39+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/ACU-PERP-HOT-20818.png",
+   "setup": "HOT24"
+  },
+  {
+   "id": "ENJ-SPOT-HOT-20818",
+   "kind": "HOT",
+   "score": 1369.03,
+   "reasons": [
+    "24h hot mover +36% with volume spike (20x+ the prior 3 days)",
+    "24h volume $2.0M on the OKX spot book, listed 1178 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.017758 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "ENJ",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.02018,
+   "sl0": 0.0177584,
+   "sl": 0.0177584,
+   "tps": [
+    0.0226016,
+    0.0250232,
+    0.0274448
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2026-12-31T00:00:39+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.02004,
+   "last_ts": "2026-12-31T00:00:39+00:00",
+   "move_pct": -0.69,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/ENJ-SPOT-HOT-20818.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -5102,7 +5182,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 2
+  "open": 4
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9071,7 +9151,7 @@
    "unlocks": 1798669234,
    "onchain": 1798672831,
    "sectors": 1798674927,
-   "listings": 1798671330,
+   "listings": 1798675239,
    "fundamentals": 1798669234
   }
  },
@@ -9109,6 +9189,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "9d58b2251357d537630cdb49d01f33433e2ec96a8754b0cbda4d92fc795fa0b4",
- "generated": "2026-12-30T23:55:31+00:00"
+ "digest": "839e1169834a124b6d60cbe819f9fbb89e1eb1ceed0c1c24e92c738037d83ecd",
+ "generated": "2026-12-31T00:01:21+00:00"
 }
