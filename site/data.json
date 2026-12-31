@@ -35,9 +35,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.06552,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": 4.17,
+   "last": 0.06544,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": 4.04,
    "closed": false,
    "rsi": 64.7,
    "trade_on": "Spot",
@@ -79,9 +79,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.000944,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": 2.28,
+   "last": 0.000943,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": 2.17,
    "closed": false,
    "rsi": 65.5,
    "trade_on": "Spot",
@@ -119,9 +119,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11176,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": 6.51,
+   "last": 0.11177,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": 6.52,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -159,9 +159,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07945,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": 8.57,
+   "last": 0.07965,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": 8.84,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -205,57 +205,13 @@
    "result_r": null,
    "result_pct": null,
    "last": 0.004313,
-   "last_ts": "2026-12-31T15:40:24+00:00",
+   "last_ts": "2026-12-31T15:45:29+00:00",
    "move_pct": -0.99,
    "closed": false,
    "rsi": 70.3,
    "trade_on": "Spot",
    "market_reason": "thin perp market: spot is safer",
    "chart": "charts/GMT-SPOT-1798675200.png",
-   "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "QTUM-SPOT-1798675200",
-   "kind": "TA",
-   "score": 1,
-   "reasons": [
-    "Chart: Broke out of a 4-day range at 0.566 (range 0.5328\u20130.566) on 0.7x volume",
-    "Timeframes: 1d down, 4h down, 4h structure mixed",
-    "Next resistance 0.60472 (4.2R away, 4h swing)",
-    "Stop 0.56291 (below the breakout level); targets at the next 2 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 7.1% over 7d",
-    "OI +5% 24h with breakout",
-    "Track record: +0.2R on QTUM in the last 45 days (backtest)"
-   ],
-   "coin": "QTUM",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.571,
-   "sl0": 0.56300533428986,
-   "sl": 0.56300533428986,
-   "tps": [
-    0.6040574730014368,
-    0.6151844216789635,
-    0.6231790873891033
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "open",
-   "hits": 0,
-   "opened": "2026-12-31T01:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.5661,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": -0.86,
-   "closed": false,
-   "rsi": 73.1,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": "charts/QTUM-SPOT-1798675200.png",
    "setup": "RANGE_BREAK"
   },
   {
@@ -292,9 +248,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.002869,
-   "last_ts": "2026-12-31T15:40:24+00:00",
-   "move_pct": -1.34,
+   "last": 0.002866,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": -1.44,
    "closed": false,
    "rsi": 80.4,
    "trade_on": "Spot",
@@ -304,6 +260,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "QTUM-SPOT-1798675200",
+   "kind": "TA",
+   "score": 1,
+   "reasons": [
+    "Chart: Broke out of a 4-day range at 0.566 (range 0.5328\u20130.566) on 0.7x volume",
+    "Timeframes: 1d down, 4h down, 4h structure mixed",
+    "Next resistance 0.60472 (4.2R away, 4h swing)",
+    "Stop 0.56291 (below the breakout level); targets at the next 2 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 7.1% over 7d",
+    "OI +5% 24h with breakout",
+    "Track record: +0.2R on QTUM in the last 45 days (backtest)"
+   ],
+   "coin": "QTUM",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.571,
+   "sl0": 0.56300533428986,
+   "sl": 0.56300533428986,
+   "tps": [
+    0.6040574730014368,
+    0.6151844216789635,
+    0.6231790873891033
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2026-12-31T01:00:00+00:00",
+   "closed_at": "2026-12-31T15:45:29+00:00",
+   "exit_price": 0.56300533428986,
+   "result_r": -1.0,
+   "result_pct": -1.4,
+   "last": 0.5611,
+   "last_ts": "2026-12-31T15:45:29+00:00",
+   "move_pct": -0.86,
+   "closed": true,
+   "rsi": 73.1,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/QTUM-SPOT-1798675200.png",
+   "setup": "RANGE_BREAK"
+  },
   {
    "id": "DOOD-SPOT-1798682400",
    "kind": "TA",
@@ -2054,7 +2054,7 @@
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "the perp book is where the 24h move and volume are; very volatile, so 1x",
-   "chart": "charts/OL-PERP-HOT-20815.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2880,66 +2880,26 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "BOS"
-  },
-  {
-   "id": "AT-PERP-HOT-20813",
-   "kind": "HOT",
-   "score": 1349.14,
-   "reasons": [
-    "24h hot mover +32% with volume spike (16.2x the prior 3 days)",
-    "24h volume $13.3M on the OKX perp book, listed 422 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.052032 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "AT",
-   "market": "PERP",
-   "side": "LONG",
-   "entry": 0.05706,
-   "sl0": 0.05203175073588388,
-   "sl": 0.05203175073588388,
-   "tps": [
-    0.062088249264116116,
-    0.06711649852823223,
-    0.07214474779234835
-   ],
-   "lev": 1,
-   "funding_pct": -0.0633,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-26T00:00:35+00:00",
-   "closed_at": "2026-12-26T04:55:24+00:00",
-   "exit_price": 0.05203175073588388,
-   "result_r": -1.0,
-   "result_pct": -8.81,
-   "last": 0.05225,
-   "last_ts": "2026-12-26T04:55:24+00:00",
-   "move_pct": -7.61,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Perps 1x",
-   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 691,
+   "trades": 692,
    "wins": 296,
-   "losses": 395,
+   "losses": 396,
    "win_rate": 42.8,
-   "total_r": 27.19,
-   "avg_r": 0.039,
-   "total_pct": 115.39
+   "total_r": 26.19,
+   "avg_r": 0.038,
+   "total_pct": 113.99
   },
   "SPOT": {
-   "trades": 233,
+   "trades": 234,
    "wins": 75,
-   "losses": 158,
-   "win_rate": 32.2,
-   "total_r": -58.05,
-   "avg_r": -0.249,
-   "total_pct": -103.5
+   "losses": 159,
+   "win_rate": 32.1,
+   "total_r": -59.05,
+   "avg_r": -0.252,
+   "total_pct": -104.9
   },
   "PERP": {
    "trades": 419,
@@ -2979,13 +2939,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 459,
+    "trades": 460,
     "wins": 183,
-    "losses": 276,
-    "win_rate": 39.9,
-    "total_r": 25.82,
-    "avg_r": 0.056,
-    "total_pct": 97.33
+    "losses": 277,
+    "win_rate": 39.8,
+    "total_r": 24.82,
+    "avg_r": 0.054,
+    "total_pct": 95.93
    }
   },
   "coins": {
@@ -4699,6 +4659,15 @@
     "avg_r": -0.133,
     "total_pct": 1.81
    },
+   "QTUM": {
+    "trades": 1,
+    "wins": 0,
+    "losses": 1,
+    "win_rate": 0.0,
+    "total_r": -1.0,
+    "avg_r": -1.0,
+    "total_pct": -1.4
+   },
    "QUANT": {
     "trades": 2,
     "wins": 0,
@@ -5330,7 +5299,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 7
+  "open": 6
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9266,7 +9235,7 @@
    "unlocks": 1798712729,
    "onchain": 1798730429,
    "sectors": 1798731624,
-   "listings": 1798728328,
+   "listings": 1798731929,
    "fundamentals": 1798712730
   }
  },
@@ -9304,6 +9273,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "de195f3f7511d29f518d97ce8ba3ccc678c7312874b65905ad7e3d843c56266b",
- "generated": "2026-12-31T15:40:27+00:00"
+ "digest": "9eeebf4ad487461f771044c4dfd3a4fa86352f258530a529ef1c8ebf2194bed6",
+ "generated": "2026-12-31T15:45:33+00:00"
 }
