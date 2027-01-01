@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.10936,
-   "last_ts": "2027-01-01T10:15:21+00:00",
-   "move_pct": 4.22,
+   "last": 0.11008,
+   "last_ts": "2027-01-01T10:21:23+00:00",
+   "move_pct": 4.91,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07793,
-   "last_ts": "2027-01-01T10:15:21+00:00",
-   "move_pct": 6.49,
+   "last": 0.07902,
+   "last_ts": "2027-01-01T10:21:23+00:00",
+   "move_pct": 7.98,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -80,6 +80,48 @@
    "chart": "charts/STRK-SPOT-HOT-20818.png",
    "setup": "HOT24"
   },
+  {
+   "id": "BICO-SPOT-HOT-20819",
+   "kind": "HOT",
+   "score": 2709.75,
+   "reasons": [
+    "24h hot mover +70% with volume spike (20x+ the prior 3 days)",
+    "24h volume $3.0M on the OKX spot book, listed 1857 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.010771 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "BICO",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.01168,
+   "sl0": 0.010771060635805175,
+   "sl": 0.010771060635805175,
+   "tps": [
+    0.012588939364194824,
+    0.013497878728389647,
+    0.01440681809258447
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2027-01-01T10:21:23+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.01168,
+   "last_ts": "2027-01-01T10:21:23+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Spot",
+   "market_reason": "very volatile coin: spot avoids liquidation",
+   "chart": "charts/BICO-SPOT-HOT-20819.png",
+   "setup": "HOT24"
+  }
+ ],
+ "closed": [
   {
    "id": "TRIA-PERP-HOT-20819",
    "kind": "HOT",
@@ -103,25 +145,23 @@
    ],
    "lev": 1,
    "funding_pct": 0.005,
-   "status": "open",
+   "status": "stopped",
    "hits": 0,
    "opened": "2027-01-01T00:00:40+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.002882,
-   "last_ts": "2027-01-01T10:15:21+00:00",
+   "closed_at": "2027-01-01T10:21:23+00:00",
+   "exit_price": 0.00284768,
+   "result_r": -1.0,
+   "result_pct": -12.0,
+   "last": 0.00284,
+   "last_ts": "2027-01-01T10:21:23+00:00",
    "move_pct": -10.94,
-   "closed": false,
+   "closed": true,
    "rsi": null,
    "trade_on": "Perps 1x",
    "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
    "chart": "charts/TRIA-PERP-HOT-20819.png",
    "setup": "HOT24"
-  }
- ],
- "closed": [
+  },
   {
    "id": "RSR-SPOT-1798617600",
    "kind": "TA",
@@ -1871,7 +1911,7 @@
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "only spot is listed",
-   "chart": "charts/LAT-SPOT-HOT-20816.png",
+   "chart": null,
    "setup": "HOT24"
   },
   {
@@ -2703,57 +2743,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "HOT24"
-  },
-  {
-   "id": "MOVE-SPOT-HOT-20814",
-   "kind": "HOT",
-   "score": 1193.91,
-   "reasons": [
-    "24h hot mover +31% with volume spike (20x+ the prior 3 days)",
-    "24h volume $2.2M on the OKX spot book, listed 748 days",
-    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
-    "Stop 0.0043594 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
-   ],
-   "coin": "MOVE",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.004806,
-   "sl0": 0.004359437806277629,
-   "sl": 0.004359437806277629,
-   "tps": [
-    0.005252562193722372,
-    0.005699124387444744,
-    0.006145686581167115
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "stopped",
-   "hits": 0,
-   "opened": "2026-12-27T00:00:40+00:00",
-   "closed_at": "2026-12-27T01:00:33+00:00",
-   "exit_price": 0.004359437806277629,
-   "result_r": -1.0,
-   "result_pct": -9.29,
-   "last": 0.004346,
-   "last_ts": "2026-12-27T01:00:33+00:00",
-   "move_pct": -8.93,
-   "closed": true,
-   "rsi": null,
-   "trade_on": "Spot",
-   "market_reason": "very volatile coin: spot avoids liquidation",
-   "chart": null,
-   "setup": "HOT24"
   }
  ],
  "stats": {
   "all": {
-   "trades": 696,
+   "trades": 697,
    "wins": 298,
-   "losses": 398,
+   "losses": 399,
    "win_rate": 42.8,
-   "total_r": 29.28,
-   "avg_r": 0.042,
-   "total_pct": 124.81
+   "total_r": 28.28,
+   "avg_r": 0.041,
+   "total_pct": 112.81
   },
   "SPOT": {
    "trades": 238,
@@ -2765,13 +2765,13 @@
    "total_pct": -94.08
   },
   "PERP": {
-   "trades": 419,
+   "trades": 420,
    "wins": 201,
-   "losses": 218,
-   "win_rate": 48.0,
-   "total_r": 88.43,
-   "avg_r": 0.211,
-   "total_pct": 205.99
+   "losses": 219,
+   "win_rate": 47.9,
+   "total_r": 87.43,
+   "avg_r": 0.208,
+   "total_pct": 193.99
   },
   "DEX": {
    "trades": 39,
@@ -2784,13 +2784,13 @@
   },
   "kinds": {
    "HOT": {
-    "trades": 193,
+    "trades": 194,
     "wins": 93,
-    "losses": 100,
-    "win_rate": 48.2,
-    "total_r": 4.56,
-    "avg_r": 0.024,
-    "total_pct": 5.16
+    "losses": 101,
+    "win_rate": 47.9,
+    "total_r": 3.56,
+    "avg_r": 0.018,
+    "total_pct": -6.84
    },
    "ONCHAIN": {
     "trades": 39,
@@ -4856,13 +4856,13 @@
     "total_pct": -5.21
    },
    "TRIA": {
-    "trades": 7,
+    "trades": 8,
     "wins": 3,
-    "losses": 4,
-    "win_rate": 42.9,
-    "total_r": 3.17,
-    "avg_r": 0.452,
-    "total_pct": 9.13
+    "losses": 5,
+    "win_rate": 37.5,
+    "total_r": 2.17,
+    "avg_r": 0.271,
+    "total_pct": -2.87
    },
    "TRUMP": {
     "trades": 1,
@@ -8467,62 +8467,43 @@
   "onchain": [
    {
     "chain": "BSC",
-    "symbol": "ACU",
-    "name": "ACU",
-    "token": "0x6ef2ffb38d64afe18ce782da280b300e358cfeaf",
-    "price": 0.114447340018614,
-    "liq": 935577,
-    "vol24h": 4450049,
-    "age_d": 347.9,
-    "chg24h": 9.503,
-    "chg7d": 32.4,
-    "mcap": 56722360.0933602,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": true,
-    "rsi": 52.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xdaa3fe7b6b8aba32844d4f73450d6c65922519535f18a6e19fb93be0f3945c90"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "BTW",
-    "name": "Bitway Token",
-    "token": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
-    "price": 0.298004986572675,
-    "liq": 1761073,
-    "vol24h": 12457193,
-    "age_d": 309.0,
-    "chg24h": 3.755,
-    "chg7d": -86.5,
-    "mcap": 214518828.126564,
-    "safety": "ok",
-    "safety_notes": [],
-    "trigger": false,
-    "trend_up": false,
-    "rsi": 45.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0x3122a3fa830e4918d6a9c09bd4769d0d95bf291548e7c7960cd7ccd9e3ac3627"
-   },
-   {
-    "chain": "BSC",
-    "symbol": "BASED",
-    "name": "Based Token",
-    "token": "0x1d28d989f9e3ccb8b15d0cec601734514f958e4d",
-    "price": 0.0543934956285471,
-    "liq": 1004759,
-    "vol24h": 1887619,
-    "age_d": 279.0,
-    "chg24h": -2.831,
-    "chg7d": -4.0,
-    "mcap": 12782471.47305,
+    "symbol": "POWER",
+    "name": "Power",
+    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+    "price": 0.0989760154806019,
+    "liq": 497294,
+    "vol24h": 3556427,
+    "age_d": 393.0,
+    "chg24h": -13.653,
+    "chg7d": -27.2,
+    "mcap": 20784963.2508,
     "safety": "unknown",
     "safety_notes": [
      "safety not checked"
     ],
     "trigger": false,
     "trend_up": false,
-    "rsi": 35.6,
-    "url": "https://www.geckoterminal.com/bsc/pools/0xe85bc115847d7106b6335d067c6d2cf9b837ce50626a1df3f01d0012681a5db4"
+    "rsi": 41.8,
+    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538"
+   },
+   {
+    "chain": "BSC",
+    "symbol": "IDOL",
+    "name": "MEET48 Token",
+    "token": "0x3b4de3c7855c03bb9f50ea252cd2c9fa1125ab07",
+    "price": 0.0253360929206485,
+    "liq": 1054270,
+    "vol24h": 1775807,
+    "age_d": 569.9,
+    "chg24h": -6.73,
+    "chg7d": 3.9,
+    "mcap": 57680894.5860472,
+    "safety": "ok",
+    "safety_notes": [],
+    "trigger": false,
+    "trend_up": false,
+    "rsi": 29.5,
+    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559"
    }
   ],
   "onchain_checked": 85,
@@ -9055,7 +9036,7 @@
   ],
   "updated": {
    "unlocks": 1798778426,
-   "onchain": 1798795240,
+   "onchain": 1798798823,
    "sectors": 1798798244,
    "listings": 1798795826,
    "fundamentals": 1798778426
@@ -9095,6 +9076,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "b9df7d300eae12567bbe7c085f91bab8e259292bc83662a66638075251c45967",
- "generated": "2027-01-01T10:15:25+00:00"
+ "digest": "e5689d48794468e4a965615add70784fd4044b6cf3df937d6118c99570e4feb2",
+ "generated": "2027-01-01T10:21:29+00:00"
 }
