@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11344,
-   "last_ts": "2027-01-01T13:55:20+00:00",
-   "move_pct": 8.11,
+   "last": 0.11393,
+   "last_ts": "2027-01-01T14:00:36+00:00",
+   "move_pct": 8.58,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -70,9 +70,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.0798,
-   "last_ts": "2027-01-01T13:55:20+00:00",
-   "move_pct": 9.05,
+   "last": 0.07948,
+   "last_ts": "2027-01-01T14:00:36+00:00",
+   "move_pct": 8.61,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
@@ -106,7 +106,7 @@
     0.01052405939516196
    ],
    "lev": 1,
-   "funding_pct": -0.012,
+   "funding_pct": -0.0138,
    "status": "open",
    "hits": 0,
    "opened": "2027-01-01T13:00:00+00:00",
@@ -114,15 +114,99 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.012086,
-   "last_ts": "2027-01-01T13:55:20+00:00",
-   "move_pct": 0.78,
+   "last": 0.012088,
+   "last_ts": "2027-01-01T14:00:36+00:00",
+   "move_pct": 0.76,
    "closed": false,
    "rsi": 41.1,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
    "chart": "charts/XDP-PERP-1798804800.png",
    "setup": "BREAKOUT20"
+  },
+  {
+   "id": "CFX-SPOT-1798808400",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Break of structure: closed above the last swing high 0.02916, after a higher low",
+    "Timeframes: 1d down, 4h down, 4h structure higher highs/lows",
+    "Next resistance 0.030263 (2.4R away, 4h swing/swing)",
+    "Stop 0.028761 (2 ATR); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 1.4% over 7d",
+    "OI +0% 24h",
+    "Track record: +5.3R on CFX in the last 45 days (backtest)"
+   ],
+   "coin": "CFX",
+   "market": "SPOT",
+   "side": "LONG",
+   "entry": 0.02926,
+   "sl0": 0.02881997755346553,
+   "sl": 0.02881997755346553,
+   "tps": [
+    0.030292516581350102,
+    0.030539690097331835,
+    0.03081024489185238
+   ],
+   "lev": null,
+   "funding_pct": null,
+   "status": "open",
+   "hits": 0,
+   "opened": "2027-01-01T14:00:00+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.02926,
+   "last_ts": "2027-01-01T14:00:36+00:00",
+   "move_pct": 0.0,
+   "closed": false,
+   "rsi": 57.5,
+   "trade_on": "Spot",
+   "market_reason": "thin perp market: spot is safer",
+   "chart": "charts/CFX-SPOT-1798808400.png",
+   "setup": "BOS"
+  },
+  {
+   "id": "POPCAT-PERP-HOT-20819",
+   "kind": "HOT",
+   "score": 317.85,
+   "reasons": [
+    "24h hot mover +22% with volume spike (2.1x the prior 3 days)",
+    "24h volume $6.9M on the OKX perp book, listed 855 days",
+    "Separate from the chart scan: this can fire when a coin is not in the main list, or when the chart rules skip a fast move",
+    "Stop 0.029391 is 2\u00d7 the 1h ATR, held between 4% and 12% of price; targets at 1R, 2R and 3R"
+   ],
+   "coin": "POPCAT",
+   "market": "PERP",
+   "side": "LONG",
+   "entry": 0.03141,
+   "sl0": 0.02939075946253966,
+   "sl": 0.02939075946253966,
+   "tps": [
+    0.03342924053746034,
+    0.035448481074920685,
+    0.03746772161238102
+   ],
+   "lev": 1,
+   "funding_pct": -0.0042,
+   "status": "open",
+   "hits": 0,
+   "opened": "2027-01-01T14:00:36+00:00",
+   "closed_at": null,
+   "exit_price": null,
+   "result_r": null,
+   "result_pct": null,
+   "last": 0.03136,
+   "last_ts": "2027-01-01T14:00:36+00:00",
+   "move_pct": -0.16,
+   "closed": false,
+   "rsi": null,
+   "trade_on": "Perps 1x",
+   "market_reason": "only perps are listed; 1x keeps liquidation far from the stop",
+   "chart": "charts/POPCAT-PERP-HOT-20819.png",
+   "setup": "HOT24"
   }
  ],
  "closed": [
@@ -5175,7 +5259,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 3
+  "open": 5
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9071,6 +9155,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "7bc15ad860e5b71130998b026f463a5c7b62c894e41e2b774166536b66b73d16",
- "generated": "2027-01-01T13:55:22+00:00"
+ "digest": "8ce244cd522cf2ee399d4ec719847dd1caa5e4b5c1905aa67bad2458e8e75e7e",
+ "generated": "2027-01-01T14:01:16+00:00"
 }
