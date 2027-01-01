@@ -21,6 +21,15 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days",
+    "24h volume under $250k"
+   ],
+   "symbol": "SX3"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
     "pool younger than 7 days"
    ],
    "symbol": "SAM"
@@ -36,10 +45,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "MAX"
+   "symbol": "KINS"
   },
   {
    "chain": "Solana",
@@ -52,17 +60,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "KINS"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "FREE"
+   "symbol": "MAX"
   },
   {
    "chain": "Solana",
@@ -78,7 +79,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "FAUCET"
+   "symbol": "FREE"
   },
   {
    "chain": "Solana",
@@ -86,7 +87,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "2027"
+   "symbol": "FAUCET"
   },
   {
    "chain": "Solana",
@@ -109,7 +110,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "AGENT4"
+   "symbol": "2027"
   },
   {
    "chain": "Solana",
@@ -118,6 +119,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "OPIUM"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "AGENT4"
   },
   {
    "chain": "Solana",
@@ -132,6 +141,13 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "CLAUDIA"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "FARTCOIN"
   },
   {
@@ -139,22 +155,7 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "CLAUDIA"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "SF"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "AGENC"
+   "symbol": "POPCAT"
   },
   {
    "chain": "Base",
@@ -226,21 +227,28 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ANTC"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ELSA"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "DOGINME"
+   "symbol": "LFI"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "DRB"
   },
   {
    "chain": "Base",
@@ -252,13 +260,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SPCXC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "AERO"
@@ -266,9 +267,9 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "KEYCAT"
+   "symbol": "SPCXC"
   },
   {
    "chain": "BSC",
@@ -301,57 +302,55 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798827623,
+ "updated": 1798831224,
  "watchlist": [
   {
-   "age_d": 1205.1,
-   "atr": 0.32445385433659935,
-   "bar_ts": 1798822800000,
-   "chain": "Ethereum",
-   "chg24h": 13.172,
-   "chg7d": 96.5,
-   "close": 4.85387614667809,
-   "ema20": 4.699691853779147,
-   "ema50": 4.463995426760988,
+   "age_d": 393.4,
+   "atr": 0.006050042091238199,
+   "bar_ts": 1798826400000,
+   "chain": "BSC",
+   "chg24h": -9.942,
+   "chg7d": -30.4,
+   "close": 0.0947667218715684,
+   "ema20": 0.09881795739263949,
+   "ema50": 0.10606580264266006,
    "fails": [],
-   "gecko_id": "banana-gun",
-   "liq": 2860280,
-   "mcap": 21913672.5585487,
-   "name": "Banana",
-   "net": "eth",
-   "pool": "0x43de4318b6eb91a7cf37975dbb574396a7b5b5c6",
-   "price": 4.82187554579085,
-   "rsi": 54.8,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "BANANA",
-   "token": "0x38e68a37e401f7271568cecaac63c6b1e19130b4",
-   "trend_up": true,
+   "gecko_id": "power-protocol",
+   "liq": 494115,
+   "mcap": 20300373.9918,
+   "name": "Power",
+   "net": "bsc",
+   "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "price": 0.0966328682994459,
+   "rsi": 42.5,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "POWER",
+   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
+   "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/eth/pools/0x43de4318b6eb91a7cf37975dbb574396a7b5b5c6",
-   "vol24h": 4296044
+   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "vol24h": 4212756
   },
   {
    "age_d": 466.5,
-   "atr": 0.0605947202447931,
-   "bar_ts": 1798822800000,
+   "atr": 0.06012733976580876,
+   "bar_ts": 1798826400000,
    "chain": "BSC",
-   "chg24h": 3.117,
-   "chg7d": -10.9,
-   "close": 1.13890914261798,
-   "ema20": 1.184062114371836,
-   "ema50": 1.297344743819809,
+   "chg24h": -1.211,
+   "chg7d": -9.4,
+   "close": 1.1584855636751699,
+   "ema20": 1.181626252424981,
+   "ema50": 1.2919035486425745,
    "fails": [],
    "gecko_id": "river",
-   "liq": 634658,
-   "mcap": 48766588.850332,
+   "liq": 638684,
+   "mcap": 49520282.5031134,
    "name": "River",
    "net": "bsc",
    "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "price": 1.1440906323907,
-   "rsi": 37.8,
+   "price": 1.16127424132756,
+   "rsi": 41.4,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "RIVER",
@@ -359,7 +358,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679",
-   "vol24h": 2377912
+   "vol24h": 1935239
   }
  ]
 }
