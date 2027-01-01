@@ -1,5 +1,5 @@
 {
- "checked": 85,
+ "checked": 86,
  "errors": [],
  "rejected": [
   {
@@ -16,14 +16,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "FAUCET"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "SIR"
   },
   {
@@ -32,7 +24,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "AINN"
+   "symbol": "FAUCET"
   },
   {
    "chain": "Solana",
@@ -41,6 +33,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "$LEANBOY"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "AINN"
   },
   {
    "chain": "Solana",
@@ -68,17 +68,16 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "liquidity under $250k"
    ],
-   "symbol": "MAX"
+   "symbol": "THREE"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "THREE"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Solana",
@@ -91,16 +90,17 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "KINS"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "KINS"
+   "symbol": "MAX"
   },
   {
    "chain": "Solana",
@@ -116,14 +116,6 @@
     "no DEX candles"
    ],
    "symbol": "TROLL"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
-   "symbol": "VIRUS"
   },
   {
    "chain": "Solana",
@@ -144,6 +136,14 @@
    "chain": "Solana",
    "fails": [
     "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "VIRUS"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
     "24h volume under $250k"
    ],
    "symbol": "PUNCH"
@@ -158,16 +158,16 @@
   {
    "chain": "Base",
    "fails": [
-    "owner can change balances"
+    "liquidity under $250k"
    ],
-   "symbol": "GEN"
+   "symbol": "ICNT"
   },
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k"
+    "owner can change balances"
    ],
-   "symbol": "ICNT"
+   "symbol": "GEN"
   },
   {
    "chain": "Base",
@@ -195,13 +195,6 @@
    "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "AERO"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
    "symbol": "KTA"
   },
   {
@@ -221,17 +214,9 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
     "24h volume under $250k"
    ],
-   "symbol": "OWB"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "24h volume under $250k"
-   ],
-   "symbol": "REPPO"
+   "symbol": "AERO"
   },
   {
    "chain": "Base",
@@ -245,14 +230,29 @@
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "ANTC"
+   "symbol": "NVDAC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "24h volume under $250k"
+   ],
+   "symbol": "REPPO"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "liquidity under $250k",
+    "24h volume under $250k"
+   ],
+   "symbol": "OWB"
   },
   {
    "chain": "Base",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "NVDAC"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -271,16 +271,16 @@
   {
    "chain": "Base",
    "fails": [
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "SURPLUS"
+   "symbol": "ELSA"
   },
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "ELSA"
+   "symbol": "SURPLUS"
   },
   {
    "chain": "BSC",
@@ -299,57 +299,55 @@
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798798823,
+ "updated": 1798802425,
  "watchlist": [
   {
    "age_d": 393.0,
-   "atr": 0.005276560049173648,
-   "bar_ts": 1798794000000,
+   "atr": 0.005262244001578614,
+   "bar_ts": 1798797600000,
    "chain": "BSC",
-   "chg24h": -13.653,
-   "chg7d": -27.2,
-   "close": 0.0999651999352818,
-   "ema20": 0.10354337177406565,
-   "ema50": 0.11060863551401796,
+   "chg24h": -11.713,
+   "chg7d": -27.4,
+   "close": 0.09885069134858039,
+   "ema20": 0.10309644982794414,
+   "ema50": 0.11014738605161507,
    "fails": [],
    "gecko_id": "power-protocol",
-   "liq": 497294,
-   "mcap": 20784963.2508,
+   "liq": 499149,
+   "mcap": 20886168.3555,
    "name": "Power",
    "net": "bsc",
    "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "price": 0.0989760154806019,
-   "rsi": 41.8,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
+   "price": 0.0989355269811244,
+   "rsi": 40.4,
+   "safety": "ok",
+   "safety_notes": [],
    "symbol": "POWER",
    "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
-   "vol24h": 3556427
+   "vol24h": 3625218
   },
   {
    "age_d": 569.9,
-   "atr": 0.0004965456676925344,
-   "bar_ts": 1798794000000,
+   "atr": 0.0005064430382115039,
+   "bar_ts": 1798797600000,
    "chain": "BSC",
-   "chg24h": -6.73,
-   "chg7d": 3.9,
-   "close": 0.0255881317649251,
-   "ema20": 0.026790421932737715,
-   "ema50": 0.027216194970969894,
+   "chg24h": -5.746,
+   "chg7d": 2.0,
+   "close": 0.02551861993356,
+   "ema20": 0.02666929793243165,
+   "ema50": 0.02714941870453812,
    "fails": [],
    "gecko_id": "meet48",
-   "liq": 1054270,
-   "mcap": 57680894.5860472,
+   "liq": 1058030,
+   "mcap": 57996631.8743213,
    "name": "MEET48 Token",
    "net": "bsc",
    "pool": "0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "price": 0.0253360929206485,
-   "rsi": 29.5,
+   "price": 0.0254747792078339,
+   "rsi": 28.9,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "IDOL",
@@ -357,7 +355,7 @@
    "trend_up": false,
    "trigger": false,
    "url": "https://www.geckoterminal.com/bsc/pools/0xfff4857a955b2b460c27fd431aa5a85fabca5559",
-   "vol24h": 1775807
+   "vol24h": 1766843
   }
  ]
 }
