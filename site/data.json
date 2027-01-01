@@ -22,7 +22,7 @@
     0.1427048
    ],
    "lev": 1,
-   "funding_pct": 0.0232,
+   "funding_pct": 0.0207,
    "status": "tp1",
    "hits": 1,
    "opened": "2026-12-31T00:00:39+00:00",
@@ -30,9 +30,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.11516,
-   "last_ts": "2027-01-01T18:45:25+00:00",
-   "move_pct": 9.75,
+   "last": 0.11518,
+   "last_ts": "2027-01-01T18:50:21+00:00",
+   "move_pct": 9.77,
    "closed": false,
    "rsi": null,
    "trade_on": "Perps 1x",
@@ -70,59 +70,15 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 0.07832,
-   "last_ts": "2027-01-01T18:45:25+00:00",
-   "move_pct": 7.02,
+   "last": 0.07815,
+   "last_ts": "2027-01-01T18:50:21+00:00",
+   "move_pct": 6.79,
    "closed": false,
    "rsi": null,
    "trade_on": "Spot",
    "market_reason": "very volatile coin: spot avoids liquidation",
    "chart": "charts/STRK-SPOT-HOT-20818.png",
    "setup": "HOT24"
-  },
-  {
-   "id": "XDP-PERP-1798804800",
-   "kind": "TA",
-   "score": 0,
-   "reasons": [
-    "Chart: Broke the 20-hour low on 0.5x volume",
-    "Timeframes: 1d up, 4h down, 4h structure mixed",
-    "Next support 0.011062 (3.6R away, 4h swing/swing)",
-    "Stop 0.012491 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 2.7% over 7d",
-    "OI +4% 24h",
-    "Track record: +2.9R on XDP in the last 45 days (backtest)"
-   ],
-   "coin": "XDP",
-   "market": "PERP",
-   "side": "SHORT",
-   "entry": 0.012181,
-   "sl0": 0.012491256053282194,
-   "sl": 0.012491256053282194,
-   "tps": [
-    0.01109063082373339,
-    0.010928202252304816,
-    0.01052405939516196
-   ],
-   "lev": 1,
-   "funding_pct": 0.005,
-   "status": "open",
-   "hits": 0,
-   "opened": "2027-01-01T13:00:00+00:00",
-   "closed_at": null,
-   "exit_price": null,
-   "result_r": null,
-   "result_pct": null,
-   "last": 0.012433,
-   "last_ts": "2027-01-01T18:45:25+00:00",
-   "move_pct": -2.07,
-   "closed": false,
-   "rsi": 41.1,
-   "trade_on": "Perps 1x",
-   "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/XDP-PERP-1798804800.png",
-   "setup": "BREAKOUT20"
   },
   {
    "id": "RENDER-SPOT-1798822800",
@@ -159,9 +115,9 @@
    "exit_price": null,
    "result_r": null,
    "result_pct": null,
-   "last": 1.0004,
-   "last_ts": "2027-01-01T18:45:25+00:00",
-   "move_pct": -0.46,
+   "last": 1.0006,
+   "last_ts": "2027-01-01T18:50:21+00:00",
+   "move_pct": -0.44,
    "closed": false,
    "rsi": 55.4,
    "trade_on": "Spot",
@@ -171,6 +127,50 @@
   }
  ],
  "closed": [
+  {
+   "id": "XDP-PERP-1798804800",
+   "kind": "TA",
+   "score": 0,
+   "reasons": [
+    "Chart: Broke the 20-hour low on 0.5x volume",
+    "Timeframes: 1d up, 4h down, 4h structure mixed",
+    "Next support 0.011062 (3.6R away, 4h swing/swing)",
+    "Stop 0.012491 (structure); targets at the next 3 level(s)",
+    "BTC 4h trend down",
+    "Weaker than BTC by 2.7% over 7d",
+    "OI +4% 24h",
+    "Track record: +2.9R on XDP in the last 45 days (backtest)"
+   ],
+   "coin": "XDP",
+   "market": "PERP",
+   "side": "SHORT",
+   "entry": 0.012181,
+   "sl0": 0.012491256053282194,
+   "sl": 0.012491256053282194,
+   "tps": [
+    0.01109063082373339,
+    0.010928202252304816,
+    0.01052405939516196
+   ],
+   "lev": 1,
+   "funding_pct": 0.005,
+   "status": "stopped",
+   "hits": 0,
+   "opened": "2027-01-01T13:00:00+00:00",
+   "closed_at": "2027-01-01T18:50:21+00:00",
+   "exit_price": 0.012491256053282194,
+   "result_r": -1.0,
+   "result_pct": -2.55,
+   "last": 0.012509,
+   "last_ts": "2027-01-01T18:50:21+00:00",
+   "move_pct": -2.07,
+   "closed": true,
+   "rsi": 41.1,
+   "trade_on": "Perps 1x",
+   "market_reason": "shorts need perps; thin perp market, so 1x",
+   "chart": "charts/XDP-PERP-1798804800.png",
+   "setup": "BREAKOUT20"
+  },
   {
    "id": "POPCAT-PERP-HOT-20819",
    "kind": "HOT",
@@ -1917,7 +1917,7 @@
    "rsi": 37.7,
    "trade_on": "Perps 1x",
    "market_reason": "shorts need perps; thin perp market, so 1x",
-   "chart": "charts/UMA-PERP-1798376400.png",
+   "chart": null,
    "setup": "BOS"
   },
   {
@@ -2746,62 +2746,17 @@
    "market_reason": "thin perp market: spot is safer",
    "chart": null,
    "setup": "RANGE_BREAK"
-  },
-  {
-   "id": "MAGIC-SPOT-1798189200",
-   "kind": "TA",
-   "score": 2,
-   "reasons": [
-    "Chart: Broke out of a 2-day range at 0.07628 (range 0.07177\u20130.07628) on 0.5x volume",
-    "Timeframes: 1d flat, 4h up, 4h structure higher highs/lows",
-    "Next resistance 0.08231 (2.1R away, 4h swing/swing/volume node)",
-    "Stop 0.073644 (structure); targets at the next 3 level(s)",
-    "BTC 4h trend down",
-    "Weaker than BTC by 5.3% over 7d",
-    "OI +9% 24h with breakout",
-    "Sector: AI Agents +7.3% 7d (leading, #2 of 20)",
-    "Track record: +4.5R on MAGIC in the last 45 days (backtest)"
-   ],
-   "coin": "MAGIC",
-   "market": "SPOT",
-   "side": "LONG",
-   "entry": 0.0765,
-   "sl0": 0.07373039660666898,
-   "sl": 0.0765,
-   "tps": [
-    0.082246389878127,
-    0.08441528446753836,
-    0.08590036495438565
-   ],
-   "lev": null,
-   "funding_pct": null,
-   "status": "expired",
-   "hits": 1,
-   "opened": "2026-12-25T10:00:00+00:00",
-   "closed_at": "2026-12-27T10:00:33+00:00",
-   "exit_price": 0.07847,
-   "result_r": 1.052,
-   "result_pct": 3.81,
-   "last": 0.07847,
-   "last_ts": "2026-12-27T10:00:33+00:00",
-   "move_pct": 2.58,
-   "closed": true,
-   "rsi": 63.5,
-   "trade_on": "Spot",
-   "market_reason": "thin perp market: spot is safer",
-   "chart": null,
-   "setup": "RANGE_BREAK"
   }
  ],
  "stats": {
   "all": {
-   "trades": 700,
+   "trades": 701,
    "wins": 299,
-   "losses": 401,
+   "losses": 402,
    "win_rate": 42.7,
-   "total_r": 27.03,
-   "avg_r": 0.039,
-   "total_pct": 108.35
+   "total_r": 26.03,
+   "avg_r": 0.037,
+   "total_pct": 105.8
   },
   "SPOT": {
    "trades": 240,
@@ -2813,13 +2768,13 @@
    "total_pct": -103.36
   },
   "PERP": {
-   "trades": 421,
+   "trades": 422,
    "wins": 202,
-   "losses": 219,
-   "win_rate": 48.0,
-   "total_r": 88.18,
-   "avg_r": 0.209,
-   "total_pct": 198.81
+   "losses": 220,
+   "win_rate": 47.9,
+   "total_r": 87.18,
+   "avg_r": 0.207,
+   "total_pct": 196.26
   },
   "DEX": {
    "trades": 39,
@@ -2850,13 +2805,13 @@
     "total_pct": 12.9
    },
    "TA": {
-    "trades": 465,
+    "trades": 466,
     "wins": 185,
-    "losses": 280,
-    "win_rate": 39.8,
-    "total_r": 26.91,
-    "avg_r": 0.058,
-    "total_pct": 105.25
+    "losses": 281,
+    "win_rate": 39.7,
+    "total_r": 25.91,
+    "avg_r": 0.056,
+    "total_pct": 102.7
    }
   },
   "coins": {
@@ -5102,13 +5057,13 @@
     "total_pct": -12.0
    },
    "XDP": {
-    "trades": 4,
+    "trades": 5,
     "wins": 2,
-    "losses": 2,
-    "win_rate": 50.0,
-    "total_r": -1.57,
-    "avg_r": -0.393,
-    "total_pct": -5.48
+    "losses": 3,
+    "win_rate": 40.0,
+    "total_r": -2.57,
+    "avg_r": -0.515,
+    "total_pct": -8.03
    },
    "XLM": {
     "trades": 1,
@@ -5228,7 +5183,7 @@
     "total_pct": -2.48
    }
   },
-  "open": 4
+  "open": 3
  },
  "backtest": {
   "from": "2026-07-24",
@@ -9126,6 +9081,6 @@
   "expire_h": 48,
   "max_lev": 3
  },
- "digest": "69c69f971214e983791fc4a4878b1352c5fb1ac2f98f99746220b3ef20036179",
- "generated": "2027-01-01T18:45:28+00:00"
+ "digest": "e15e43097069cb253bf259be6f94e9ff9d2da59f1eb57d3eb6a7cc08d0b354f7",
+ "generated": "2027-01-01T18:50:26+00:00"
 }
