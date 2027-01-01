@@ -1,5 +1,5 @@
 {
- "checked": 84,
+ "checked": 85,
  "errors": [],
  "rejected": [
   {
@@ -15,7 +15,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "MARGARET"
+   "symbol": "SX3"
   },
   {
    "chain": "Solana",
@@ -23,7 +23,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SX3"
+   "symbol": "MARGARET"
   },
   {
    "chain": "Solana",
@@ -46,14 +46,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "$LEANBOY"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "SIR"
   },
   {
@@ -62,7 +54,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "MAX"
+   "symbol": "$LEANBOY"
   },
   {
    "chain": "Solana",
@@ -71,6 +63,14 @@
     "pool younger than 7 days"
    ],
    "symbol": "FREE"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "MAX"
   },
   {
    "chain": "Solana",
@@ -107,10 +107,9 @@
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
+    "no DEX candles"
    ],
-   "symbol": "2027"
+   "symbol": "FARTCOIN"
   },
   {
    "chain": "Solana",
@@ -123,9 +122,10 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k",
+    "pool younger than 7 days"
    ],
-   "symbol": "FARTCOIN"
+   "symbol": "2027"
   },
   {
    "chain": "Solana",
@@ -138,16 +138,16 @@
   {
    "chain": "Solana",
    "fails": [
-    "no DEX candles"
+    "liquidity under $250k"
    ],
-   "symbol": "CLAUDIA"
+   "symbol": "SOLC"
   },
   {
    "chain": "Solana",
    "fails": [
-    "liquidity under $250k"
+    "no DEX candles"
    ],
-   "symbol": "SOLC"
+   "symbol": "CLAUDIA"
   },
   {
    "chain": "Base",
@@ -229,17 +229,16 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
+    "24h volume under $250k"
    ],
-   "symbol": "ANTC"
+   "symbol": "KEYCAT"
   },
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
-    "24h volume under $250k"
+    "no DEX candles"
    ],
-   "symbol": "OWB"
+   "symbol": "ANTC"
   },
   {
    "chain": "Base",
@@ -259,9 +258,10 @@
   {
    "chain": "Base",
    "fails": [
+    "liquidity under $250k",
     "24h volume under $250k"
    ],
-   "symbol": "KEYCAT"
+   "symbol": "OWB"
   },
   {
    "chain": "BSC",
@@ -270,20 +270,6 @@
     "pool younger than 7 days"
    ],
    "symbol": "\u4e09\u7f8a\u5f00\u6cf0"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "SKYAI"
-  },
-  {
-   "chain": "BSC",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "WKC"
   },
   {
    "chain": "BSC",
@@ -297,59 +283,45 @@
    "fails": [
     "no DEX candles"
    ],
+   "symbol": "WKC"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
    "symbol": "RIVER"
+  },
+  {
+   "chain": "BSC",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "$BANANA"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798842024,
+ "updated": 1798845625,
  "watchlist": [
   {
-   "age_d": 371.5,
-   "atr": 0.0009966560975533758,
-   "bar_ts": 1798837200000,
-   "chain": "BSC",
-   "chg24h": -4.004,
-   "chg7d": 27.7,
-   "close": 0.0414357058888398,
-   "ema20": 0.04140573496211371,
-   "ema50": 0.04033196816761273,
-   "fails": [],
-   "gecko_id": "collect-on-fanable",
-   "liq": 2508029,
-   "mcap": 22349703.98313,
-   "name": "Collect on Fanable",
-   "net": "bsc",
-   "pool": "0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
-   "price": 0.0416195604934006,
-   "rsi": 51.0,
-   "safety": "ok",
-   "safety_notes": [],
-   "symbol": "COLLECT",
-   "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
-   "trend_up": true,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
-   "vol24h": 3389240
-  },
-  {
-   "age_d": 1116.0,
-   "atr": 0.001340533669406932,
-   "bar_ts": 1798837200000,
+   "age_d": 1116.1,
+   "atr": 0.0013069792343025435,
+   "bar_ts": 1798840800000,
    "chain": "Solana",
-   "chg24h": 18.003,
-   "chg7d": 32.0,
-   "close": 0.030910572632503866,
-   "ema20": 0.029568483243908456,
-   "ema50": 0.02759253763435664,
+   "chg24h": 17.353,
+   "chg7d": 31.8,
+   "close": 0.030894054124440927,
+   "ema20": 0.029694728089263545,
+   "ema50": 0.02772200992215401,
    "fails": [],
    "gecko_id": "popcat",
-   "liq": 2262694,
-   "mcap": 30606354.237982,
+   "liq": 2225268,
+   "mcap": 30082145.8314082,
    "name": "POPCAT",
    "net": "solana",
    "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
-   "price": 0.031231653483673773,
-   "rsi": 62.5,
+   "price": 0.030700978758530496,
+   "rsi": 62.4,
    "safety": "ok",
    "safety_notes": [],
    "symbol": "POPCAT",
@@ -357,7 +329,35 @@
    "trend_up": true,
    "trigger": false,
    "url": "https://www.geckoterminal.com/solana/pools/FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
-   "vol24h": 2080267
+   "vol24h": 2115545
+  },
+  {
+   "age_d": 621.8,
+   "atr": 0.0009603260704495126,
+   "bar_ts": 1798840800000,
+   "chain": "BSC",
+   "chg24h": 9.468,
+   "chg7d": -78.9,
+   "close": 0.018269615670272098,
+   "ema20": 0.016543687740527484,
+   "ema50": 0.01879282250166658,
+   "fails": [],
+   "gecko_id": "skyai",
+   "liq": 3387888,
+   "mcap": 18327446.860882,
+   "name": "SKYAI",
+   "net": "bsc",
+   "pool": "0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "price": 0.018482720503339,
+   "rsi": 66.8,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "SKYAI",
+   "token": "0x92aa03137385f18539301349dcfc9ebc923ffb10",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xbc42145d5a574ede9b8860fca2a49eb7b239efa5",
+   "vol24h": 3598161
   }
  ]
 }
