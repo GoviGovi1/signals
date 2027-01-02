@@ -1,5 +1,5 @@
 {
- "checked": 86,
+ "checked": 87,
  "errors": [],
  "rejected": [
   {
@@ -46,14 +46,6 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "SIR"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "liquidity under $250k",
-    "pool younger than 7 days"
-   ],
    "symbol": "MAX"
   },
   {
@@ -62,7 +54,15 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "$LEANBOY"
+   "symbol": "SIR"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "liquidity under $250k",
+    "pool younger than 7 days"
+   ],
+   "symbol": "AINN"
   },
   {
    "chain": "Solana",
@@ -87,7 +87,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "OPIUM"
+   "symbol": "$LEANBOY"
   },
   {
    "chain": "Solana",
@@ -95,7 +95,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "FART"
+   "symbol": "OPIUM"
   },
   {
    "chain": "Solana",
@@ -111,14 +111,7 @@
     "liquidity under $250k",
     "pool younger than 7 days"
    ],
-   "symbol": "AINN"
-  },
-  {
-   "chain": "Solana",
-   "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "FARTCOIN"
+   "symbol": "FART"
   },
   {
    "chain": "Solana",
@@ -127,6 +120,13 @@
     "pool younger than 7 days"
    ],
    "symbol": "DIABLO"
+  },
+  {
+   "chain": "Solana",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "FARTCOIN"
   },
   {
    "chain": "Solana",
@@ -231,20 +231,6 @@
   {
    "chain": "Base",
    "fails": [
-    "no DEX candles"
-   ],
-   "symbol": "NVDAC"
-  },
-  {
-   "chain": "Base",
-   "fails": [
-    "liquidity under $250k"
-   ],
-   "symbol": "PLAY"
-  },
-  {
-   "chain": "Base",
-   "fails": [
     "24h volume under $250k"
    ],
    "symbol": "KEYCAT"
@@ -259,10 +245,23 @@
   {
    "chain": "Base",
    "fails": [
-    "liquidity under $250k",
+    "liquidity under $250k"
+   ],
+   "symbol": "PLAY"
+  },
+  {
+   "chain": "Base",
+   "fails": [
+    "no DEX candles"
+   ],
+   "symbol": "NVDAC"
+  },
+  {
+   "chain": "Base",
+   "fails": [
     "24h volume under $250k"
    ],
-   "symbol": "OWB"
+   "symbol": "DRB"
   },
   {
    "chain": "BSC",
@@ -290,78 +289,76 @@
   {
    "chain": "BSC",
    "fails": [
-    "no DEX candles"
+    "transfers can be paused"
    ],
-   "symbol": "WKC"
+   "symbol": "STAR"
   },
   {
    "chain": "BSC",
    "fails": [
     "no DEX candles"
    ],
-   "symbol": "FIGHT"
+   "symbol": "WKC"
   }
  ],
  "rule": "GeckoTerminal trending pools on Solana, Base, BSC, Ethereum, Arbitrum; liquidity > $250k, pool older than 7 days, 24h volume > $250k, GoPlus safety (no honeypot, taxes <= 5%, no mint/freeze authority on Solana). Signal when the 1h DEX chart breaks its 20-hour high above EMA50 with RSI 55-75.",
- "updated": 1798881623,
+ "updated": 1798885222,
  "watchlist": [
   {
-   "age_d": 68.3,
-   "atr": 0.005027562607394273,
-   "bar_ts": 1798876800000,
-   "chain": "Arbitrum",
-   "chg24h": 0.035,
-   "chg7d": 0.0,
-   "close": 0.999933831868148,
-   "ema20": 1.0003634417181715,
-   "ema50": 1.0003773231141355,
-   "fails": [],
-   "gecko_id": "global-dollar",
-   "liq": 959089,
-   "mcap": 2542339216.93691,
-   "name": "Global Dollar",
-   "net": "arbitrum",
-   "pool": "0x09328be718d89228a985471bb470988a34d0b162",
-   "price": 1.00021353197799,
-   "rsi": 48.5,
-   "safety": "unknown",
-   "safety_notes": [
-    "safety not checked"
-   ],
-   "symbol": "USDG",
-   "token": "0x004b506865409877c9fa29bfb1eba929984b9bbc",
-   "trend_up": false,
-   "trigger": false,
-   "url": "https://www.geckoterminal.com/arbitrum/pools/0x09328be718d89228a985471bb470988a34d0b162",
-   "vol24h": 3331194
-  },
-  {
-   "age_d": 775.0,
-   "atr": 9.885055496571149e-05,
-   "bar_ts": 1798876800000,
+   "age_d": 394.0,
+   "atr": 0.004675063194888458,
+   "bar_ts": 1798880400000,
    "chain": "BSC",
-   "chg24h": -7.341,
-   "chg7d": 7.8,
-   "close": 0.0053285425413508196,
-   "ema20": 0.005593422588027683,
-   "ema50": 0.005606316448165999,
+   "chg24h": -4.621,
+   "chg7d": -33.5,
+   "close": 0.0940004456543903,
+   "ema20": 0.09646318380697555,
+   "ema50": 0.10146897063380571,
    "fails": [],
-   "gecko_id": "banana-for-scale-2",
-   "liq": 2693257,
-   "mcap": 53256061.2,
-   "name": "Banana For Scale",
+   "gecko_id": "power-protocol",
+   "liq": 490592,
+   "mcap": 19883341.8735,
+   "name": "Power",
    "net": "bsc",
-   "pool": "0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
-   "price": 0.00532667013422329,
-   "rsi": 31.3,
+   "pool": "0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "price": 0.0947062228715901,
+   "rsi": 43.2,
    "safety": "ok",
    "safety_notes": [],
-   "symbol": "$BANANA",
-   "token": "0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+   "symbol": "POWER",
+   "token": "0x9dc44ae5be187eca9e2a67e33f27a4c91cea1223",
    "trend_up": false,
    "trigger": false,
-   "url": "https://www.geckoterminal.com/bsc/pools/0x7f51bbf34156ba802deb0e38b7671dc4fa32041d",
-   "vol24h": 1819299
+   "url": "https://www.geckoterminal.com/bsc/pools/0x00b4bbb4eb17154b28642f2d42f45e2f5d226f3b7d89216e8bfb8f55a0884538",
+   "vol24h": 3117773
+  },
+  {
+   "age_d": 372.0,
+   "atr": 0.000800815148206839,
+   "bar_ts": 1798880400000,
+   "chain": "BSC",
+   "chg24h": -5.171,
+   "chg7d": 8.0,
+   "close": 0.039375126333127695,
+   "ema20": 0.04067397945656209,
+   "ema50": 0.040378126252776314,
+   "fails": [],
+   "gecko_id": "collect-on-fanable",
+   "liq": 2431592,
+   "mcap": 21222138.2922,
+   "name": "Collect on Fanable",
+   "net": "bsc",
+   "pool": "0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
+   "price": 0.0395244569035541,
+   "rsi": 37.8,
+   "safety": "ok",
+   "safety_notes": [],
+   "symbol": "COLLECT",
+   "token": "0x4b3d30992f003c8167699735f5ab2831b2a087d3",
+   "trend_up": false,
+   "trigger": false,
+   "url": "https://www.geckoterminal.com/bsc/pools/0xef470f9ae8512d2762e4f1cd91ae58caea17143afa61b8d56e9b20c8f87688c4",
+   "vol24h": 2394771
   }
  ]
 }
